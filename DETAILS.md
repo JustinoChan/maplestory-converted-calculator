@@ -1,0 +1,118 @@
+# Every step in detail
+
+What you need to build the formula again without reading the code. The short version is in the [README](README.md#how-it-works).
+
+## 1. Stats to damage
+
+```
+damage = k ÷ 100 × stat value × attack × damage part × critical part × defence part × extras
+
+stat          = (base + added) × (1 + % ÷ 100) + flat              for main, second and third stat
+attack        = (attack + added) × (1 + (attack % + attackPct of the class) ÷ 100)
+damage part   = 1 + (damage % + boss damage % + added) ÷ 100
+critical part = 1.35 + (critical damage + added + critDamagePerRate × critical rate) ÷ 100
+defence left  = (1 − Ignore Defense in the window) × added.defenceLeft × what the form changes
+defence part  = 1 − 3 × defence left, at least 0.21
+```
+
+- `added` in `data/score.json` is what the buffs of a boss fight give, the same for every class. `stat` goes in **before** the stat %. It comes from the texts of the items and skills:
+
+| Added | From |
+| --- | --- |
+| ATT 265 | all buffs of `data/form.json` with their `usual` level |
+| Damage 249% | 48 from buffs, 96 from links that only work in a fight, 60 from guild skills, 45 from a Lv 5 Continuous Ring |
+| Critical damage 43% | Sayram's Elixir, a tempering potion and the guild skill |
+| Stat 57 | stat pill, VIP Buff, and Collector's Elixir for 8 of 20 minutes |
+
+- `attackPct` of a class is 26% from buffs and the Continuous Ring, plus 68% × the share of its damage that falls into the 20 seconds of a Ring of Restraint. That share is from GMS dummy tests.
+- `critDamagePerRate` is only there for Bow Master, Marksman, Pathfinder, Wind Archer, Mercedes, Wild Hunter and Kain. It is [Critical Reinforce](https://maplestorywiki.net/w/Critical_Reinforce): half of the critical rate as critical damage while it is on.
+- `k` makes the formula agree with Combat Power on real stat windows of the class. The six classes Korea does not have get the average one, because their extra damage is in the class factor.
+- `third` is the second secondary stat of Shadower, Dual Blade and Cadena, and the third stat of Xenon.
+- **Demon Avenger:** `main` is HP and `second` is STR. HP from level and AP is 545 + 90 × level (or your own number as `pureHp`). Stat value = floor(that ÷ 3.5) + 0.8 × floor(the rest ÷ 3.5) + STR.
+- The 0.21 keeps a score for characters with little Ignore Defense. Against 380% defence there is no such floor.
+- Without a Genesis or Destiny weapon the damage is divided by 1.1.
+- **Heroic worlds** give more final damage: 15% below level 100, 20% from 100, 25% from 150, 35% from 200, 45% from 250 ([GMS v.252 notes](https://www.nexon.com/maplestory/news/update/17655/v-252-go-west-patch-notes)).
+
+### From Combat Power alone
+
+`damage = Combat Power × e^(lnDamage)`. `lnDamage` is in `data/gms.json` for each class at 41 Combat Powers (`points`), with straight lines between them on a log scale of Combat Power. Your form is weighed with the stats that usually go with that Combat Power, from the same file. `liberated` does nothing here, because Combat Power already shows the weapon.
+
+On a Heroic world the bonus above is added on top. That assumes that Combat Power leaves it out. We think so, but no Heroic character has confirmed it yet. Full stats do not depend on it.
+
+## 2. The form
+
+An empty form is the usual setup. Everything here counts as the difference to it. The usual status damage, elemental resistance and cooldown are those of the middle one of 351 strong Korean characters.
+
+| Option | Usual | What it does |
+| --- | --- | --- |
+| `buffs` | see `usual` in `data/form.json` | what each buff gives |
+| `guild`: `boss`, `damage`, `crit`, `ignoreDefence` | 15 each | 2% a level |
+| `missingLinks` | none | takes that link away: `ark`, `illium`, `cadena`, `kain`, `angelic-buster`, `explorer-mage`, `explorer-thief` |
+| `restraintRing`, `continuousRing` | 5, up to 6, 0 = none | `rings` in `data/form.json`: ATT % by level for Restraint (spread over the fight), [ATT %, damage %] for Continuous. Two rings below level 4 cannot be worn together, so the better one for your stats counts |
+| `statusDamagePct` | 14, at most 22 | damage against monsters with a status, added to damage %. **Less than 14 lowers the score** |
+| `cooldownPct` | 6, at most 6 | cooldown reduction: damage × (1 + 0.3 × it) ÷ 1.018, with `it` as a part of 1. **Our estimate, nobody has measured it** |
+| `elementIgnorePct` | 5, at most 5 | ignored elemental resistance: damage × (1 + it) ÷ 1.05 |
+| `oneHanded` | off | one-handed weapon on Hero, Paladin and Dawn Warrior: the ratio of the two weapon constants |
+| `destinyStage2` | off | Destiny weapon at stage 2: 10% ATT for 60 of every 120 seconds, 5.8 to 7.9% by class |
+
+Guild skills count for the whole fight. In the game they last 2 minutes a level, so below level 10 they run out before a fight of 20 minutes ends and the % is a little high.
+
+Outside the form there is `classDamagePct`: your own number for the class instead of the tested one, 0 counts it like the average Korean class.
+
+## 3. HEXA levels
+
+```
+share = (rest + Σ share × (before + (1 − before) × way)) ÷ (rest + Σ share)
+```
+
+- `hexa.cores` in `data/score.json` holds [`share`, `before`, `first`] for each core. `before` is what counts at level 0 already, from the skill that the core improves.
+- `way` goes from 0 at level 0 to 1 at level 30: `first + (1 − first) × (level − 1) ÷ 29`. The boost cores have steps of their own, `boostWay`.
+- A core that a class does not have (`absent`) counts as maxed.
+- Origin and Ascent are from GMS dummy tests of each class, the first two mastery cores from the skill texts. The others are the same for every class. Sia Astelle and Erel Light are from their players' sheets.
+
+## 4. Damage to score
+
+`damage = curve(score)`, solved for the score. `curve` is a cubic Hermite curve through the points `x`, `y` with the slopes `m`. Above its last point it goes on at the last growth rate.
+
+There is a second curve, `bossPower`: how much boss damage a score stands for. It is a little steeper than the first one. Everything that is real boss damage (class, attack speed, level, force) counts on it.
+
+**380% defence.** The step from 300% to 380% is worked out once, at your HEXA score:
+
+```
+damage against 380% = damage × max(0, 1 − 3.8 × defence left) ÷ defence part ÷ ratio at that score
+```
+
+`ratio` is what the usual character with that score has left. Maxed Sacred symbols add 20 to the damage %, for the bosses of their region. Without `maxedSymbols` it is on for all of them from 660 Sacred Force. It is never on for Extreme Lotus, which has no symbol. Baldrix and Jupiter have Grand Sacred symbols of their own, which a total of 660 does not show. If you know which symbols you have maxed, name their bosses in `maxedSymbols`.
+
+## 5. Class and attack speed
+
+`factor = bossDamage of the class × 1.045 × (1 + own gain) ^ ((attack speed − 10) ÷ 2)`, in `data/gms.json`. The own gain is that of the class from attack speed 8 to 10.
+
+With `awakenBug: true` Lynn counts with 1.192 (`lynnWithAwakenBug`) instead of 1.048. That is the row of the same sheet in which she uses [Focus] Awaken on herself, which needs somebody else in the party.
+
+## 6. Level, force and the boss %
+
+`boss % = factor × bossPower(score) × level ÷ 1.2 × force ÷ counted ÷ bossPower(line)`, because the lines count level and force as full.
+
+| Your level next to the boss | −10 | −9 | −8 | −7 | −6 | −5 | −4 | −3 | −2 | −1 | 0 | +1 | +2 | +3 | +4 | +5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage × | 0.75 | 0.78 | 0.80 | 0.83 | 0.85 | 0.88 | 0.918 | 0.9672 | 1.007 | 1.0584 | 1.10 | 1.12 | 1.14 | 1.16 | 1.18 | 1.20 |
+
+Further below it is 2.5% less per level, rounded up to a whole %.
+
+| Arcane Force, share of what the boss asks | 0% | 10% | 30% | 50% | 70% | 100% | 110% | 130% | 150% |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Damage × | 0.1 | 0.3 | 0.6 | 0.7 | 0.8 | 1 | 1.1 | 1.3 | 1.5 |
+
+Sacred Force: +1% for every 2 points above what the boss asks, up to +25%. −1% for every point below, but never under 5% of the damage.
+
+Each boss has one level, defence and force in `data/bosses.json`, those of its hardest phase. If you are short on level or force there, the real fight is easier than the % says. For Will the sources disagree on whether GMS still asks for Arcane Force since v.272. Here it does.
+
+## 7. Boss lines
+
+The line is the score that just clears the boss alone in its time limit. `from` in `data/bosses.json` says what it rests on, in this order:
+
+1. `timed clears`: Korean solo clears with a time. Each says how much damage a score did per minute, so together they say which score needs the whole time.
+2. `weakest clears`: the 5th percentile of the scores that cleared it alone, for bosses with at least 10 of them.
+3. `posted clear`: a player posted a solo clear with a score and the time it took.
+4. `HP`: the boss's HP next to the bosses above, with what the fight adds: shields, heals, and phases in which you deal more or less damage.

@@ -1,0 +1,473 @@
+{
+ "source": "What the score adds to your stats. Amounts and durations from the texts of the items and skills in GMS v.270, GMS patch notes and two wikis.",
+ "buffs": [
+  {
+   "id": "sayram",
+   "name": "Sayram's Elixir",
+   "usual": 1,
+   "max": 1,
+   "minutes": 15,
+   "gain": {
+    "attack": 30,
+    "damagePct": 10,
+    "attackPct": 10,
+    "critDamagePct": 8,
+    "hp": 1275
+   },
+   "byClass": {
+    "bishop": {
+     "attackPct": 10,
+     "critDamagePct": 8,
+     "hp": 1275
+    },
+    "bow-master": {
+     "attack": 30,
+     "damagePct": 10,
+     "attackPct": 10,
+     "hp": 1275
+    },
+    "marksman": {
+     "attack": 30,
+     "damagePct": 10,
+     "attackPct": 10,
+     "hp": 1275
+    },
+    "wind-archer": {
+     "attack": 30,
+     "damagePct": 10,
+     "attackPct": 10,
+     "hp": 1275
+    },
+    "wild-hunter": {
+     "attack": 30,
+     "damagePct": 10,
+     "hp": 1275
+    }
+   }
+  },
+  {
+   "id": "collectorsElixir",
+   "name": "Collector's Elixir",
+   "usual": 1,
+   "max": 1,
+   "minutes": 8,
+   "gain": {
+    "attack": 40,
+    "stat": 12,
+    "hp": 160
+   }
+  },
+  {
+   "id": "vip",
+   "name": "VIP Buff (Stats)",
+   "usual": 1,
+   "max": 1,
+   "minutes": 60,
+   "gain": {
+    "attack": 15,
+    "stat": 15,
+    "damagePct": 15,
+    "hp": 1500,
+    "ignoreDefencePct": 15
+   }
+  },
+  {
+   "id": "extremePotion",
+   "name": "Extreme Red or Blue Potion",
+   "usual": 1,
+   "max": 1,
+   "minutes": 30,
+   "gain": {
+    "attack": 30,
+    "hp": 2000
+   }
+  },
+  {
+   "id": "mvpSuperpower",
+   "name": "MVP Superpower Buff",
+   "usual": 1,
+   "max": 1,
+   "minutes": 30,
+   "gain": {
+    "attack": 30
+   }
+  },
+  {
+   "id": "legionsMight",
+   "name": "Legion's Might, stage 3",
+   "usual": 1,
+   "max": 1,
+   "minutes": 30,
+   "gain": {
+    "attack": 30
+   }
+  },
+  {
+   "id": "greaterGuildBlessing",
+   "name": "Greater Blessing of the Guild",
+   "usual": 1,
+   "max": 1,
+   "minutes": 30,
+   "gain": {
+    "attack": 30
+   }
+  },
+  {
+   "id": "masyureusGift",
+   "name": "Masyureu's Gift (weather)",
+   "usual": 1,
+   "max": 1,
+   "minutes": 30,
+   "gain": {
+    "attack": 30
+   }
+  },
+  {
+   "id": "echo",
+   "name": "Echo of Hero",
+   "usual": 1,
+   "max": 1,
+   "minutes": 40,
+   "gain": {
+    "attackPct": 4
+   }
+  },
+  {
+   "id": "redStar",
+   "name": "Sparkling Red Star Potion",
+   "usual": 1,
+   "max": 1,
+   "minutes": 120,
+   "gain": {
+    "damagePct": 20
+   }
+  },
+  {
+   "id": "tempering",
+   "name": "Advanced Weapon Tempering",
+   "usual": 1,
+   "max": 1,
+   "oneOf": "alchemy",
+   "gain": {
+    "critDamagePct": 5
+   }
+  },
+  {
+   "id": "legendaryHeroPotion",
+   "name": "Legendary Hero Potion",
+   "usual": 0,
+   "max": 1,
+   "minutes": 120,
+   "oneOf": "alchemy",
+   "gain": {
+    "attack": 30
+   },
+   "byClass": {
+    "demon-avenger": {
+     "hp": 7000
+    }
+   }
+  },
+  {
+   "id": "greatHero",
+   "name": "Advanced Great Hero Boost Potion",
+   "usual": 0,
+   "max": 1,
+   "minutes": 40,
+   "oneOf": "alchemy",
+   "gain": {
+    "damagePct": 10
+   }
+  },
+  {
+   "id": "blueStar",
+   "name": "Sparkling Blue Star Potion",
+   "usual": 0,
+   "max": 1,
+   "minutes": 120,
+   "oneOf": "alchemy",
+   "gain": {
+    "ignoreDefencePct": 20
+   }
+  },
+  {
+   "id": "fishbread",
+   "name": "Snowing Fishbread (weather)",
+   "usual": 1,
+   "max": 1,
+   "minutes": 15,
+   "oneOf": "food",
+   "gain": {
+    "attack": 30
+   }
+  },
+  {
+   "id": "heroicAttack",
+   "name": "Attack Potion V (Heroic)",
+   "usual": 0,
+   "max": 1,
+   "minutes": 15,
+   "oneOf": "food",
+   "gain": {
+    "attack": 10
+   }
+  },
+  {
+   "id": "dragonFood",
+   "name": "Baby Dragon Food",
+   "usual": 0,
+   "max": 1,
+   "minutes": 20,
+   "oneOf": "food",
+   "gain": {
+    "attack": 7
+   }
+  },
+  {
+   "id": "blessing250",
+   "name": "Blessing of the 250",
+   "usual": 0,
+   "max": 1,
+   "minutes": 30,
+   "oneOf": "blessing",
+   "gain": {
+    "attack": 40
+   }
+  },
+  {
+   "id": "blessing275",
+   "name": "Blessing of the 275",
+   "usual": 0,
+   "max": 1,
+   "minutes": 30,
+   "oneOf": "blessing",
+   "gain": {
+    "attack": 50
+   }
+  },
+  {
+   "id": "blessing300",
+   "name": "Blessing of the 300",
+   "usual": 0,
+   "max": 1,
+   "minutes": 30,
+   "oneOf": "blessing",
+   "gain": {
+    "attack": 60
+   }
+  },
+  {
+   "id": "honorable",
+   "name": "Honorable Elixir",
+   "usual": 0,
+   "max": 1,
+   "minutes": 30,
+   "oneOf": "blessing",
+   "gain": {
+    "attack": 60
+   }
+  },
+  {
+   "id": "muGong",
+   "name": "Mu Gong's soul on your weapon",
+   "usual": 0,
+   "max": 1,
+   "gain": {
+    "attackPct": 3
+   }
+  },
+  {
+   "id": "allStatPotion",
+   "name": "Stat potion or pill, all stats",
+   "usual": 30,
+   "max": 30,
+   "gain": {
+    "stat": 1
+   }
+  },
+  {
+   "id": "wildHunter",
+   "name": "Wild Hunter in your Legion",
+   "usual": 4,
+   "max": 5,
+   "gain": {
+    "damagePct": 0.8
+   }
+  },
+  {
+   "id": "moXuan",
+   "name": "Mo Xuan link",
+   "usual": 0,
+   "max": 2,
+   "gain": {
+    "damagePct": 6
+   }
+  }
+ ],
+ "links": {
+  "ark": {
+   "gain": {
+    "damagePct": 13.5
+   }
+  },
+  "illium": {
+   "gain": {
+    "damagePct": 14.4
+   }
+  },
+  "cadena": {
+   "gain": {
+    "damagePct": 13.5
+   }
+  },
+  "kain": {
+   "gain": {
+    "damagePct": 12.5
+   }
+  },
+  "angelic-buster": {
+   "gain": {
+    "damagePct": 18
+   }
+  },
+  "explorer-mage": {
+   "gain": {
+    "damagePct": 10.8,
+    "ignoreDefencePct": 10.8
+   }
+  },
+  "explorer-thief": {
+   "gain": {
+    "damagePct": 13.5
+   }
+  }
+ },
+ "rings": {
+  "bothFrom": 4,
+  "continuous": [
+   [0, 0],
+   [4, 9],
+   [6, 18],
+   [8, 27],
+   [10, 36],
+   [12, 45],
+   [14, 54]
+  ],
+  "restraint": {
+   "hero": [0, 4.1017, 9.3264, 15.5663, 22.7436, 27.336, 34.17],
+   "paladin": [0, 2.8625, 6.701, 11.4587, 17.0932, 21.42, 26.775],
+   "dark-knight": [0, 2.6612, 6.2571, 10.7388, 16.0694, 20.264, 25.33],
+   "fire-poison-mage": [0, 2.9502, 6.7476, 11.3177, 16.6056, 20.128, 25.16],
+   "ice-lightning-mage": [0, 4.3317, 9.7515, 16.1411, 23.4159, 27.744, 34.68],
+   "bishop": [0, 3.6309, 8.3257, 13.9941, 20.5697, 25.024, 31.28],
+   "bow-master": [0, 3.6871, 8.6539, 14.8307, 22.1646, 27.88, 34.85],
+   "marksman": [0, 3.8183, 8.7556, 14.7166, 21.6318, 26.316, 32.895],
+   "pathfinder": [0, 4.6549, 10.4703, 17.3191, 25.11, 29.716, 37.145],
+   "night-lord": [0, 4.7099, 10.6469, 17.6842, 25.7305, 30.668, 38.335],
+   "shadower": [0, 3.7367, 8.2957, 13.5733, 19.4965, 22.644, 28.305],
+   "dual-blade": [0, 4.5998, 10.0259, 16.1552, 22.9027, 25.908, 32.385],
+   "buccaneer": [0, 2.6905, 6.5162, 11.463, 17.5195, 23.052, 28.815],
+   "corsair": [0, 3.8578, 8.846, 14.8687, 21.8553, 26.588, 33.235],
+   "cannoneer": [0, 4.4223, 9.6237, 15.4866, 21.9303, 24.752, 30.94],
+   "dawn-warrior": [0, 3.5614, 8.2506, 13.9869, 20.7101, 25.568, 31.96],
+   "blaze-wizard": [0, 3.9767, 8.8573, 14.5314, 20.9211, 24.412, 30.515],
+   "wind-archer": [0, 3.7725, 8.7928, 14.9813, 22.2784, 27.744, 34.68],
+   "night-walker": [0, 3.9029, 9.1605, 15.6988, 23.462, 29.512, 36.89],
+   "thunder-breaker": [0, 3.268, 7.6036, 12.9364, 19.2137, 23.868, 29.835],
+   "mihile": [0, 3.9039, 9.0598, 15.3806, 22.8018, 28.22, 35.275],
+   "aran": [0, 4.7947, 10.5088, 17.0115, 24.2122, 27.608, 34.51],
+   "evan": [0, 3.2164, 7.2169, 11.913, 17.2415, 20.332, 25.415],
+   "luminous": [0, 3.715, 8.4754, 14.1858, 20.7762, 25.092, 31.365],
+   "phantom": [0, 4.3378, 9.4924, 15.3458, 21.8168, 24.82, 31.025],
+   "mercedes": [0, 3.3651, 8.1501, 14.3372, 21.9123, 28.832, 36.04],
+   "shade": [0, 3.8201, 8.6069, 14.2564, 20.694, 24.548, 30.685],
+   "zero": [0, 2.8498, 6.6945, 11.4812, 17.1695, 21.624, 27.03],
+   "battle-mage": [0, 3.2291, 7.4423, 12.5626, 18.533, 22.712, 28.39],
+   "wild-hunter": [0, 4.4588, 10.1384, 16.9216, 24.7237, 29.716, 37.145],
+   "mechanic": [0, 3.2355, 7.3445, 12.2414, 17.8643, 21.42, 26.775],
+   "blaster": [0, 3.8578, 8.846, 14.8687, 21.8553, 26.588, 33.235],
+   "demon-slayer": [0, 2.1312, 5.7196, 10.9592, 18.0216, 27.472, 34.34],
+   "demon-avenger": [0, 2.4115, 6.0475, 10.9513, 17.1582, 23.732, 29.665],
+   "xenon": [0, 3.7557, 8.7688, 14.962, 22.2774, 27.812, 34.765],
+   "hayato": [0, 7.494, 16.5436, 26.9415, 38.5427, 44.404, 55.505],
+   "kanna": [0, 3.7441, 9.2383, 16.5051, 25.5626, 34.544, 43.18],
+   "kaiser": [0, 3.1312, 7.2727, 12.3557, 18.3286, 22.712, 28.39],
+   "angelic-buster": [0, 4.2614, 9.5302, 15.6886, 22.653, 26.588, 33.235],
+   "cadena": [0, 4.3904, 10.0844, 16.9743, 24.9805, 30.464, 38.08],
+   "kain": [0, 3.8578, 8.846, 14.8687, 21.8553, 26.588, 33.235],
+   "illium": [0, 3.5342, 8.0973, 13.6005, 19.9791, 24.276, 30.345],
+   "ark": [0, 3.9081, 9.0228, 15.2522, 22.5283, 27.676, 34.595],
+   "adele": [0, 3.9269, 9.0044, 15.1349, 22.2466, 27.064, 33.83],
+   "khali": [0, 3.0151, 7.1841, 12.4672, 18.8338, 24.208, 30.26],
+   "hoyoung": [0, 3.3693, 8.0138, 13.8863, 20.9508, 26.86, 33.575],
+   "lara": [0, 4.0052, 8.8418, 14.399, 20.5994, 23.732, 29.665],
+   "ren": [0, 5.0745, 11.0518, 17.7965, 25.2154, 28.492, 35.615],
+   "kinesis": [0, 4.226, 9.5372, 15.8192, 22.9896, 27.336, 34.17],
+   "lethe": [0, 3.8578, 8.846, 14.8687, 21.8553, 26.588, 33.235],
+   "lynn": [0, 3.7287, 8.7747, 15.0707, 22.5657, 28.492, 35.615],
+   "mo-xuan": [0, 3.1328, 7.6508, 13.5522, 20.8357, 27.744, 34.68],
+   "sia-astelle": [0, 2.8353, 7.029, 12.6076, 19.5922, 26.656, 33.32],
+   "erel-light": [0, 5.2179, 11.154, 17.6841, 24.7248, 27.2, 34]
+  }
+ },
+ "destinyAttackPct": {
+  "gain": 6.346,
+  "byClass": {
+   "hero": 6.412,
+   "paladin": 5.89,
+   "dark-knight": 5.788,
+   "fire-poison-mage": 5.776,
+   "ice-lightning-mage": 6.448,
+   "bishop": 6.208,
+   "bow-master": 6.46,
+   "marksman": 6.322,
+   "pathfinder": 6.622,
+   "night-lord": 6.706,
+   "shadower": 5.998,
+   "dual-blade": 6.286,
+   "buccaneer": 6.034,
+   "cannoneer": 6.184,
+   "dawn-warrior": 6.256,
+   "blaze-wizard": 6.154,
+   "wind-archer": 6.448,
+   "night-walker": 6.604,
+   "thunder-breaker": 6.106,
+   "mihile": 6.49,
+   "aran": 6.436,
+   "evan": 5.794,
+   "luminous": 6.214,
+   "phantom": 6.19,
+   "mercedes": 6.544,
+   "shade": 6.166,
+   "zero": 5.908,
+   "battle-mage": 6.004,
+   "wild-hunter": 6.622,
+   "mechanic": 5.89,
+   "demon-slayer": 6.424,
+   "demon-avenger": 6.094,
+   "xenon": 6.454,
+   "hayato": 7.918,
+   "kanna": 7.048,
+   "kaiser": 6.004,
+   "cadena": 6.688,
+   "illium": 6.142,
+   "ark": 6.442,
+   "adele": 6.388,
+   "khali": 6.136,
+   "hoyoung": 6.37,
+   "lara": 6.094,
+   "ren": 6.514,
+   "kinesis": 6.412,
+   "lynn": 6.514,
+   "mo-xuan": 6.448,
+   "sia-astelle": 6.352,
+   "erel-light": 6.4
+  }
+ },
+ "oneHanded": {
+  "hero": 0.93056,
+  "paladin": 0.92537,
+  "dawn-warrior": 0.92537
+ },
+ "notCounted": ["Buff Duration", "seconds of cooldown on the hat", "the chance to skip a cooldown", "the passive skill level and extra target lines of Inner Ability", "the Final Attack and Summon Duration lines of the Legion Artifact", "Weapon Jump, Totalling and Risk Taker as your main ring: since the ring changes nearly everybody wears Restraint and Continuous", "Ephenia's soul for Demon Avenger", "event buffs of Korea and Taiwan"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "lucid-ledger-formula",
+  "version": "2.0.0",
+  "description": "A damage score and boss clear % for every MapleStory class in GMS, also the ones Korea does not have",
+  "type": "module",
+  "license": "MIT",
+  "main": "formula.mjs",
+  "scripts": { "test": "node --test", "example": "node examples/kanna.mjs" },
+  "engines": { "node": ">=20" },
+  "private": true
+}
