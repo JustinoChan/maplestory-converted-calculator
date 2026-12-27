@@ -10,7 +10,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 3190,
+  "line": 3230,
   "from": "HP",
   "party": false
  },
@@ -25,7 +25,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 11960,
+  "line": 12040,
   "from": "HP",
   "party": false
  },
@@ -55,7 +55,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 5970,
+  "line": 6010,
   "from": "HP",
   "party": false
  },
@@ -70,7 +70,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 21780,
+  "line": 21810,
   "from": "older clears",
   "party": false
  },
@@ -85,7 +85,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 2840,
+  "line": 2870,
   "from": "HP",
   "party": false
  },
@@ -100,7 +100,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 12290,
+  "line": 12360,
   "from": "HP",
   "party": false
  },
@@ -115,7 +115,7 @@
    "req": 360,
    "counted": 1.5
   },
-  "line": 6340,
+  "line": 6400,
   "from": "HP",
   "party": false
  },
@@ -130,7 +130,7 @@
    "req": 360,
    "counted": 1.5
   },
-  "line": 8640,
+  "line": 8700,
   "from": "HP",
   "party": false
  },
@@ -160,7 +160,7 @@
    "req": 560,
    "counted": 1.5
   },
-  "line": 7250,
+  "line": 7280,
   "from": "HP",
   "party": false
  },
@@ -175,7 +175,7 @@
    "req": 760,
    "counted": 1.5
   },
-  "line": 8670,
+  "line": 8700,
   "from": "HP",
   "party": false
  },
@@ -190,7 +190,7 @@
    "req": 760,
    "counted": 1.5
   },
-  "line": 17360,
+  "line": 17380,
   "from": "older clears",
   "party": false
  },
@@ -205,7 +205,7 @@
    "req": 730,
    "counted": 1.5
   },
-  "line": 9570,
+  "line": 9640,
   "from": "HP",
   "party": false
  },
@@ -220,7 +220,7 @@
    "req": 730,
    "counted": 1.5
   },
-  "line": 19170,
+  "line": 19260,
   "from": "HP",
   "party": false
  },
@@ -235,7 +235,7 @@
    "req": 850,
    "counted": 1.5
   },
-  "line": 8700,
+  "line": 8740,
   "from": "HP",
   "party": false
  },
@@ -250,7 +250,7 @@
    "req": 850,
    "counted": 1.5
   },
-  "line": 18890,
+  "line": 18910,
   "from": "older clears",
   "party": false
  },
@@ -265,7 +265,7 @@
    "req": 820,
    "counted": 1.5
   },
-  "line": 15320,
+  "line": 15350,
   "from": "HP",
   "party": false
  },
@@ -280,7 +280,7 @@
    "req": 900,
    "counted": 1.5
   },
-  "line": 20570,
+  "line": 20600,
   "from": "older clears",
   "party": false
  },
@@ -325,7 +325,7 @@
    "req": 200,
    "counted": 1.25
   },
-  "line": 26490,
+  "line": 26540,
   "from": "posted clear and HP",
   "party": false
  },
@@ -340,7 +340,7 @@
    "req": 200,
    "counted": 1.25
   },
-  "line": 37220,
+  "line": 37310,
   "from": "timed clears",
   "party": false
  },
@@ -370,7 +370,7 @@
    "req": 200,
    "counted": 1.25
   },
-  "line": 31050,
+  "line": 31080,
   "from": "posted clear and HP",
   "party": false
  },
@@ -385,7 +385,7 @@
    "req": 300,
    "counted": 1.25
   },
-  "line": 50030,
+  "line": 50040,
   "from": "posted clear and HP",
   "party": false
  },
@@ -415,7 +415,7 @@
    "req": 440,
    "counted": 1.25
   },
-  "line": 135570,
+  "line": 135510,
   "from": "HP",
   "party": false
  },
@@ -430,7 +430,7 @@
    "req": 220,
    "counted": 1.25
   },
-  "line": 35070,
+  "line": 35110,
   "from": "posted clear and HP",
   "party": false
  },
@@ -445,7 +445,7 @@
    "req": 320,
    "counted": 1.25
   },
-  "line": 54270,
+  "line": 54300,
   "from": "posted clear and HP",
   "party": false
  },
@@ -475,7 +475,7 @@
    "req": 460,
    "counted": 1.25
   },
-  "line": 141810,
+  "line": 141820,
   "from": "HP",
   "party": false
  },
@@ -490,7 +490,7 @@
    "req": 230,
    "counted": 1.25
   },
-  "line": 39620,
+  "line": 39650,
   "from": "posted clear and HP",
   "party": false
  },
@@ -505,7 +505,7 @@
    "req": 330,
    "counted": 1.25
   },
-  "line": 72220,
+  "line": 72210,
   "from": "posted clear and HP",
   "party": false
  },
@@ -520,7 +520,7 @@
    "req": 350,
    "counted": 1.25
   },
-  "line": 106190,
+  "line": 106200,
   "from": "weakest clears",
   "party": false
  },
@@ -535,7 +535,7 @@
    "req": 480,
    "counted": 1.25
   },
-  "line": 99040,
+  "line": 98970,
   "from": "HP",
   "party": true
  },
@@ -550,7 +550,7 @@
    "req": 400,
    "counted": 1.25
   },
-  "line": 43700,
+  "line": 43740,
   "from": "posted clear and HP",
   "party": false
  },
@@ -595,7 +595,7 @@
    "req": 400,
    "counted": 1.25
   },
-  "line": 71310,
+  "line": 71320,
   "from": "posted clear and HP",
   "party": false
  },
@@ -610,7 +610,7 @@
    "req": 550,
    "counted": 1.25
   },
-  "line": 117330,
+  "line": 117320,
   "from": "posted clear and HP",
   "party": false
  },
@@ -640,7 +640,7 @@
    "req": 500,
    "counted": 1.25
   },
-  "line": 119840,
+  "line": 119850,
   "from": "posted clear and HP",
   "party": false
  },
@@ -700,7 +700,7 @@
    "req": 810,
    "counted": 1.25
   },
-  "line": 124780,
+  "line": 124800,
   "from": "HP",
   "party": true
  }

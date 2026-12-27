@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.4.0 (27 December 2026)
+
+- **What each HEXA core is worth is now measured for 21 classes,** 13 before. New are Battle Mage, Dawn Warrior, Demon Avenger, Hoyoung, Night Lord, Phantom, Shadower and Wind Archer. Blaze Wizard and Kaiser have newer tests, from after the balance update of September 2026. All posts are linked in [DETAILS](DETAILS.md#3-hexa-levels).
+- **What changes:** mostly which core is worth how much for these ten classes. For example Dawn Warrior's first mastery core 5.4% -> 8.8%, Night Lord's second one 5.8% -> 7.9%, Kaiser's second one 3.4% -> 8.5%.
+- Scores with every core at 30 move by at most 0.7%, those with half-built cores by up to 2%, with no core at all by up to 4.4%.
+- The scores of the tested players are as close as before: half within 1.12% (1.09%), nine in ten within 3.34% (3.33%). Among the classes with a new test Demon Avenger, Dawn Warrior and Kaiser were the least exact, and they are closer now: 1.9% (2.1%), 1.6% (1.9%) and 1.7% (1.9%).
+- The average over the classes hardly moved with eight more of them, so it should hold for the classes without a test.
+- **A third clear for Normal First Adversary,** a Lethe with 54,051. Boss lines move by at most 0.5%, those below 15,000 that rest on HP by up to 1.3%.
+
 ## 2.3.1 (27 December 2026)
 
 - **Normal Jupiter 113,000 -> 111,090, Hard Jupiter (party) 126,580 -> 124,780.** The lines count for a character with the full bonus from level and force. Against Jupiter, who is level 295, that takes level 300, and the players behind his clears are mostly level 296 or 297. So his line was too high. A second clear is in as well (a Zero with 115,500 and about a minute left). The line from his HP alone, without these clears, is 111,094.
