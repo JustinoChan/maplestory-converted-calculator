@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.4 (27 December 2026)
+
+- The lines that rest on HP now count full force: 150% damage at the Arcane River bosses, 125% at the Sacred ones, none at Lotus, Damien and the Guardian Angel Slime. Before, all bosses were treated alike. Lucid (Easy, Normal), Will, Gloom, Darknell and Verus Hilla need about 9% less score, Damien and the Slime about 8% more.
+- Four more posted clears: Hard Lucid 21,330 (was 21,760), Normal Malefic Star 69,050 (was 69,980), Extreme Black Mage 96,430 (was 96,270), Easy Kalos unchanged.
+
 ## 2.0.3 (27 December 2026)
 
 - Normal Kaling comes from a posted solo clear of August 2026: 72,360 instead of 70,260. Easy and Extreme Kaling and the lines that rest on HP moved by up to 1.5%.

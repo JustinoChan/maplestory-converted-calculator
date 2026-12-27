@@ -115,4 +115,4 @@ The line is the score that just clears the boss alone in its time limit. `from` 
 1. `timed clears`: Korean solo clears with a time. Each says how much damage a score did per minute, so together they say which score needs the whole time.
 2. `weakest clears`: the 5th percentile of the scores that cleared it alone, for bosses with at least 10 of them.
 3. `posted clear`: a player posted a solo clear with a score, in most cases as the minimum. Of several scores the 5th percentile counts. All are from after 18 June 2026, when Korea cut boss HP and set 20 minutes.
-4. `HP`: the boss's HP next to the bosses above, with what the fight adds: shields, heals, and phases in which you deal more or less damage.
+4. `HP`: the boss's HP next to the bosses above, divided by what full force gives (150% damage for Arcane Force, 110% against the Black Mage, 125% for Sacred Force, nothing for bosses without force), with what the fight adds: shields, heals, and phases in which you deal more or less damage.

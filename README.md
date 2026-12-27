@@ -124,7 +124,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 
 **A boss % is further off than a score.** Damage grows faster than the score: 1% of score is about 2.5% of damage below 80,000, 3% at 100,000 and 4% at 120,000.
 
-**Boss lines.** 23 of the 47 lines come from clears, the other 24 from HP. For 22 of the 23 the line from HP alone would be within 2% for half of them, and 7% off at worst (Hard Black Mage). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP.
+**Boss lines.** 23 of the 47 lines come from clears, the other 24 from HP. For 22 of the 23 the line from HP alone would be within about 2% for half of them, and 7% off at worst (Hard Black Mage). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP. The least certain lines are those of the weekly bosses: only Hard Lucid and Extreme Lotus have clears to go by.
 
 <details><summary>All lines: the score that just clears the boss alone in its time limit</summary>
 
@@ -135,24 +135,24 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Lotus | 3,440 | HP and mechanics |
 | Hard Lotus | 12,470 | HP and mechanics |
 | Extreme Lotus | 64,850 | solo clears with times |
-| Normal Guardian Angel Slime | 5,010 | HP and mechanics |
-| Chaos Guardian Angel Slime | 17,090 | HP and mechanics |
-| Normal Damien | 2,800 | HP and mechanics |
-| Hard Damien | 11,640 | HP and mechanics |
-| Easy Lucid | 7,290 | HP and mechanics |
-| Normal Lucid | 9,810 | HP and mechanics |
-| Hard Lucid | 21,760 | a solo clear a player posted |
-| Easy Will | 8,350 | HP and mechanics |
-| Normal Will | 9,930 | HP and mechanics |
-| Hard Will | 19,450 | HP and mechanics |
-| Normal Gloom | 10,010 | HP and mechanics |
-| Chaos Gloom | 19,620 | HP and mechanics |
-| Normal Darknell | 10,160 | HP and mechanics |
-| Hard Darknell | 21,540 | HP and mechanics |
-| Normal Verus Hilla | 16,930 | HP and mechanics |
-| Hard Verus Hilla | 22,530 | HP and mechanics |
+| Normal Guardian Angel Slime | 5,410 | HP and mechanics |
+| Chaos Guardian Angel Slime | 18,460 | HP and mechanics |
+| Normal Damien | 3,020 | HP and mechanics |
+| Hard Damien | 12,580 | HP and mechanics |
+| Easy Lucid | 6,590 | HP and mechanics |
+| Normal Lucid | 8,920 | HP and mechanics |
+| Hard Lucid | 21,320 | a solo clear a player posted |
+| Easy Will | 7,570 | HP and mechanics |
+| Normal Will | 9,020 | HP and mechanics |
+| Hard Will | 17,780 | HP and mechanics |
+| Normal Gloom | 9,100 | HP and mechanics |
+| Chaos Gloom | 17,930 | HP and mechanics |
+| Normal Darknell | 9,240 | HP and mechanics |
+| Hard Darknell | 19,690 | HP and mechanics |
+| Normal Verus Hilla | 15,450 | HP and mechanics |
+| Hard Verus Hilla | 20,600 | HP and mechanics |
 | Hard Black Mage | 25,890 | a solo clear a player posted |
-| Extreme Black Mage | 96,270 | a solo clear a player posted |
+| Extreme Black Mage | 96,430 | a solo clear a player posted |
 | Normal Seren | 26,670 | a solo clear a player posted |
 | Hard Seren | 37,790 | solo clears with times |
 | Extreme Seren | 105,410 | solo clears with times |
@@ -171,7 +171,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Easy Bellona | 43,630 | a solo clear a player posted |
 | Normal Bellona | 85,760 | the weakest solo clears |
 | Hard Bellona | 123,480 | the weakest solo clears |
-| Normal Malefic Star | 69,980 | a solo clear a player posted |
+| Normal Malefic Star | 69,050 | a solo clear a player posted |
 | Hard Malefic Star | 119,700 | a solo clear a player posted |
 | Normal Limbo | 101,700 | a solo clear a player posted |
 | Hard Limbo | 120,450 | a solo clear a player posted |
