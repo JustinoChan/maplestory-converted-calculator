@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.7.0 (27 December 2026)
+
+- **The boss lines were checked on 74 solo clears that they were not made from.** Players of the Korean class boards posted them from August to December 2026. On seven bosses the lines are 1.3% too high to 0.4% too low, 0.8% on average ([the list](DETAILS.md#7-boss-lines)).
+- **More clears for the lines that rested on a few.** Hard Limbo now has 11, Hard Malefic Star 6, Normal First Adversary, Hard Baldrix and Extreme Black Mage 5 each, Normal Jupiter 4.
+- **Every posted clear has a vote.** Before, all clears of a boss together counted as much as the estimate from HP, however many there were.
+- What changes: Hard Baldrix 132,400 -> 128,750, Extreme Black Mage 96,430 -> 93,970, Normal First Adversary 54,310 -> 52,940, Normal Malefic Star 71,360 -> 69,870, Easy Bellona 43,960 -> 43,160, Easy Kaling 39,830 -> 39,290, Normal Jupiter 111,090 -> 109,600, Hard Limbo 119,870 -> 118,540. Easy First Adversary goes up by 1.0%. The others move by at most 1.1%.
+- Scores do not change.
+
 ## 2.6.0 (27 December 2026)
 
 - **The repo has a new name:** MapleStory Converted Calculator. It was called Lucid Ledger formula.
