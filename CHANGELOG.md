@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.1 (27 December 2026)
+
+- **Chaos Gloom goes back to 19,480 (HP), Normal Gloom to 9,890.** 2.1.0 raised them by 3% because of one clear. Others beat her in the same weeks with less, so that clear was not near the minimum.
+- Three more dated clears of Extreme Lotus (Ark, Evan, Shade) in the share a month. Lines move by 0.1% at most.
+
 ## 2.1.0 (27 December 2026)
 
 - **A new kind of line: `older clears`.** Five weekly bosses had a line from HP alone. They now also use solo clears from mid 2025, put into today's HP, time and scores. On eight bosses with a known line this is 2.0% off, HP alone 3.8% (DETAILS has the test).
