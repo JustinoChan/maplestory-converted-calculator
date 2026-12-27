@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.5 (27 December 2026)
+
+- **Hard Limbo 120,450 -> 118,380.** A Kaiser posted 117,470 as the minimum in September 2026, a Night Lord cleared with 121,800.
+- **Hard Malefic Star 120,360 -> 118,940.** A Ren cleared with 118,200 in July 2026.
+- Normal Baldrix gets an older clear next to HP. The two agree to 0.3% (107,640 and 107,950).
+- Two more checks: an Ark at Normal Kaling, not used for her line, comes out 0.5% off it. A mage who missed Normal Kalos by 2.3% damage puts the need at 50,710, 1% above the line.
+
 ## 2.1.4 (27 December 2026)
 
 - **Hard Verus Hilla 21,090 -> 20,740, Normal 15,820 -> 15,550.** A Lethe beat her with 21,000 after the change of June 2026 and still had a burst left.
