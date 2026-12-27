@@ -55,7 +55,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 5420,
+  "line": 5950,
   "from": "HP",
   "party": false
  },
@@ -70,7 +70,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 18480,
+  "line": 21350,
   "from": "HP",
   "party": false
  },
@@ -205,7 +205,7 @@
    "req": 730,
    "counted": 1.5
   },
-  "line": 9110,
+  "line": 9870,
   "from": "HP",
   "party": false
  },
@@ -220,7 +220,7 @@
    "req": 730,
    "counted": 1.5
   },
-  "line": 17950,
+  "line": 19430,
   "from": "HP",
   "party": false
  },

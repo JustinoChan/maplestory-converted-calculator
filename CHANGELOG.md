@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.6 (27 December 2026)
+
+- Gloom's line now counts that only a tenth of the damage gets through while its eye is covered, about 20 of every 55 seconds (+8%).
+- The Guardian Angel Slime's line now counts its healing (1% every 30 seconds, 60 on Normal) and that it takes 85% of the damage outside its groggy phase (+16% on Chaos, +10% on Normal).
+- Neither boss has a clear with a score to test this with. Four clears by one class do agree on Chaos Gloom: they took 1.24 times the Combat Power of Hard Will, and our lines now say 1.24 as well (1.02 before).
+
 ## 2.0.5 (27 December 2026)
 
 - The lines of Bellona and the Malefic Star now count that most players near them have a maxed Arteria symbol (20% damage there), as the other Grandis bosses already did with theirs. They rise by up to 0.55%.
