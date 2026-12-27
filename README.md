@@ -124,7 +124,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 
 **A boss % is further off than a score.** Damage grows faster than the score: 1% of score is about 2.5% of damage below 80,000, 3% at 100,000 and 4% at 120,000.
 
-**Boss lines.** 23 of the 47 lines come from clears, the other 24 from HP. For 22 of the 23 the line from HP alone would be within about 2% for half of them, and 7% off at worst (Hard Black Mage). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP. The least certain lines are those of the weekly bosses: only Hard Lucid and Extreme Lotus have clears to go by.
+**Boss lines.** 23 of the 47 lines come from clears, the other 24 from HP. For 22 of the 23 the line from HP alone would be within about 2% for half of them, and 7% off at worst (Hard Black Mage). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP. The least certain lines are those of the weekly bosses: only Hard Lucid and Extreme Lotus have clears to go by. Older clears do support how they stand next to each other, within about 4% (see [DETAILS](DETAILS.md)).
 
 <details><summary>All lines: the score that just clears the boss alone in its time limit</summary>
 
@@ -135,8 +135,8 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Lotus | 3,440 | HP and mechanics |
 | Hard Lotus | 12,470 | HP and mechanics |
 | Extreme Lotus | 64,850 | solo clears with times |
-| Normal Guardian Angel Slime | 6,230 | HP and mechanics |
-| Chaos Guardian Angel Slime | 21,980 | HP and mechanics |
+| Normal Guardian Angel Slime | 6,470 | HP and mechanics |
+| Chaos Guardian Angel Slime | 22,820 | HP and mechanics |
 | Normal Damien | 3,020 | HP and mechanics |
 | Hard Damien | 12,590 | HP and mechanics |
 | Easy Lucid | 6,600 | HP and mechanics |
@@ -191,7 +191,7 @@ Please keep in mind:
 - **Two bosses have a party's line** (`party` in the result): Extreme Kaling and Hard Jupiter. 100% there means that a full party of players like you has enough damage.
 - **No real GMS clear has confirmed the class part yet.** Yours can: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
 - **The same stats count 11% less here than in Korea,** because GMS still has the skills from before September 2026. That is an estimate from GMS tests against Korean clears.
-- **Hard Black Mage, Bellona, Baldrix and Mayrin** are the least certain lines. Their HP is a community estimate or changed not long ago. Hard Black Mage rests on three posted solo clears that nobody called the minimum, so he may need less. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move their lines by about 5% either way.
+- **Hard Black Mage, Bellona, Baldrix and Mayrin** are the least certain lines. Their HP is a community estimate or changed not long ago. Hard Black Mage rests on three posted solo clears that nobody called the minimum, so he may need less. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move their lines by about 5% either way. For the Slime the guess follows two older clears.
 - **Only the Origin, Ascent and first two mastery cores differ by class.** Nobody has measured the others for each class. Sia Astelle and Erel Light have one test each.
 - Scores above about 145,000 are beyond every clear we have.
 

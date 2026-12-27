@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.8 (27 December 2026)
+
+- New in DETAILS: a check of the weekly bosses with older clears by one class at a time. Hard Darknell, Chaos Gloom, Hard Verus Hilla, Hard Lucid and Hard Seren stand next to Hard Will as our lines say, within about 4%.
+- The Guardian Angel Slime was 5 and 9% too low in that check. The time it is gone during its waves now counts for more (Chaos and Normal +4%).
+
 ## 2.0.7 (27 December 2026)
 
 - Correction for the Guardian Angel Slime: it heals 2% in each round of a fight and a wave (1% on Normal), so 19% in 20 minutes and not the 30% that 2.0.6 used. In exchange the line now counts that it is gone during the waves, about 39 of every 129 seconds. Chaos goes up by 3%, Normal by 5%.

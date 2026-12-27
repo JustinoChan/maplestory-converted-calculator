@@ -118,3 +118,19 @@ The line is the score that just clears the boss alone in its time limit. `from` 
 2. `weakest clears`: the 5th percentile of the scores that cleared it alone, for bosses with at least 10 of them.
 3. `posted clear`: a player posted a solo clear with a score, in most cases as the minimum. Of several scores the 5th percentile counts. All are from after 18 June 2026, when Korea cut boss HP and set 20 minutes.
 4. `HP`: the boss's HP next to the bosses above, divided by what full force gives (150% damage for Arcane Force, 110% against the Black Mage, 125% for Sacred Force, nothing for bosses without force), with what the fight adds: shields, heals, and phases in which you deal more or less damage.
+
+**A check with older clears.** Before 18 June 2026 these bosses had about a third more HP and 30 minutes, so they asked for nearly the same damage per second as today. Scores of that time cannot be used as lines, because the score itself has changed since. But clears by one class still tell how the bosses stand next to each other. Scaled to today's HP and time, next to Hard Will:
+
+| Clear | From the clears | Our lines | Off |
+|---|---|---|---|
+| Evan, Hard Darknell | 1.10 | 1.11 | +0.7% |
+| Evan, Hard Verus Hilla | 1.21 | 1.16 | -4.2% |
+| Evan, Hard Lucid | 1.18 | 1.20 | +1.4% |
+| Ren, Hard Verus Hilla | 1.18 | 1.16 | -2.0% |
+| Ren, Hard Lucid | 1.21 | 1.20 | -1.3% |
+| Ren, Chaos Gloom | 1.14 | 1.09 | -3.8% |
+| Ren, Hard Seren | 2.18 | 2.12 | -2.7% |
+| Ren, Chaos Guardian Angel Slime | 1.35 and 1.30 | 1.28 | -5.1% and -1.6% |
+| Ren, Hard Black Mage | 1.74 | 1.46 | -16.4% |
+
+Only the Slime was adjusted after this check, so it is no test for that boss. The Black Mage had 60 minutes then, and the player had more than ten of them left. His line rests on newer clears at lower scores.
