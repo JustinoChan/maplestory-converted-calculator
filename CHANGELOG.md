@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.9 (27 December 2026)
+
+- Correction in the check with older clears (DETAILS): a fight of 30 minutes also had more heals, shields and Dawns than one of 20. With that counted, Hard Seren is 0.6% off (was 2.7%), the Slime 2.1 and 1.5% (was 5.1 and 1.6%) and Hard Black Mage 6.5% (was 16.4%). Before 2.0.8 the Slime was 2 and 6% too low, not 5 and 9%.
+- The check now says how much the scale of the scores moved over time, and what it assumes about Hard Lucid.
+- No line changes.
+
 ## 2.0.8 (27 December 2026)
 
 - New in DETAILS: a check of the weekly bosses with older clears by one class at a time. Hard Darknell, Chaos Gloom, Hard Verus Hilla, Hard Lucid and Hard Seren stand next to Hard Will as our lines say, within about 4%.

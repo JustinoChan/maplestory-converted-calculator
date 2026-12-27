@@ -119,7 +119,7 @@ The line is the score that just clears the boss alone in its time limit. `from` 
 3. `posted clear`: a player posted a solo clear with a score, in most cases as the minimum. Of several scores the 5th percentile counts. All are from after 18 June 2026, when Korea cut boss HP and set 20 minutes.
 4. `HP`: the boss's HP next to the bosses above, divided by what full force gives (150% damage for Arcane Force, 110% against the Black Mage, 125% for Sacred Force, nothing for bosses without force), with what the fight adds: shields, heals, and phases in which you deal more or less damage.
 
-**A check with older clears.** Before 18 June 2026 these bosses had about a third more HP and 30 minutes, so they asked for nearly the same damage per second as today. Scores of that time cannot be used as lines, because the score itself has changed since. But clears by one class still tell how the bosses stand next to each other. Scaled to today's HP and time, next to Hard Will:
+**A check with older clears.** Before 18 June 2026 these bosses had about a third more HP and 30 minutes, so they asked for nearly the same damage per second as today. Scores of that time cannot be used as lines, because the score itself has changed since. But clears by one class still tell how the bosses stand next to each other. Scaled to today's HP and time, with the heals and shields that a longer fight adds, next to Hard Will:
 
 | Clear | From the clears | Our lines | Off |
 |---|---|---|---|
@@ -128,9 +128,9 @@ The line is the score that just clears the boss alone in its time limit. `from` 
 | Evan, Hard Lucid | 1.18 | 1.20 | +1.4% |
 | Ren, Hard Verus Hilla | 1.18 | 1.16 | -2.0% |
 | Ren, Hard Lucid | 1.21 | 1.20 | -1.3% |
-| Ren, Chaos Gloom | 1.14 | 1.09 | -3.8% |
-| Ren, Hard Seren | 2.18 | 2.12 | -2.7% |
-| Ren, Chaos Guardian Angel Slime | 1.35 and 1.30 | 1.28 | -5.1% and -1.6% |
-| Ren, Hard Black Mage | 1.74 | 1.46 | -16.4% |
+| Ren, Chaos Gloom | 1.14 | 1.09 | -4.0% |
+| Ren, Hard Seren | 2.11 | 2.12 | +0.6% |
+| Ren, Chaos Guardian Angel Slime | 1.31 and 1.26 | 1.28 | -2.1% and +1.5% |
+| Ren, Hard Black Mage | 1.56 | 1.46 | -6.5% |
 
-Only the Slime was adjusted after this check, so it is no test for that boss. The Black Mage had 60 minutes then, and the player had more than ten of them left. His line rests on newer clears at lower scores.
+The scale of the scores kept moving: clears of spring 2025 read 16 to 18% above today's lines, those from November 2025 on 0 to 4%. All clears in the table seem to be from the middle of 2025, but we do not know every date, so a few percent of the gaps can come from that. Only the Slime was adjusted after this check, so it is no test for that boss. For Hard Lucid we assume that her last phase lost as much HP as the rest. Sources disagree on that, and if it had kept its old HP these clears would say 1.35 and 1.39. The Black Mage had 60 minutes then, and the player had more than ten of them left. His line rests on newer clears at lower scores.
