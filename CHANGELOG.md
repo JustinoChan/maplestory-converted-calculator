@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.6 (27 December 2026)
+
+- **Hard Verus Hilla 20,730 -> 20,880, Normal 15,550 -> 15,660.** A burst left at the end now counts as one minute, not two: a burst is about half of what two minutes deal (a guess, as for Gloom).
+- The 2.4% of the test holds when the weight of the older clears is worked out without the hidden boss too.
+
 ## 2.1.5 (27 December 2026)
 
 - **Hard Limbo 120,450 -> 118,380.** A Kaiser posted 117,470 as the minimum in September 2026, a Night Lord cleared with 121,800.

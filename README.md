@@ -135,8 +135,8 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Lotus | 3,440 | HP and mechanics |
 | Hard Lotus | 12,470 | HP and mechanics |
 | Extreme Lotus | 64,850 | solo clears with times |
-| Normal Guardian Angel Slime | 6,550 | HP and mechanics |
-| Chaos Guardian Angel Slime | 23,090 | older solo clears and HP |
+| Normal Guardian Angel Slime | 6,540 | HP and mechanics |
+| Chaos Guardian Angel Slime | 23,080 | older solo clears and HP |
 | Normal Damien | 3,020 | HP and mechanics |
 | Hard Damien | 12,570 | HP and mechanics |
 | Easy Lucid | 6,580 | HP and mechanics |
@@ -144,13 +144,13 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Hard Lucid | 21,320 | a solo clear a player posted |
 | Easy Will | 7,560 | HP and mechanics |
 | Normal Will | 9,010 | HP and mechanics |
-| Hard Will | 17,760 | older solo clears and HP |
+| Hard Will | 17,750 | older solo clears and HP |
 | Normal Gloom | 9,850 | HP and mechanics |
 | Chaos Gloom | 19,390 | HP and mechanics |
 | Normal Darknell | 8,920 | HP and mechanics |
-| Hard Darknell | 19,020 | older solo clears and HP |
-| Normal Verus Hilla | 15,550 | HP and mechanics |
-| Hard Verus Hilla | 20,730 | older solo clears and HP |
+| Hard Darknell | 19,010 | older solo clears and HP |
+| Normal Verus Hilla | 15,660 | HP and mechanics |
+| Hard Verus Hilla | 20,880 | older solo clears and HP |
 | Hard Black Mage | 25,890 | a solo clear a player posted |
 | Extreme Black Mage | 96,430 | a solo clear a player posted |
 | Normal Seren | 26,670 | a solo clear a player posted |
@@ -175,7 +175,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Hard Malefic Star | 118,940 | a solo clear a player posted |
 | Normal Limbo | 101,700 | a solo clear a player posted |
 | Hard Limbo | 118,380 | a solo clear a player posted |
-| Normal Baldrix | 107,680 | older solo clears and HP |
+| Normal Baldrix | 107,670 | older solo clears and HP |
 | Hard Baldrix | 132,340 | a solo clear a player posted |
 | Normal Jupiter | 113,010 | a solo clear a player posted |
 | Hard Jupiter (party) | 127,260 | HP and mechanics |
