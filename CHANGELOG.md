@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.10.0 (27 December 2026)
+
+- **Bosses without clears learn more from their other difficulties** ([how](DETAILS.md#7-boss-lines)). Every other difficulty counts by how sure its line is, also one with a few clears. Foretelling each of 27 lines from the others misses by 4.1% of damage in the middle. Before it was 4.8%.
+- **Failed runs count.** Ten that ended with 5% or less of the boss's HP left are in the boss lines, each as a win over that much less HP.
+- What changes: Normal Lotus 3,090 -> 3,130, Hard Lotus 11,670 -> 11,820, Normal Guardian Angel Slime 5,810 -> 5,710, Normal Darknell 8,610 -> 8,150, Normal Verus Hilla 14,670 -> 14,320, Hard Black Mage 25,840 -> 26,190. All other lines move by at most 0.5%, class numbers by at most 0.4%.
+- Scores do not change.
+
 ## 2.9.0 (27 December 2026)
 
 - **25 clears with a wrong score are out.** The archived clears of Hard Kaling have scores that do not fit their characters ([why](DETAILS.md#7-boss-lines)). The score never used them, the boss lines did. Without them half of 630 clears come within 3.4% of the damage they needed, each judged by numbers it was not part of. Before it was 4.2%, on 655 clears.
