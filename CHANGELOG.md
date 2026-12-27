@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.0 (27 December 2026)
+
+- **Scores are closer.** Half of the players are now within 1.1% and nine in ten within 3.6% (1.4% and 5.1% before), each left out of the numbers they were tested on. From full stats it is 1.0% and 4.0% (1.2% and 4.9% before).
+- **Why:** 22 of the 326 Korean clears did not fit their characters. All are of Hard Kaling, all with a score near 100,000, but the characters that NEXON saved that day have up to 2.6 times the Combat Power that goes with it. We took out the whole group, not only the bad ones. Part of the better figures is just that these are gone. The other 304 players alone went from 1.24% to 1.10% and from 3.9% to 3.6%, so the rest is real. The largest change by class is Kain, 4.9% off before and 2.2% now.
+- **HEXA cores:** Origin and Ascent now rest on how much of the damage they did in GMS dummy tests (4.8% and 9.5%). The Ascent skill and the boost cores count for more than before, the mastery cores for less. With all cores levelled a character now reads up to 3% higher. We checked that on the 304 players: at the same class and score, the old numbers read those with levelled cores 1 to 3% too low, the new ones do not.
+- **Boss lines:** those that rest on HP go down, by 4 to 9% for Lotus, Damien, Easy and Normal Lucid, Normal Gloom and the Normal Guardian Angel Slime, by less for the others. Lines with clears move by at most 2%. The low end stays uncertain: we have few clears below 60,000.
+
 ## 2.1.12 (27 December 2026)
 
 - **Correction: older clears are less exact than we said.** The test with a whole boss hidden compared them with lines that already had some HP in them. Against the newer clears alone they are 3.3% off, not 2.4%, and together with HP 3.3%, not 2.3%. HP alone is 5.3% off on those lines, not 4.6%. About 2% of that is the error of the posted clears we compare with. The lines do not change: every weight from 65% to 100% does about equally well.
