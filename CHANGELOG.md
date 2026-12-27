@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.3 (27 December 2026)
+
+- Normal Kaling comes from a posted solo clear of August 2026: 72,360 instead of 70,260. Easy and Extreme Kaling and the lines that rest on HP moved by up to 1.5%.
+
 ## 2.0.2 (27 December 2026)
 
 - Easy and Normal Lucid no longer take over what the clears of Hard say. The 45 seconds of her third phase decide Hard, and the other two do not have it.
