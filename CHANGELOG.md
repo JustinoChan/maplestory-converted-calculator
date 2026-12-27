@@ -4,6 +4,7 @@
 
 - **The repo has a new name:** MapleStory Converted Calculator. It was called Lucid Ledger formula.
 - **Heroic characters with only a Combat Power got too much.** The final damage of a Heroic world was added on top, but the game already has it in Combat Power. [Seven Heroic characters](DETAILS.md#from-combat-power-alone) show it. For a level 285 character with every core at 30 the score falls by 8 to 14%, and the boss % by about 31%. With full stats nothing changes: there `heroic: true` is still needed.
+- In GMS, plan on 120 to 150% (it said 140). Three more clears that took the whole time come out at 130 to 170%.
 - Looked at Kanna's free skills by chance: her number is an average over whole runs already, so it stays. [What luck does to her](DETAILS.md#5-class-and-attack-speed).
 - The README says at the top how much clear data there is, and what Korean data does not show: familiars and Heroic worlds.
 
