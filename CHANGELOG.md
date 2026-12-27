@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.9.0 (27 December 2026)
+
+- **25 clears with a wrong score are out.** The archived clears of Hard Kaling have scores that do not fit their characters ([why](DETAILS.md#7-boss-lines)). The score never used them, the boss lines did. Without them half of 630 clears come within 3.4% of the damage they needed, each judged by numbers it was not part of. Before it was 4.2%, on 655 clears.
+- **Every boss has its own luck.** Clears of Extreme Lotus and Hard Lucid lie much further apart than those of other bosses, so a single one of them says less now.
+- With all but 16 clears hidden a line moves by 0.4% (it was 0.9%), with all but eight by 0.9%.
+- What changes: Hard Kaling 105,230 -> 106,760, Hard Lucid 19,270 -> 19,610, Hard Darknell 15,940 -> 16,190. All other lines move by at most 0.9%, and so do the class numbers.
+- Scores do not change.
+
 ## 2.8.0 (27 December 2026)
 
 - **One model for about 750 solo clears.** It works out the boss lines and the class numbers together, from every clear that Korean players posted with a score since 18 June 2026 ([how](DETAILS.md#7-boss-lines)). Before, a boss with few clears got a mix of the lowest scores and HP, whatever the class.
