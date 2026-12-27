@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2 (27 December 2026)
+
+- Easy and Normal Lucid no longer take over what the clears of Hard say. The 45 seconds of her third phase decide Hard, and the other two do not have it.
+
 ## 2.0.1 (27 December 2026)
 
 - Nine more boss lines come from solo clears that players posted: Hard Lucid, Normal Seren, Hard Black Mage, Normal Kalos, Normal First Adversary, Easy Bellona, Hard Malefic Star, Normal Limbo and Normal Jupiter. The largest changes are Hard Black Mage, from 29,480 to 25,890, and Hard Lucid, from 19,300 to 21,760.

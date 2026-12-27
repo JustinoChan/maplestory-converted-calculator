@@ -124,7 +124,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 
 **A boss % is further off than a score.** Damage grows faster than the score: 1% of score is about 2.5% of damage below 80,000, 3% at 100,000 and 4% at 120,000.
 
-**Boss lines.** 22 of the 47 lines come from clears, the other 25 from HP. For those 22 the line from HP alone would be within 2% for half of them, and 11% off at worst (Hard Lucid).
+**Boss lines.** 22 of the 47 lines come from clears, the other 25 from HP. For 21 of those the line from HP alone would be within 2% for half of them, and 7% off at worst (Hard Black Mage). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP.
 
 <details><summary>All lines: the score that just clears the boss alone in its time limit</summary>
 
@@ -135,22 +135,22 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Lotus | 3,440 | HP and mechanics |
 | Hard Lotus | 12,470 | HP and mechanics |
 | Extreme Lotus | 64,850 | solo clears with times |
-| Normal Guardian Angel Slime | 5,050 | HP and mechanics |
-| Chaos Guardian Angel Slime | 17,230 | HP and mechanics |
-| Normal Damien | 2,820 | HP and mechanics |
-| Hard Damien | 11,740 | HP and mechanics |
-| Easy Lucid | 8,170 | HP and mechanics |
-| Normal Lucid | 11,000 | HP and mechanics |
+| Normal Guardian Angel Slime | 5,000 | HP and mechanics |
+| Chaos Guardian Angel Slime | 17,060 | HP and mechanics |
+| Normal Damien | 2,790 | HP and mechanics |
+| Hard Damien | 11,630 | HP and mechanics |
+| Easy Lucid | 7,280 | HP and mechanics |
+| Normal Lucid | 9,800 | HP and mechanics |
 | Hard Lucid | 21,760 | a solo clear a player posted |
-| Easy Will | 8,420 | HP and mechanics |
-| Normal Will | 10,010 | HP and mechanics |
-| Hard Will | 19,620 | HP and mechanics |
-| Normal Gloom | 10,100 | HP and mechanics |
-| Chaos Gloom | 19,780 | HP and mechanics |
-| Normal Darknell | 10,240 | HP and mechanics |
-| Hard Darknell | 21,720 | HP and mechanics |
-| Normal Verus Hilla | 17,070 | HP and mechanics |
-| Hard Verus Hilla | 22,720 | HP and mechanics |
+| Easy Will | 8,340 | HP and mechanics |
+| Normal Will | 9,910 | HP and mechanics |
+| Hard Will | 19,430 | HP and mechanics |
+| Normal Gloom | 10,000 | HP and mechanics |
+| Chaos Gloom | 19,600 | HP and mechanics |
+| Normal Darknell | 10,150 | HP and mechanics |
+| Hard Darknell | 21,510 | HP and mechanics |
+| Normal Verus Hilla | 16,910 | HP and mechanics |
+| Hard Verus Hilla | 22,500 | HP and mechanics |
 | Hard Black Mage | 25,890 | a solo clear a player posted |
 | Extreme Black Mage | 96,270 | a solo clear a player posted |
 | Normal Seren | 26,670 | a solo clear a player posted |
