@@ -97,7 +97,7 @@ damage against 380% = damage × max(0, 1 − 3.8 × defence left) ÷ defence par
 
 With `awakenBug: true` Lynn counts with 1.192 (`lynnWithAwakenBug`) instead of 1.048. That is the row of the same sheet in which she uses [Focus] Awaken on herself, which needs somebody else in the party.
 
-**Checked on GMS solo clears.** A player who won dealt at least the damage of the boss, so our % for that day should not be below 100. These are solo clears whose players posted their Maplescouter score. All are from before 11 November 2026, when GMS cut the bosses' HP and the time to 20 minutes (v.272), so they count with the HP and the 30 minutes of that day, and with the 1% a month that scores of that time read higher ([section 7](#7-boss-lines)):
+**Checked on GMS solo clears.** A player who won dealt at least the damage of the boss, so our % for that day should not be below 100. These are solo clears whose players posted their Maplescouter score. All are from before 11 November 2026, when GMS cut the bosses' HP and the time to 20 minutes (v.272), so they count with the HP and the 30 minutes of that day, and with the 1% a month that scores of that time read higher ([section 7](#7-boss-lines)). Maplescouter counts everybody with Korean skills, so a posted score counts with 11% less damage here, like all GMS stats:
 
 | Class | Boss | Score | When | Our % | |
 | --- | --- | ---: | --- | ---: | --- |
