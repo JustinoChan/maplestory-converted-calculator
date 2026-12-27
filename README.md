@@ -135,47 +135,47 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Lotus | 3,440 | HP and mechanics |
 | Hard Lotus | 12,470 | HP and mechanics |
 | Extreme Lotus | 64,850 | solo clears with times |
-| Normal Guardian Angel Slime | 6,210 | HP and mechanics |
-| Chaos Guardian Angel Slime | 21,910 | older solo clears and HP |
+| Normal Guardian Angel Slime | 6,200 | HP and mechanics |
+| Chaos Guardian Angel Slime | 21,880 | older solo clears and HP |
 | Normal Damien | 3,050 | HP and mechanics |
 | Hard Damien | 12,690 | HP and mechanics |
 | Easy Lucid | 6,650 | HP and mechanics |
 | Normal Lucid | 8,990 | HP and mechanics |
 | Hard Lucid | 21,320 | solo clears players posted |
-| Easy Will | 7,490 | HP and mechanics |
-| Normal Will | 8,920 | HP and mechanics |
-| Hard Will | 17,580 | older solo clears and HP |
+| Easy Will | 7,430 | HP and mechanics |
+| Normal Will | 8,860 | HP and mechanics |
+| Hard Will | 17,450 | older solo clears and HP |
 | Normal Gloom | 9,940 | HP and mechanics |
 | Chaos Gloom | 19,580 | HP and mechanics |
-| Normal Darknell | 8,880 | HP and mechanics |
-| Hard Darknell | 18,910 | older solo clears and HP |
-| Normal Verus Hilla | 15,540 | HP and mechanics |
-| Hard Verus Hilla | 20,720 | older solo clears and HP |
+| Normal Darknell | 8,900 | HP and mechanics |
+| Hard Darknell | 18,970 | older solo clears and HP |
+| Normal Verus Hilla | 15,500 | HP and mechanics |
+| Hard Verus Hilla | 20,660 | older solo clears and HP |
 | Hard Black Mage | 25,890 | solo clears players posted |
 | Extreme Black Mage | 96,430 | solo clears players posted |
 | Normal Seren | 26,730 | posted solo clears and HP |
 | Hard Seren | 37,790 | solo clears with times |
 | Extreme Seren | 105,410 | solo clears with times |
-| Easy Kalos | 31,220 | posted solo clears and HP |
-| Normal Kalos | 50,020 | posted solo clears and HP |
+| Easy Kalos | 31,180 | posted solo clears and HP |
+| Normal Kalos | 49,960 | posted solo clears and HP |
 | Chaos Kalos | 91,630 | solo clears with times |
 | Extreme Kalos | 137,080 | HP and mechanics |
 | Easy First Adversary | 35,160 | posted solo clears and HP |
-| Normal First Adversary | 54,430 | posted solo clears and HP |
+| Normal First Adversary | 54,100 | posted solo clears and HP |
 | Hard First Adversary | 108,750 | solo clears with times |
 | Extreme First Adversary | 143,450 | HP and mechanics |
-| Easy Kaling | 39,770 | posted solo clears and HP |
-| Normal Kaling | 71,870 | posted solo clears and HP |
+| Easy Kaling | 39,760 | posted solo clears and HP |
+| Normal Kaling | 71,940 | posted solo clears and HP |
 | Hard Kaling | 106,530 | the weakest solo clears |
 | Extreme Kaling (party) | 99,090 | HP and mechanics |
 | Easy Bellona | 43,650 | posted solo clears and HP |
 | Normal Bellona | 85,760 | the weakest solo clears |
 | Hard Bellona | 124,120 | the weakest solo clears |
-| Normal Malefic Star | 70,840 | posted solo clears and HP |
+| Normal Malefic Star | 70,810 | posted solo clears and HP |
 | Hard Malefic Star | 118,070 | posted solo clears and HP |
-| Normal Limbo | 99,360 | posted solo clears and HP |
+| Normal Limbo | 99,330 | posted solo clears and HP |
 | Hard Limbo | 120,360 | posted solo clears and HP |
-| Normal Baldrix | 107,490 | older solo clears and HP |
+| Normal Baldrix | 107,440 | older solo clears and HP |
 | Hard Baldrix | 132,340 | solo clears players posted |
 | Normal Jupiter | 113,010 | solo clears players posted |
 | Hard Jupiter (party) | 127,260 | HP and mechanics |

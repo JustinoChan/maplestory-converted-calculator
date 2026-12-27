@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.11 (27 December 2026)
+
+- **Three more boss-specific scores are out** (see the correction in 2.1.10): one Ren's Hard Will, Hard Darknell and Hard Verus Hilla. Hard Will 17,580 -> 17,450, Hard Darknell 18,910 -> 18,970, Hard Verus Hilla 20,720 -> 20,660.
+- **One rule for solo clears.** A post that gives one character's score as the minimum counts as solo. Before, some were left out because they did not say it, while others in the data did not say it either. That brings in a Demon Avenger and a second Ren at Normal First Adversary (54,430 -> 54,100) and an Evan at Normal Kaling.
+- **Normal Kaling has three classes with older clears now**, after her HP cut of March 2026 was counted in. They agree with her line, which moves by 0.1%.
+- In the test with a whole boss hidden, older clears alone are 2.4% off, together with HP 2.3%.
+
 ## 2.1.10 (27 December 2026)
 
 - **Normal Kalos 48,920 -> 50,020.** Version 2.1.9 had put him too low. A third clear since June 2026 (Ice/Lightning mage, 50,900) and an Evan's of March 2025 are new, and the line is back at what players clear him with.

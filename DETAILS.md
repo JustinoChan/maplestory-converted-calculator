@@ -127,9 +127,9 @@ The line is the score that just clears the boss alone in its time limit. `from` 
 |---|---|---|
 | One posted clear (none of these is used for a line) | 8 clears | 2.0% |
 | HP and the boss's other difficulties | 7 lines | 1.0% |
-| Older clears | 3 lines | 1.8% |
+| Older clears | 3 lines | 1.9% |
 
-The 1.0% is on the kind side: some of these lines stand next to each other, and without those pairs it is about 1.5%. So a posted clear is no better than the other two, and the middle of all of them should be closer than any one. We cannot prove that gain for a single boss. The largest changes were Normal First Adversary (+4.6%), Normal Limbo (-2.3%) and Normal Malefic Star (+2.2%).
+The 1.0% is on the kind side: some of these lines stand next to each other, and without those pairs it is about 1.5%. So a posted clear is no better than the other two, and the middle of all of them should be closer than any one. We cannot prove that gain for a single boss. The largest changes were Normal First Adversary (+4.0%), Normal Limbo (-2.3%) and Normal Malefic Star (+2.2%).
 
 **Older clears.** Before 18 June 2026 these bosses had about a third more HP and 30 minutes, so they asked for nearly the same damage per second as today. The scores of that time read higher, though: the older the clear, the more, by about 1.0% for each month before July 2026. The bosses that have a line from newer clears tell that share. An older clear becomes a score of today in three steps: today's HP and time, the heals and shields that a longer fight adds, and that share a month. The first step follows the score's own curve, which gets steeper above 60,000.
 
@@ -137,33 +137,34 @@ We tested it on the bosses whose line is known, each time without any line of th
 
 | Boss | Classes with an older clear | By older clears | By HP | Both |
 |---|---|---|---|---|
-| Hard Seren | 2 | -0.9% | -2.9% | -1.4% |
-| Extreme Lotus | 4 | -2.8% | +6.0% | -0.6% |
-| Easy Kalos | 1 | -4.0% | -6.1% | -4.6% |
-| Normal Kalos | 2 | +3.0% | -6.7% | +0.6% |
-| Chaos Kalos | 4 | +0.9% | -4.4% | -0.4% |
-| Normal Limbo | 1 | -0.3% | -3.6% | -1.1% |
-| Normal Malefic Star | 2 | +3.0% | +2.4% | +2.8% |
-| Normal Kaling | 1 | +1.1% | +4.8% | +2.0% |
-| Easy Kaling | 4 | +1.2% | +5.1% | +2.2% |
-| Normal First Adversary | 3 | +4.6% | -2.2% | +2.9% |
+| Hard Seren | 2 | -1.2% | -2.9% | -1.6% |
+| Extreme Lotus | 4 | -2.9% | +6.0% | -1.0% |
+| Easy Kalos | 1 | -4.4% | -6.1% | -4.8% |
+| Normal Kalos | 2 | +2.7% | -6.7% | +0.6% |
+| Chaos Kalos | 4 | +0.7% | -4.4% | -0.4% |
+| Normal Limbo | 1 | -0.4% | -3.6% | -1.1% |
+| Normal Malefic Star | 2 | +2.9% | +2.4% | +2.8% |
+| Normal Kaling | 3 | +1.4% | +4.8% | +2.1% |
+| Easy Kaling | 4 | +1.1% | +5.1% | +2.0% |
+| Normal First Adversary | 4 | +2.8% | -2.2% | +1.7% |
 | Easy First Adversary | 1 | -2.7% | -4.2% | -3.1% |
-| Hard Lucid | 2 | -2.2% |  |  |
-| Root mean square | | 2.6% | 4.6% | 2.3% |
+| Hard Lucid | 2 | -2.4% |  |  |
+| Root mean square | | 2.4% | 4.6% | 2.3% |
 
-So bosses with older clears and no newer ones follow the clears, with some of HP: 75% and 25%. That is what the two errors give, 2.6% for older clears and 4.5% for HP over all 24 bosses. On the eleven lines that have both, the mix was closer than either alone. Clears of more classes were not closer than those of one. With the share a month and the weight both worked out without the hidden boss, the mix is 2.4% off.
+So bosses with older clears and no newer ones follow the clears, with some of HP: 78% and 22%. That is what the two errors give, 2.4% for older clears and 4.5% for HP over all 24 bosses. On the eleven lines that have both, the mix was closer than either alone. Clears of more classes were not closer than those of one. With the share a month and the weight both worked out without the hidden boss, the mix is still 2.3% off.
 
 | Boss | By HP | By older clears | Line |
 |---|---|---|---|
-| Hard Will | 17,930 | Evan 17,350, Ren 17,580 | 17,580 |
-| Hard Darknell | 19,850 | Evan 19,080, Ren 18,150 | 18,910 |
-| Hard Verus Hilla | 20,770 | Evan 20,980, Ren 20,650, Lethe 20,490 | 20,720 |
-| Chaos Guardian Angel Slime | 21,690 | Ren 22,760, Phantom 21,230 | 21,910 |
-| Normal Baldrix | 107,950 | Ark 107,340 | 107,490 |
+| Hard Will | 17,930 | Evan 17,310 | 17,450 |
+| Hard Darknell | 19,850 | Evan 19,040, Ren 18,430 | 18,970 |
+| Hard Verus Hilla | 20,770 | Evan 20,930, Ren 20,470, Lethe 20,490 | 20,660 |
+| Chaos Guardian Angel Slime | 21,690 | Ren 22,710, Phantom 21,190 | 21,880 |
+| Normal Baldrix | 107,950 | Ark 107,300 | 107,440 |
 
 The Normal and Easy difficulties of the first four follow. What to keep in mind:
 
 - The months are known from posts or from how old a video was said to be, so they can be off by a few weeks.
+- Normal Kaling lost HP twice as well. In March 2026 her third phase lost 22% (the three helpers) and 36% (Kaling herself), 15% of the whole fight, then all of it 32% in June. Counted back that is 3,920T before both, and players wrote about 3,900T then. An Ark, a Phantom and an Evan with clears from before June are 1% below to 3% above her line.
 - Easy Kaling lost HP twice: her third phase by 26% [on 19 March 2026](https://maplestory.nexon.com/News/Update/799), then everything by 32% in June. Her older clears are all from before both. Her posted clears are two of July 2026, an Adele with 39,520 and damage to spare and a Lethe with 42,530 who took the whole 20 minutes. A Kain did it with 38,700, but that post itself says it came from an Ascent skill levelled far above what is usual at that score.
 - The Lethe at Hard Verus Hilla is from after the change (21,000 in June 2026) and had a burst left. A burst left counts as one minute less used: bursts come every two minutes, and we take them to hold half of the damage.
 - Between September and November 2026 scores did not drift: +0.07% a month in the 326 clears behind the curve. So clears since July need no share. Korea's update of 17 December 2026 may have changed the scale again. A Hero beat Hard Verus Hilla with 18,700 two days later, and we do not use that one yet.
@@ -171,6 +172,8 @@ The Normal and Easy difficulties of the first four follow. What to keep in mind:
 - The Slime's line by HP no longer follows his clears. His waves come after 90 seconds [since 17 July 2025](https://maplestory.nexon.com/news/update/777), he takes 85% of the damage and 110% for [15 seconds after a wave](https://www.inven.co.kr/board/maple/2304/44922). The one guess left is that bursts are kept for those seconds and hold half of the damage. His two classes are 7% apart, so this line is one of the less certain ones.
 - For Hard Lucid we assume that her last phase lost as much HP as the rest. Sources disagree on that.
 - Hard Black Mage is left out. He had 60 minutes then, and a Ren who had more than ten of them left reads 8% above his line, which rests on newer clears at lower scores.
-- Two clears that nobody called the minimum say little, but do not disagree: a Ren at Easy First Adversary (38,000 in August 2025, about 35,000 today, line 35,160) and a Kain at Normal Baldrix (107,000 in June 2026, line 107,490). Easy First Adversary has two posted clears since June 2026. A third (35,409) was in practice mode and had a burst left, so it counts with the older clears, as one minute less used.
-- Normal First Adversary is the least settled of the mixed lines. Her one new clear says 52,040, HP 55,210, and older clears of an Ark (59,700 and 56,676), a Bow Master (62,051) and a Ren (60,800) say 56,130 today. Left out are a Battle Mage's 63,600 (the score for this boss, not the general one), a Demon Avenger's 57,298 and a Ren's 60,715 (nothing says that they were solo), and three solo clears that nobody called the minimum: 57,900, 64,743 and 65,900. With that Demon Avenger her line would be 0.4% lower.
+- Two clears that nobody called the minimum say little, but do not disagree: a Ren at Easy First Adversary (38,000 in August 2025, about 35,000 today, line 35,160) and a Kain at Normal Baldrix (107,000 in June 2026, line 107,440). Easy First Adversary has two posted clears since June 2026. A third (35,409) was in practice mode and had a burst left, so it counts with the older clears, as one minute less used.
+- Normal First Adversary is the least settled of the mixed lines. Her two new clears (51,840 and 54,427) say 52,040, HP says 55,210, and older clears of an Ark (59,700 and 56,676), a Bow Master (62,051), a Ren (60,800 and 60,715) and a Demon Avenger (57,298) say 55,110 today. Left out are a Battle Mage's 63,600 (see the next point) and three solo clears that nobody called the minimum: 57,900, 64,743 and 65,900.
+- Some players post the score that Maplescouter shows for one boss, for example "진 힐라 기준". That is not the general score, so we leave it out: 63,600 at Normal First Adversary, 19,795 at Hard Will, 19,900 at Hard Darknell and 23,200 at Hard Verus Hilla. Where a post only says HEXA we take it as the general score, which may be wrong now and then.
+- A post that gives one character's score as the minimum counts as a solo clear, also where it does not say so.
 - For Normal Kalos an Evan's clear of March 2025 counts, so we need to know that he did not lose HP before June 2026. We found no notice of that. Two clears of one class, an Ark's of January 2025 (55,935, too old to count) and of November 2025 (51,500), give 47,100 and 47,700 today, so if there was a change, it was small.
