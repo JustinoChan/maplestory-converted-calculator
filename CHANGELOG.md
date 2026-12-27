@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.10 (27 December 2026)
+
+- **Easy Kaling goes from 39,550 to 42,590.** Her line came from HP. It now comes from a solo clear that a player posted in July 2026, and four older clears by Ark, Phantom, Kain and Ren support it.
+- Through her, Extreme Kaling's party line goes up by 2%, and most lines that come from HP by 0.2%.
+- New in DETAILS: how much the scale of the scores moved per month, with a test.
+- Correction: 2.0.9 said that scores from November 2025 on read 0 to 4% above today's lines. One of February 2026 reads 6% above.
+
 ## 2.0.9 (27 December 2026)
 
 - Correction in the check with older clears (DETAILS): a fight of 30 minutes also had more heals, shields and Dawns than one of 20. With that counted, Hard Seren is 0.6% off (was 2.7%), the Slime 2.1 and 1.5% (was 5.1 and 1.6%) and Hard Black Mage 6.5% (was 16.4%). Before 2.0.8 the Slime was 2 and 6% too low, not 5 and 9%.

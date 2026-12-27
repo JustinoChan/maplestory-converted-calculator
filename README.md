@@ -124,7 +124,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 
 **A boss % is further off than a score.** Damage grows faster than the score: 1% of score is about 2.5% of damage below 80,000, 3% at 100,000 and 4% at 120,000.
 
-**Boss lines.** 23 of the 47 lines come from clears, the other 24 from HP. For 22 of the 23 the line from HP alone would be within about 2% for half of them, and 7% off at worst (Hard Black Mage). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP. The least certain lines are those of the weekly bosses: only Hard Lucid and Extreme Lotus have clears to go by. Older clears do support how they stand next to each other, within about 4% (see [DETAILS](DETAILS.md)).
+**Boss lines.** 24 of the 47 lines come from clears, the other 23 from HP. For 23 of the 24 the line from HP alone would be within about 2% for half of them, and 7% off at worst (Hard Black Mage and Easy Kaling). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP. The least certain lines are those of the weekly bosses: only Hard Lucid and Extreme Lotus have clears to go by. Older clears do support how they stand next to each other, within about 4% (see [DETAILS](DETAILS.md)).
 
 <details><summary>All lines: the score that just clears the boss alone in its time limit</summary>
 
@@ -135,22 +135,22 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Lotus | 3,440 | HP and mechanics |
 | Hard Lotus | 12,470 | HP and mechanics |
 | Extreme Lotus | 64,850 | solo clears with times |
-| Normal Guardian Angel Slime | 6,470 | HP and mechanics |
-| Chaos Guardian Angel Slime | 22,820 | HP and mechanics |
-| Normal Damien | 3,020 | HP and mechanics |
-| Hard Damien | 12,590 | HP and mechanics |
-| Easy Lucid | 6,600 | HP and mechanics |
-| Normal Lucid | 8,920 | HP and mechanics |
+| Normal Guardian Angel Slime | 6,480 | HP and mechanics |
+| Chaos Guardian Angel Slime | 22,870 | HP and mechanics |
+| Normal Damien | 3,030 | HP and mechanics |
+| Hard Damien | 12,620 | HP and mechanics |
+| Easy Lucid | 6,610 | HP and mechanics |
+| Normal Lucid | 8,940 | HP and mechanics |
 | Hard Lucid | 21,320 | a solo clear a player posted |
-| Easy Will | 7,580 | HP and mechanics |
-| Normal Will | 9,030 | HP and mechanics |
-| Hard Will | 17,790 | HP and mechanics |
-| Normal Gloom | 9,870 | HP and mechanics |
-| Chaos Gloom | 19,430 | HP and mechanics |
-| Normal Darknell | 9,250 | HP and mechanics |
-| Hard Darknell | 19,700 | HP and mechanics |
-| Normal Verus Hilla | 15,460 | HP and mechanics |
-| Hard Verus Hilla | 20,620 | HP and mechanics |
+| Easy Will | 7,600 | HP and mechanics |
+| Normal Will | 9,050 | HP and mechanics |
+| Hard Will | 17,830 | HP and mechanics |
+| Normal Gloom | 9,890 | HP and mechanics |
+| Chaos Gloom | 19,480 | HP and mechanics |
+| Normal Darknell | 9,270 | HP and mechanics |
+| Hard Darknell | 19,750 | HP and mechanics |
+| Normal Verus Hilla | 15,500 | HP and mechanics |
+| Hard Verus Hilla | 20,660 | HP and mechanics |
 | Hard Black Mage | 25,890 | a solo clear a player posted |
 | Extreme Black Mage | 96,430 | a solo clear a player posted |
 | Normal Seren | 26,670 | a solo clear a player posted |
@@ -164,10 +164,10 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal First Adversary | 52,040 | a solo clear a player posted |
 | Hard First Adversary | 108,750 | solo clears with times |
 | Extreme First Adversary | 141,930 | HP and mechanics |
-| Easy Kaling | 39,550 | HP and mechanics |
+| Easy Kaling | 42,590 | a solo clear a player posted |
 | Normal Kaling | 72,360 | a solo clear a player posted |
 | Hard Kaling | 106,530 | the weakest solo clears |
-| Extreme Kaling (party) | 99,010 | HP and mechanics |
+| Extreme Kaling (party) | 101,030 | HP and mechanics |
 | Easy Bellona | 43,690 | a solo clear a player posted |
 | Normal Bellona | 85,760 | the weakest solo clears |
 | Hard Bellona | 124,120 | the weakest solo clears |

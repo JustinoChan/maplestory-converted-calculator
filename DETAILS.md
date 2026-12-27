@@ -133,4 +133,17 @@ The line is the score that just clears the boss alone in its time limit. `from` 
 | Ren, Chaos Guardian Angel Slime | 1.31 and 1.26 | 1.28 | -2.1% and +1.5% |
 | Ren, Hard Black Mage | 1.56 | 1.46 | -6.5% |
 
-The scale of the scores kept moving: clears of spring 2025 read 16 to 18% above today's lines, those from November 2025 on 0 to 4%. All clears in the table seem to be from the middle of 2025, but we do not know every date, so a few percent of the gaps can come from that. Only the Slime was adjusted after this check, so it is no test for that boss. For Hard Lucid we assume that her last phase lost as much HP as the rest. Sources disagree on that, and if it had kept its old HP these clears would say 1.35 and 1.39. The Black Mage had 60 minutes then, and the player had more than ten of them left. His line rests on newer clears at lower scores.
+All clears in the table seem to be from the middle of 2025, but we do not know every date, so a few percent of the gaps can come from that. Only the Slime was adjusted after this check, so it is no test for that boss. For Hard Lucid we assume that her last phase lost as much HP as the rest. Sources disagree on that, and if it had kept its old HP these clears would say 1.35 and 1.39. The Black Mage had 60 minutes then, and the player had more than ten of them left. His line rests on newer clears at lower scores.
+
+**How the scale of the scores moved.** The older a clear, the higher its score reads. Ten clears called the minimum, from March 2025 to April 2026, of bosses that have a line from clears, read about 0.8% higher for each month before July 2026. With that share, each of the ten is predicted from the other nine within 1.4% for half of them, and 4.5% off at worst. For bosses with no such line it tells what an older clear means today:
+
+| Clear | Score then | Today | Our line |
+|---|---|---|---|
+| Ark, Easy Kaling, May 2025 | 46,977 | 42,240 | 42,590 |
+| Phantom, Easy Kaling, October 2025 | 47,312 | 44,650 | 42,590 |
+| Kain, Easy Kaling, December 2025, a burst left | 45,700 | 42,230 | 42,590 |
+| Ren, Easy Kaling, February 2026 | 45,893 | 44,380 | 42,590 |
+| Ren, Easy First Adversary, August 2025 | 38,000 | 35,240 | 34,350 |
+| Kain, Normal Baldrix, June 2026 | 107,000 | 106,870 | 107,950 |
+
+Easy Kaling had a line from HP before (39,550). These four say that it was too low. It now comes from a solo clear of July 2026 that used the whole 20 minutes, and the four only support it. That clear was not called the minimum, so a very good player may need less. For Easy First Adversary there is also a clear of 2026 at 35,409 with a burst left. Without that burst it would be about 34,000.

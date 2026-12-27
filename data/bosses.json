@@ -55,7 +55,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 6470,
+  "line": 6480,
   "from": "HP",
   "party": false
  },
@@ -70,7 +70,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 22820,
+  "line": 22870,
   "from": "HP",
   "party": false
  },
@@ -85,7 +85,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 3020,
+  "line": 3030,
   "from": "HP",
   "party": false
  },
@@ -100,7 +100,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 12590,
+  "line": 12620,
   "from": "HP",
   "party": false
  },
@@ -115,7 +115,7 @@
    "req": 360,
    "counted": 1.5
   },
-  "line": 6600,
+  "line": 6610,
   "from": "HP",
   "party": false
  },
@@ -130,7 +130,7 @@
    "req": 360,
    "counted": 1.5
   },
-  "line": 8920,
+  "line": 8940,
   "from": "HP",
   "party": false
  },
@@ -160,7 +160,7 @@
    "req": 560,
    "counted": 1.5
   },
-  "line": 7580,
+  "line": 7600,
   "from": "HP",
   "party": false
  },
@@ -175,7 +175,7 @@
    "req": 760,
    "counted": 1.5
   },
-  "line": 9030,
+  "line": 9050,
   "from": "HP",
   "party": false
  },
@@ -190,7 +190,7 @@
    "req": 760,
    "counted": 1.5
   },
-  "line": 17790,
+  "line": 17830,
   "from": "HP",
   "party": false
  },
@@ -205,7 +205,7 @@
    "req": 730,
    "counted": 1.5
   },
-  "line": 9870,
+  "line": 9890,
   "from": "HP",
   "party": false
  },
@@ -220,7 +220,7 @@
    "req": 730,
    "counted": 1.5
   },
-  "line": 19430,
+  "line": 19480,
   "from": "HP",
   "party": false
  },
@@ -235,7 +235,7 @@
    "req": 850,
    "counted": 1.5
   },
-  "line": 9250,
+  "line": 9270,
   "from": "HP",
   "party": false
  },
@@ -250,7 +250,7 @@
    "req": 850,
    "counted": 1.5
   },
-  "line": 19700,
+  "line": 19750,
   "from": "HP",
   "party": false
  },
@@ -265,7 +265,7 @@
    "req": 820,
    "counted": 1.5
   },
-  "line": 15460,
+  "line": 15500,
   "from": "HP",
   "party": false
  },
@@ -280,7 +280,7 @@
    "req": 900,
    "counted": 1.5
   },
-  "line": 20620,
+  "line": 20660,
   "from": "HP",
   "party": false
  },
@@ -490,8 +490,8 @@
    "req": 230,
    "counted": 1.25
   },
-  "line": 39550,
-  "from": "HP",
+  "line": 42590,
+  "from": "posted clear",
   "party": false
  },
  {
@@ -535,7 +535,7 @@
    "req": 480,
    "counted": 1.25
   },
-  "line": 99010,
+  "line": 101030,
   "from": "HP",
   "party": true
  },
