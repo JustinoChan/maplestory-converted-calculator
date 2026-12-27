@@ -30,13 +30,13 @@ The same invented character as each of the six classes, with every HEXA core at 
 
 | Class | HEXA score | Class damage | Chaos Kalos | Extreme Seren | Hard First Adversary | Normal Limbo |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Kanna** | 89,450 | +33% | 92% → **122%** | 63% → **84%** | 55% → **73%** | 73% → **96%** |
-| **Erel Light** | 88,493 | +25% | 90% → **112%** | 61% → **77%** | 53% → **67%** | 71% → **89%** |
-| **Lynn (Awaken bug)** | 88,664 | +25% | 90% → **112%** | 61% → **77%** | 54% → **67%** | 71% → **88%** |
-| **Hayato** | 90,697 | +23% | 96% → **118%** | 65% → **81%** | 57% → **70%** | 75% → **93%** |
-| **Sia Astelle** | 88,422 | +21% | 89% → **108%** | 61% → **74%** | 53% → **64%** | 70% → **85%** |
-| **Mo Xuan** | 88,565 | +18% | 90% → **106%** | 61% → **72%** | 53% → **63%** | 71% → **83%** |
-| **Lynn** | 88,664 | +10% | 90% → **99%** | 61% → **67%** | 54% → **59%** | 71% → **78%** |
+| **Kanna** | 89,450 | +33% | 92% → **122%** | 63% → **84%** | 55% → **73%** | 68% → **90%** |
+| **Erel Light** | 88,493 | +25% | 90% → **112%** | 61% → **77%** | 53% → **67%** | 66% → **83%** |
+| **Lynn (Awaken bug)** | 88,664 | +25% | 90% → **112%** | 61% → **77%** | 54% → **67%** | 67% → **83%** |
+| **Hayato** | 90,697 | +23% | 96% → **118%** | 65% → **81%** | 57% → **70%** | 71% → **87%** |
+| **Sia Astelle** | 88,422 | +21% | 89% → **108%** | 61% → **74%** | 53% → **64%** | 66% → **80%** |
+| **Mo Xuan** | 88,565 | +18% | 90% → **106%** | 61% → **72%** | 53% → **63%** | 66% → **78%** |
+| **Lynn** | 88,664 | +10% | 90% → **99%** | 61% → **67%** | 54% → **59%** | 67% → **73%** |
 
 <!-- /bosses -->
 
@@ -124,7 +124,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 
 **A boss % is further off than a score.** Damage grows faster than the score: 1% of score is about 2.5% of damage below 80,000, 3% at 100,000 and 4% at 120,000.
 
-**Boss lines.** On the 13 bosses that have clears of their own, the line from HP alone is within 5%. 34 of the 47 lines rest on HP.
+**Boss lines.** 22 of the 47 lines come from clears, the other 25 from HP. For those 22 the line from HP alone would be within 2% for half of them, and 11% off at worst (Hard Lucid).
 
 <details><summary>All lines: the score that just clears the boss alone in its time limit</summary>
 
@@ -135,50 +135,50 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Lotus | 3,440 | HP and mechanics |
 | Hard Lotus | 12,470 | HP and mechanics |
 | Extreme Lotus | 64,850 | solo clears with times |
-| Normal Guardian Angel Slime | 4,980 | HP and mechanics |
-| Chaos Guardian Angel Slime | 16,990 | HP and mechanics |
-| Normal Damien | 2,780 | HP and mechanics |
-| Hard Damien | 11,580 | HP and mechanics |
-| Easy Lucid | 7,250 | HP and mechanics |
-| Normal Lucid | 9,760 | HP and mechanics |
-| Hard Lucid | 19,300 | HP and mechanics |
-| Easy Will | 8,310 | HP and mechanics |
-| Normal Will | 9,870 | HP and mechanics |
-| Hard Will | 19,350 | HP and mechanics |
-| Normal Gloom | 9,960 | HP and mechanics |
-| Chaos Gloom | 19,510 | HP and mechanics |
-| Normal Darknell | 10,100 | HP and mechanics |
-| Hard Darknell | 21,420 | HP and mechanics |
-| Normal Verus Hilla | 16,840 | HP and mechanics |
-| Hard Verus Hilla | 22,410 | HP and mechanics |
-| Hard Black Mage | 29,480 | HP and mechanics |
+| Normal Guardian Angel Slime | 5,050 | HP and mechanics |
+| Chaos Guardian Angel Slime | 17,230 | HP and mechanics |
+| Normal Damien | 2,820 | HP and mechanics |
+| Hard Damien | 11,740 | HP and mechanics |
+| Easy Lucid | 8,170 | HP and mechanics |
+| Normal Lucid | 11,000 | HP and mechanics |
+| Hard Lucid | 21,760 | a solo clear a player posted |
+| Easy Will | 8,420 | HP and mechanics |
+| Normal Will | 10,010 | HP and mechanics |
+| Hard Will | 19,620 | HP and mechanics |
+| Normal Gloom | 10,100 | HP and mechanics |
+| Chaos Gloom | 19,780 | HP and mechanics |
+| Normal Darknell | 10,240 | HP and mechanics |
+| Hard Darknell | 21,720 | HP and mechanics |
+| Normal Verus Hilla | 17,070 | HP and mechanics |
+| Hard Verus Hilla | 22,720 | HP and mechanics |
+| Hard Black Mage | 25,890 | a solo clear a player posted |
 | Extreme Black Mage | 96,270 | a solo clear a player posted |
-| Normal Seren | 26,790 | HP and mechanics |
+| Normal Seren | 26,670 | a solo clear a player posted |
 | Hard Seren | 37,790 | solo clears with times |
 | Extreme Seren | 105,410 | solo clears with times |
 | Easy Kalos | 31,530 | a solo clear a player posted |
-| Normal Kalos | 48,830 | HP and mechanics |
+| Normal Kalos | 50,150 | a solo clear a player posted |
 | Chaos Kalos | 91,630 | solo clears with times |
-| Extreme Kalos | 136,430 | HP and mechanics |
-| Easy First Adversary | 34,960 | HP and mechanics |
-| Normal First Adversary | 53,910 | HP and mechanics |
+| Extreme Kalos | 137,050 | HP and mechanics |
+| Easy First Adversary | 34,350 | HP and mechanics |
+| Normal First Adversary | 52,040 | a solo clear a player posted |
 | Hard First Adversary | 108,750 | solo clears with times |
-| Extreme First Adversary | 143,160 | HP and mechanics |
+| Extreme First Adversary | 141,930 | HP and mechanics |
 | Easy Kaling | 38,970 | HP and mechanics |
 | Normal Kaling | 70,260 | HP and mechanics |
 | Hard Kaling | 106,530 | the weakest solo clears |
 | Extreme Kaling (party) | 97,800 | HP and mechanics |
-| Easy Bellona | 43,420 | HP and mechanics |
+| Easy Bellona | 43,630 | a solo clear a player posted |
 | Normal Bellona | 85,760 | the weakest solo clears |
 | Hard Bellona | 123,480 | the weakest solo clears |
 | Normal Malefic Star | 69,980 | a solo clear a player posted |
-| Hard Malefic Star | 117,900 | HP and mechanics |
-| Normal Limbo | 99,570 | HP and mechanics |
+| Hard Malefic Star | 119,700 | a solo clear a player posted |
+| Normal Limbo | 101,700 | a solo clear a player posted |
 | Hard Limbo | 120,450 | a solo clear a player posted |
 | Normal Baldrix | 107,950 | HP and mechanics |
 | Hard Baldrix | 132,340 | a solo clear a player posted |
-| Normal Jupiter | 111,480 | HP and mechanics |
-| Hard Jupiter (party) | 125,820 | HP and mechanics |
+| Normal Jupiter | 113,010 | a solo clear a player posted |
+| Hard Jupiter (party) | 127,260 | HP and mechanics |
 
 <!-- /lines -->
 
@@ -191,7 +191,7 @@ Please keep in mind:
 - **Two bosses have a party's line** (`party` in the result): Extreme Kaling and Hard Jupiter. 100% there means that a full party of players like you has enough damage.
 - **No real GMS clear has confirmed the class part yet.** Yours can: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
 - **The same stats count 11% less here than in Korea,** because GMS still has the skills from before September 2026. That is an estimate from GMS tests against Korean clears.
-- **Hard Black Mage, Bellona, Baldrix and Mayrin** are the least certain lines. Their HP is a community estimate or changed not long ago.
+- **Hard Black Mage, Bellona, Baldrix and Mayrin** are the least certain lines. Their HP is a community estimate or changed not long ago. Hard Black Mage rests on three posted solo clears that nobody called the minimum, so he may need less.
 - **Only the Origin, Ascent and first two mastery cores differ by class.** Nobody has measured the others for each class. Sia Astelle and Erel Light have one test each.
 - Scores above about 145,000 are beyond every clear we have.
 

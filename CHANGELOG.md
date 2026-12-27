@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1 (27 December 2026)
+
+- Nine more boss lines come from solo clears that players posted: Hard Lucid, Normal Seren, Hard Black Mage, Normal Kalos, Normal First Adversary, Easy Bellona, Hard Malefic Star, Normal Limbo and Normal Jupiter. The largest changes are Hard Black Mage, from 29,480 to 25,890, and Hard Lucid, from 19,300 to 21,760.
+- The Black Mage's shields count as smaller, by the same cut as his HP in June 2026. His clears fit that better.
+- Lines that rest on HP moved by up to 2%.
+
 ## 2.0.0 (27 December 2026)
 
 New numbers, all worked out by us from game texts, player tests, real clears and NEXON's Open API. For GMS v.273.

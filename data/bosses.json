@@ -55,7 +55,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 4980,
+  "line": 5050,
   "from": "HP",
   "party": false
  },
@@ -70,7 +70,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 16990,
+  "line": 17230,
   "from": "HP",
   "party": false
  },
@@ -85,7 +85,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 2780,
+  "line": 2820,
   "from": "HP",
   "party": false
  },
@@ -100,7 +100,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 11580,
+  "line": 11740,
   "from": "HP",
   "party": false
  },
@@ -115,7 +115,7 @@
    "req": 360,
    "counted": 1.5
   },
-  "line": 7250,
+  "line": 8170,
   "from": "HP",
   "party": false
  },
@@ -130,7 +130,7 @@
    "req": 360,
    "counted": 1.5
   },
-  "line": 9760,
+  "line": 11000,
   "from": "HP",
   "party": false
  },
@@ -145,8 +145,8 @@
    "req": 360,
    "counted": 1.5
   },
-  "line": 19300,
-  "from": "HP",
+  "line": 21760,
+  "from": "posted clear",
   "party": false
  },
  {
@@ -160,7 +160,7 @@
    "req": 560,
    "counted": 1.5
   },
-  "line": 8310,
+  "line": 8420,
   "from": "HP",
   "party": false
  },
@@ -175,7 +175,7 @@
    "req": 760,
    "counted": 1.5
   },
-  "line": 9870,
+  "line": 10010,
   "from": "HP",
   "party": false
  },
@@ -190,7 +190,7 @@
    "req": 760,
    "counted": 1.5
   },
-  "line": 19350,
+  "line": 19620,
   "from": "HP",
   "party": false
  },
@@ -205,7 +205,7 @@
    "req": 730,
    "counted": 1.5
   },
-  "line": 9960,
+  "line": 10100,
   "from": "HP",
   "party": false
  },
@@ -220,7 +220,7 @@
    "req": 730,
    "counted": 1.5
   },
-  "line": 19510,
+  "line": 19780,
   "from": "HP",
   "party": false
  },
@@ -235,7 +235,7 @@
    "req": 850,
    "counted": 1.5
   },
-  "line": 10100,
+  "line": 10240,
   "from": "HP",
   "party": false
  },
@@ -250,7 +250,7 @@
    "req": 850,
    "counted": 1.5
   },
-  "line": 21420,
+  "line": 21720,
   "from": "HP",
   "party": false
  },
@@ -265,7 +265,7 @@
    "req": 820,
    "counted": 1.5
   },
-  "line": 16840,
+  "line": 17070,
   "from": "HP",
   "party": false
  },
@@ -280,7 +280,7 @@
    "req": 900,
    "counted": 1.5
   },
-  "line": 22410,
+  "line": 22720,
   "from": "HP",
   "party": false
  },
@@ -295,8 +295,8 @@
    "req": 1320,
    "counted": 1.1
   },
-  "line": 29480,
-  "from": "HP",
+  "line": 25890,
+  "from": "posted clear",
   "party": false
  },
  {
@@ -325,8 +325,8 @@
    "req": 200,
    "counted": 1.25
   },
-  "line": 26790,
-  "from": "HP",
+  "line": 26670,
+  "from": "posted clear",
   "party": false
  },
  {
@@ -385,8 +385,8 @@
    "req": 300,
    "counted": 1.25
   },
-  "line": 48830,
-  "from": "HP",
+  "line": 50150,
+  "from": "posted clear",
   "party": false
  },
  {
@@ -415,7 +415,7 @@
    "req": 440,
    "counted": 1.25
   },
-  "line": 136430,
+  "line": 137050,
   "from": "HP",
   "party": false
  },
@@ -430,7 +430,7 @@
    "req": 220,
    "counted": 1.25
   },
-  "line": 34960,
+  "line": 34350,
   "from": "HP",
   "party": false
  },
@@ -445,8 +445,8 @@
    "req": 320,
    "counted": 1.25
   },
-  "line": 53910,
-  "from": "HP",
+  "line": 52040,
+  "from": "posted clear",
   "party": false
  },
  {
@@ -475,7 +475,7 @@
    "req": 460,
    "counted": 1.25
   },
-  "line": 143160,
+  "line": 141930,
   "from": "HP",
   "party": false
  },
@@ -550,8 +550,8 @@
    "req": 400,
    "counted": 1.25
   },
-  "line": 43420,
-  "from": "HP",
+  "line": 43630,
+  "from": "posted clear",
   "party": false
  },
  {
@@ -610,8 +610,8 @@
    "req": 550,
    "counted": 1.25
   },
-  "line": 117900,
-  "from": "HP",
+  "line": 119700,
+  "from": "posted clear",
   "party": false
  },
  {
@@ -625,8 +625,8 @@
    "req": 500,
    "counted": 1.25
   },
-  "line": 99570,
-  "from": "HP",
+  "line": 101700,
+  "from": "posted clear",
   "party": false
  },
  {
@@ -685,8 +685,8 @@
    "req": 810,
    "counted": 1.25
   },
-  "line": 111480,
-  "from": "HP",
+  "line": 113010,
+  "from": "posted clear",
   "party": false
  },
  {
@@ -700,7 +700,7 @@
    "req": 810,
    "counted": 1.25
   },
-  "line": 125820,
+  "line": 127260,
   "from": "HP",
   "party": true
  }
