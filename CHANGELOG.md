@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.7 (27 December 2026)
+
+- Correction for the Guardian Angel Slime: it heals 2% in each round of a fight and a wave (1% on Normal), so 19% in 20 minutes and not the 30% that 2.0.6 used. In exchange the line now counts that it is gone during the waves, about 39 of every 129 seconds. Chaos goes up by 3%, Normal by 5%.
+
 ## 2.0.6 (27 December 2026)
 
 - Gloom's line now counts that only a tenth of the damage gets through while its eye is covered, about 20 of every 55 seconds (+8%).
