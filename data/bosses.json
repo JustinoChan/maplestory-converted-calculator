@@ -55,7 +55,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 6520,
+  "line": 6560,
   "from": "HP",
   "party": false
  },
@@ -70,7 +70,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 22990,
+  "line": 23150,
   "from": "older clears",
   "party": false
  },
@@ -85,7 +85,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 3030,
+  "line": 3020,
   "from": "HP",
   "party": false
  },
@@ -100,7 +100,7 @@
    "req": 0,
    "counted": 1
   },
-  "line": 12620,
+  "line": 12590,
   "from": "HP",
   "party": false
  },
@@ -115,7 +115,7 @@
    "req": 360,
    "counted": 1.5
   },
-  "line": 6610,
+  "line": 6600,
   "from": "HP",
   "party": false
  },
@@ -130,7 +130,7 @@
    "req": 360,
    "counted": 1.5
   },
-  "line": 8940,
+  "line": 8920,
   "from": "HP",
   "party": false
  },
@@ -160,7 +160,7 @@
    "req": 560,
    "counted": 1.5
   },
-  "line": 7590,
+  "line": 7580,
   "from": "HP",
   "party": false
  },
@@ -190,7 +190,7 @@
    "req": 760,
    "counted": 1.5
   },
-  "line": 17810,
+  "line": 17800,
   "from": "older clears",
   "party": false
  },
@@ -205,7 +205,7 @@
    "req": 730,
    "counted": 1.5
   },
-  "line": 9890,
+  "line": 9870,
   "from": "HP",
   "party": false
  },
@@ -220,7 +220,7 @@
    "req": 730,
    "counted": 1.5
   },
-  "line": 19480,
+  "line": 19430,
   "from": "HP",
   "party": false
  },
@@ -235,7 +235,7 @@
    "req": 850,
    "counted": 1.5
   },
-  "line": 8980,
+  "line": 8940,
   "from": "HP",
   "party": false
  },
@@ -250,7 +250,7 @@
    "req": 850,
    "counted": 1.5
   },
-  "line": 19150,
+  "line": 19060,
   "from": "older clears",
   "party": false
  },
@@ -265,7 +265,7 @@
    "req": 820,
    "counted": 1.5
   },
-  "line": 15820,
+  "line": 15850,
   "from": "HP",
   "party": false
  },
@@ -280,7 +280,7 @@
    "req": 900,
    "counted": 1.5
   },
-  "line": 21090,
+  "line": 21140,
   "from": "older clears",
   "party": false
  },
@@ -490,8 +490,8 @@
    "req": 230,
    "counted": 1.25
   },
-  "line": 42590,
-  "from": "posted clear",
+  "line": 40330,
+  "from": "older clears",
   "party": false
  },
  {
@@ -535,7 +535,7 @@
    "req": 480,
    "counted": 1.25
   },
-  "line": 101030,
+  "line": 99010,
   "from": "HP",
   "party": true
  },

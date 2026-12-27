@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.2 (27 December 2026)
+
+- **Easy Kaling 42,590 -> 40,330.** Her third phase had already lost 26% of its HP on 19 March 2026. We had missed that, so her older clears read too high, and they had made us accept one clear of July 2026 as her line. She now has a line from older clears and HP. Extreme Kaling's party line follows, 101,030 -> 99,010.
+- **Correction: the test in 2.1.0 was too kind.** It hid a boss's own line but not those of its other difficulties. With the whole boss hidden, older clears with HP are 2.4% off (we said 2.0%) and HP alone 5.8% (we said 3.8%).
+- Older clears now weigh 87% next to HP, however many classes they come from. They also follow the score's curve above 60,000, and a clear that took less than the whole time counts fewer heals and shields.
+- Hard Darknell 19,150 -> 19,060, Hard Verus Hilla 21,090 -> 21,140, Chaos Guardian Angel Slime 22,990 -> 23,150. Damien, Lucid, Gloom and Will move by 0.2% or less.
+
 ## 2.1.1 (27 December 2026)
 
 - **Chaos Gloom goes back to 19,480 (HP), Normal Gloom to 9,890.** 2.1.0 raised them by 3% because of one clear. Others beat her in the same weeks with less, so that clear was not near the minimum.
