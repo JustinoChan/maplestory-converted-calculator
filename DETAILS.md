@@ -101,6 +101,8 @@ damage against 380% = damage × max(0, 1 − 3.8 × defence left) ÷ defence par
 
 With `awakenBug: true` Lynn counts with 1.192 (`lynnWithAwakenBug`) instead of 1.048. That is the row of the same sheet in which she uses [Focus] Awaken on herself, which needs somebody else in the party.
 
+**The class numbers next to clears.** [A Korean list of April 2025](https://www.inven.co.kr/board/maple/5974/4849446) has the weakest solo clear of Extreme Lotus by class. A class that needs a lower score for the same boss deals more, so the list can be compared with our tests: for the 29 classes with a clear near the minimum, half agree within 7%. The list is a year and a half older than the tests, and it depends on the players. Furthest off is the Demon Avenger, 34% stronger in the list than in our single test.
+
 **GMS next to Korea: 2% less for the same stats, the attack speed apart.** Solo clears of Extreme Lotus by the same class, from about the same months, that took nearly the whole time or were called the minimum. Both had the old HP and 30 minutes:
 
 | Class | GMS | Korea | Damage for the same score |
