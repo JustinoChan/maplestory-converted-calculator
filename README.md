@@ -135,8 +135,8 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Lotus | 3,440 | HP and mechanics |
 | Hard Lotus | 12,470 | HP and mechanics |
 | Extreme Lotus | 64,850 | solo clears with times |
-| Normal Guardian Angel Slime | 6,540 | HP and mechanics |
-| Chaos Guardian Angel Slime | 23,080 | older solo clears and HP |
+| Normal Guardian Angel Slime | 6,300 | HP and mechanics |
+| Chaos Guardian Angel Slime | 22,210 | older solo clears and HP |
 | Normal Damien | 3,020 | HP and mechanics |
 | Hard Damien | 12,570 | HP and mechanics |
 | Easy Lucid | 6,580 | HP and mechanics |
@@ -192,7 +192,7 @@ Please keep in mind:
 - **No real GMS clear has confirmed the class part yet.** Yours can: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
 - **The same stats count 11% less here than in Korea,** because GMS still has the skills from before September 2026. That is an estimate from GMS tests against Korean clears.
 - **Hard Lucid depends on your burst.** Her line comes from three classes that agree. A Bow Master did it with 18,800, 12% less, because her last phase is one burst of 45 seconds.
-- **Hard Black Mage, Bellona, Baldrix and Mayrin** are the least certain lines. Their HP is a community estimate or changed not long ago. Hard Black Mage rests on three posted solo clears that nobody called the minimum, so he may need less. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move their lines by about 5% either way. For the Slime the guess follows the same two older clears that are in his line, so they count twice there.
+- **Hard Black Mage, Bellona, Baldrix and Mayrin** are the least certain lines. Their HP is a community estimate or changed not long ago. Hard Black Mage rests on three posted solo clears that nobody called the minimum, so he may need less. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move their lines by about 5% either way. The two classes whose older clears are in the Slime's line are 7% apart.
 - **Only the Origin, Ascent and first two mastery cores differ by class.** Nobody has measured the others for each class. Sia Astelle and Erel Light have one test each.
 - Scores above about 145,000 are beyond every clear we have.
 

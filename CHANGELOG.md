@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.7 (27 December 2026)
+
+- **Chaos Guardian Angel Slime 23,080 -> 22,210, Normal 6,540 -> 6,300.** The part for his waves was a guess set with the two clears of a Ren. It now follows the length of his rounds from NEXON's notice and a player's timing of the fight, without any clear. That puts Chaos at 21,480 by HP alone.
+- A Phantom's clear (24,517 in July 2025, about 21,550 today) is new in that line. A try just before it had ended with 6.6% of the HP left.
+
 ## 2.1.6 (27 December 2026)
 
 - **Hard Verus Hilla 20,730 -> 20,880, Normal 15,550 -> 15,660.** A burst left at the end now counts as one minute, not two: a burst is about half of what two minutes deal (a guess, as for Gloom).

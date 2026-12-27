@@ -145,7 +145,7 @@ So bosses with older clears and no newer ones follow the clears, with a little o
 | Hard Will | 17,760 | Evan 17,630, Ren 17,860 | 17,750 |
 | Hard Darknell | 19,670 | Evan 19,390, Ren 18,450 | 19,010 |
 | Hard Verus Hilla | 20,580 | Evan 21,320, Ren 20,990, Lethe 20,490 | 20,880 |
-| Chaos Guardian Angel Slime | 22,770 | Ren 23,130 | 23,080 |
+| Chaos Guardian Angel Slime | 21,480 | Ren 23,130, Phantom 21,550 | 22,210 |
 | Normal Baldrix | 107,950 | Ark 107,620 | 107,670 |
 
 The Normal and Easy difficulties of the first four follow. What to keep in mind:
@@ -155,7 +155,7 @@ The Normal and Easy difficulties of the first four follow. What to keep in mind:
 - The Lethe at Hard Verus Hilla is from after the change (21,000 in June 2026) and had a burst left. A burst left counts as one minute less used: bursts come every two minutes, and we take them to hold half of the damage.
 - Between September and November 2026 scores did not drift: +0.07% a month in the 326 clears behind the curve. So clears since July need no share. Korea's update of 17 December 2026 may have changed the scale again. A Hero beat Hard Verus Hilla with 18,700 two days later, and we do not use that one yet.
 - Chaos Gloom stays on HP. A Ren cleared her with 22,400 in June 2025 (about 20,400 today), but others did it in the same weeks with less. So it only says that her line is not above that.
-- The guess for the Slime's waves was made with the same two clears that are in his line now.
+- The Slime's line by HP no longer follows his clears. His waves come after 90 seconds [since 17 July 2025](https://maplestory.nexon.com/news/update/777), he takes 85% of the damage and 110% for [15 seconds after a wave](https://www.inven.co.kr/board/maple/2304/44922). The one guess left is that bursts are kept for those seconds and hold half of the damage. His two classes are 7% apart, so this line is one of the less certain ones.
 - For Hard Lucid we assume that her last phase lost as much HP as the rest. Sources disagree on that.
 - Hard Black Mage is left out. He had 60 minutes then, and a Ren who had more than ten of them left reads 8% above his line, which rests on newer clears at lower scores.
 - Two clears that nobody called the minimum say little, but do not disagree: a Ren at Easy First Adversary (38,000 in August 2025, about 35,000 today, line 34,350) and a Kain at Normal Baldrix (107,000 in June 2026, line 107,670). For Easy First Adversary there is also a clear of 2026 at 35,409 with a burst left. Without that burst it would be about 34,000.
