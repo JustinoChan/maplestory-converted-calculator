@@ -44,12 +44,12 @@ Up to version 2.5.0 it was added here too. Two things say that this was wrong. T
 | Class | Combat Power | Posted score | Ours | Ours, bonus added again |
 | --- | ---: | ---: | ---: | ---: |
 | Ice/Lightning | 739M | [117,400](https://www.youtube.com/watch?v=A9elWaNlzIc) | −2.8% | +7.5% |
-| Bow Master | 587M | [105,200](https://www.youtube.com/watch?v=9XHGVIyFz28) | +0.7% | +12.9% |
+| Bow Master | 587M | [105,200](https://www.youtube.com/watch?v=9XHGVIyFz28) | +0.7% | +13.0% |
 | Night Lord | 530M | [106,356](https://www.youtube.com/watch?v=OXIWaXFb_cQ) | −4.7% | +7.9% |
 | Night Lord | 466M | [100,000](https://www.youtube.com/watch?v=0XL4IcvNjFk) | −3.7% | +10.3% |
-| Lynn | 236M | [70,159](https://www.youtube.com/watch?v=OYTFL0yX5-U) | −1.4% | +20.4% |
-| Ice/Lightning | 157M | [62,733](https://www.youtube.com/watch?v=t-yJ2tIOwtc) | −13.0% | +8.1% |
-| Illium | 33.6M | [27,162](https://www.youtube.com/watch?v=G17G-1npjbk) | −2.0% | +15.0% |
+| Lynn | 236M | [70,159](https://www.youtube.com/watch?v=OYTFL0yX5-U) | −1.5% | +20.4% |
+| Ice/Lightning | 157M | [62,733](https://www.youtube.com/watch?v=t-yJ2tIOwtc) | −13.0% | +8.0% |
+| Illium | 33.6M | [27,162](https://www.youtube.com/watch?v=G17G-1npjbk) | −1.6% | +15.4% |
 | **Middle** | | | **−2.8%** | **+10.3%** |
 
 The first Night Lord's score is the one for Kaling. The second Ice/Lightning has no Genesis weapon. We do not know the real HEXA levels of any of them.
@@ -87,18 +87,18 @@ share = (rest + Σ share × (before + (1 − before) × way)) ÷ (rest + Σ shar
   - **NEXON's training room (연무장).** The [NEXON Open API](https://openapi.nexon.com/game/maplestory/?id=55) gives the result of a test of 5:40 by skill, with the levels of the cores. We read 121 tests of 70 characters from March to December 2026, and 110 of them count: 66 characters of 45 classes that had their skill and mastery cores open. Where a core was not at 30, its skills are brought to level 30 by the growth below.
   - **The game's own battle analysis,** posted by players of 24 classes with every core at 30: [Battle Mage](https://www.inven.co.kr/board/maple/2295/304965), [Blaster](https://www.inven.co.kr/board/maple/2294/463778), [Blaze Wizard](https://www.inven.co.kr/board/maple/2295/304525), [Dark Knight](https://www.inven.co.kr/board/maple/2294/463327), [Dawn Warrior](https://www.inven.co.kr/board/maple/2294/476712), [Demon Avenger](https://www.inven.co.kr/board/maple/2294/467026), [Demon Slayer](https://www.inven.co.kr/board/maple/2294/470325), [Dual Blade](https://www.inven.co.kr/board/maple/2297/311082), [Evan](https://www.inven.co.kr/board/maple/2295/303875), [Fire/Poison](https://www.inven.co.kr/board/maple/2295/303791), [Hoyoung](https://www.inven.co.kr/board/maple/2297/335593), Ice/Lightning ([1](https://www.inven.co.kr/board/maple/2295/288673), [2](https://www.inven.co.kr/board/maple/2295/303692)), [Kaiser](https://www.inven.co.kr/board/maple/2294/477175), [Lara](https://www.inven.co.kr/board/maple/2295/288381), [Luminous](https://www.inven.co.kr/board/maple/2295/304283), [Mechanic](https://www.inven.co.kr/board/maple/2298/234790), [Mihile](https://www.inven.co.kr/board/maple/2294/447759), [Night Lord](https://www.inven.co.kr/board/maple/2297/337816), [Pathfinder](https://www.inven.co.kr/board/maple/2296/188037), [Phantom](https://www.inven.co.kr/board/maple/2297/342191), [Ren](https://www.inven.co.kr/board/maple/2294/448991), [Shadower](https://www.inven.co.kr/board/maple/2297/335232), Wind Archer ([1](https://www.inven.co.kr/board/maple/2296/189389), [2](https://www.inven.co.kr/board/maple/2296/188137)), [Xenon](https://www.inven.co.kr/board/maple/2298/230633).
 - Every player counts once in a class, however many tests there are: 17 classes have one, 14 two, 16 three. So a class counts with three quarters of its distance to the average of all 47. Of the settings we tried, that one foretold players who were left out best.
-- **An Ascent skill can be used [three times in a boss battle](https://maplestorywiki.net/w/HEXA_Matrix), and nothing brings a use back.** Up to August 2026 the tests of 5:40 show three casts, and the skill made about 9% of the damage there, 6% after NEXON [cut its damage by 30%](https://maplestory.nexon.com/News/Update/806) in June. In a fight of 20 minutes the same three casts are 2%. Since September the training room allows one cast in 5:40, which comes to the same 2%. That is what we count. Up to version 2.14.0 it was 7%, as if every fight took 5:40.
+- **An Ascent skill can be used [three times in a boss battle](https://maplestorywiki.net/w/HEXA_Matrix), and nothing brings a use back.** Up to August 2026 the tests of 5:40 show three casts, and the skill made about 9% of the damage there, 6% after NEXON [cut its damage by 30%](https://maplestory.nexon.com/News/Update/806) in June. In a fight of 20 minutes the same three casts are 2%. Since September the training room allows one cast in 5:40, which comes to the same 2%. GMS has the cut too: [6108% at level 30](https://maplestorywiki.net/w/Ultrasonic_Slash) for Hero, the number after it. That is what we count. Up to version 2.14.0 it was 7%, as if every fight took 5:40.
 - **Growth.** At level 1 the Origin deals 52% of its damage at level 30, the Ascent 17%, the third skill 28%. That is the middle class in the skill texts at different levels.
 - Without a skill core all of its skill is gone. Without a boost core 37.5% of its skill is gone, because level 30 adds 60%. Without a mastery core the older skill comes back, and the skill texts say how strong that one is. A skill that only the core gives is gone. A mastery core that also raises another skill takes that part along: Dual Blade's second one adds 75 points to Phantom Blow's 485% and the fourth 72, so 75 of 632 parts of Phantom Blow go without the second.
 - In the middle a class loses this much of its damage without the core: Origin 5.3%, Ascent 1.9%, third skill 2.6%, mastery 5.4 to 6.6% each, boost 2.3 to 2.7% each, Sol Hecate 4.8%, class branch 3.1%. The fit on real clears may move the measured numbers a little.
 - **Classes differ a lot.** Bishop's first mastery core is worth 17.5%, Lara's second one 11.0%, Cadena's first one 2.9%.
 - **A skill that takes the place of another one counts with what it adds.** Aran's third skill replaces normal swings, so less than half of its damage is new. Kain's Death Blessing during the Origin and Dark Knight's third skill are like that too.
 - **The third skill core counts as it is in GMS.** Korea made these skills stronger on 17 September 2026, and most of the tables are from after that. From the skill texts of both versions the GMS skill does 71% of the Korean one in the middle, from 34% (Dark Knight) to 111% (Paladin). The training room says the same: 13 characters were tested in August and again after the update, and in August the third skill made 72% of the share that it makes since. That will go once GMS has the update.
-- Kanna, Hayato, Lynn and Mo Xuan get the average of the 47 classes. Their Origin and Ascent also follow GMS dummy tests of each class, and the first two mastery cores the skill texts. Sia Astelle and Erel Light are from their players' sheets.
+- Adele gets the average of the 47 classes, because no test of theirs turned up yet. So do Kanna, Hayato, Lynn and Mo Xuan. Their Origin and Ascent also follow GMS dummy tests of each class, and the first two mastery cores the skill texts. Sia Astelle and Erel Light are from their players' sheets.
 - Sol Hecate starts lower than other cores: level 1 gives 29% of level 30. Styx, one of her three parts, does next to nothing since the update of 17 September 2026 (0.02 to 0.06% of the damage), so it is not counted. The branch core gives 11% at level 1.
 - Some cores have no number of their own, because they work through a buff or the tests show no share for them. They count like the average of the other classes: the first boost cores of Mihile, Bishop and Paladin, the third skill cores of Buccaneer, Dual Blade, Lethe, Mercedes, Shadower, Thunder Breaker and Zero, the branch cores of 15 classes, and seven single ones.
 - The picture of the Shadower leaves out skills below 1.2%. For two of them we put in a guess: Shadow Assault 0.6% and a part of Sol Hecate 0.65%.
-- The branch core improves an older skill. What that skill did before comes from the texts of both versions. Three classes were also tested before the core existed, and those tests agree.
+- The branch core improves an older skill. What that skill did before comes from the texts of both versions: from nothing (Hoyoung, Lara, Ren, Night Lord, Shadower) to 66% of today's damage (Mihile). Ten classes were also tested before the core existed, and those tests agree. For Zero the text does not settle it, so 30% is a guess.
 
 ## 4. Damage to score
 
@@ -153,7 +153,7 @@ The Korean ones of April 2025 are from [a list of 41 classes](https://www.inven.
 | --- | --- | ---: | --- | ---: | --- |
 | Khali | Extreme Lotus | [78,311](https://www.youtube.com/watch?v=SVDr5l4M22E) | February 2025 | 111% | |
 | Mo Xuan | Extreme Lotus | [76,000](https://www.youtube.com/watch?v=wZ7AZirMXOc) | September 2025 | 126% | |
-| Demon Avenger | Normal Kalos | [62,311](https://www.youtube.com/watch?v=vy6a9UubD4Y) | July 2025 | 145% | about 28:44 of 30:00 |
+| Demon Avenger | Normal Kalos | [62,311](https://www.youtube.com/watch?v=vy6a9UubD4Y) | July 2025 | 146% | about 28:44 of 30:00 |
 | Paladin | Extreme Lotus | [83,660](https://www.youtube.com/watch?v=_aTycjgLgEY) | December 2025 | 142% | called the minimum |
 | Dark Knight | Normal Baldrix | [116,780](https://www.youtube.com/watch?v=gWxti6q8I0Y) | August 2026 | 143% | |
 | Dark Knight | Chaos Kalos | [108,294](https://www.youtube.com/watch?v=AoTYceio9TM) | February 2026 | 146% | |
@@ -211,19 +211,19 @@ The model is solved by drawing thousands of possible answers (Gibbs sampling), s
 
 | Boss | Clears | Lowest score | Line |
 | --- | ---: | ---: | ---: |
-| Hard Darknell | 1 | [14,600](https://www.inven.co.kr/board/maple/2294/480515), Hero | 17,480 |
-| Hard Verus Hilla | 4 | [18,121](https://www.inven.co.kr/board/maple/2295/296753), Lethe | 19,060 |
-| Hard Lucid | 6 | [18,800](https://www.inven.co.kr/board/maple/2296/182443), Bow Master | 20,470 |
-| Normal Seren | 4 | [23,800](https://www.inven.co.kr/board/maple/2294/480658), Hero | 25,520 |
-| Easy Kalos | 6 | [29,206](https://www.inven.co.kr/board/maple/2298/223861), Corsair | 29,520 |
-| Easy First Adversary | 9 | [33,529](https://www.inven.co.kr/board/maple/2298/223862), Corsair | 34,060 |
-| Hard Seren | 13 | [37,105](https://www.inven.co.kr/board/maple/2295/313022), Kinesis | 37,140 |
-| Easy Kaling | 13 | [38,875](https://www.inven.co.kr/board/maple/2294/475633), Adele | 39,580 |
-| Easy Bellona | 11 | [41,721](https://www.inven.co.kr/board/maple/2297/334263), Cadena | 43,440 |
-| Normal Kalos | 17 | [46,241](https://www.inven.co.kr/board/maple/2297/333692), Cadena | 47,620 |
+| Hard Darknell | 1 | [14,600](https://www.inven.co.kr/board/maple/2294/480515), Hero | 17,530 |
+| Hard Verus Hilla | 4 | [18,121](https://www.inven.co.kr/board/maple/2295/296753), Lethe | 19,080 |
+| Hard Lucid | 6 | [18,800](https://www.inven.co.kr/board/maple/2296/182443), Bow Master | 20,490 |
+| Normal Seren | 4 | [23,800](https://www.inven.co.kr/board/maple/2294/480658), Hero | 25,570 |
+| Easy Kalos | 6 | [29,206](https://www.inven.co.kr/board/maple/2298/223861), Corsair | 29,550 |
+| Easy First Adversary | 9 | [33,529](https://www.inven.co.kr/board/maple/2298/223862), Corsair | 34,090 |
+| Hard Seren | 13 | [37,105](https://www.inven.co.kr/board/maple/2295/313022), Kinesis | 37,160 |
+| Easy Kaling | 13 | [38,875](https://www.inven.co.kr/board/maple/2294/475633), Adele | 39,600 |
+| Easy Bellona | 11 | [41,721](https://www.inven.co.kr/board/maple/2297/334263), Cadena | 43,470 |
+| Normal Kalos | 17 | [46,241](https://www.inven.co.kr/board/maple/2297/333692), Cadena | 47,640 |
 | Normal Malefic Star | 12 | [68,391](https://www.inven.co.kr/board/maple/2295/308615), Lethe | 68,520 |
-| Extreme Black Mage | 12 | [93,969](https://www.inven.co.kr/board/maple/2294/476235), Adele | 94,980 |
-| Normal Limbo | 2 | [100,315](https://www.inven.co.kr/board/maple/2297/338605), Dual Blade | 98,880 |
+| Extreme Black Mage | 12 | [93,969](https://www.inven.co.kr/board/maple/2294/476235), Adele | 94,970 |
+| Normal Limbo | 2 | [100,315](https://www.inven.co.kr/board/maple/2297/338605), Dual Blade | 98,870 |
 | Hard Baldrix | 8 | [127,800](https://www.inven.co.kr/board/maple/2294/477486), Adele | 129,160 |
 
 A strong class beats the line, and so does a Challenger world. That is why a line can be above the lowest clear.

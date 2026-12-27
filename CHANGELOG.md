@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.15.1 (27 December 2026)
+
+- **The class branch core adds what it really adds** ([how](DETAILS.md#3-hexa-levels)). It makes an older skill stronger, and for most classes we had guessed that the old skill did 30% of today's damage. NEXON's texts of both versions give it for each class, and ten classes tested before the core existed agree. The core is worth more now for most classes, above all Kain, Angelic Buster, Kaiser, Cadena, Lara, Ren, Hoyoung, Hero and Paladin, and less for Thunder Breaker, Mihile and Night Walker.
+- Correction to 2.15.0: Adele counts with the average too. 47 of Korea's 48 classes are measured, and Adele is the one that is not.
+- The skill text of Hero shows that GMS has the smaller Ascent damage of June 2026 as well, so the 2% for that core holds here.
+- Boss lines from 20,000 up move by at most 0.2%, the easier ones by up to 1.6%. Class numbers do not change. Scores of left-out players: half within 1.1%, nine in ten within 3.3%.
+
 ## 2.15.0 (27 December 2026)
 
 - **The Ascent core was worth far too much, and now it is right** ([why](DETAILS.md#3-hexa-levels)). An Ascent skill can be used three times in a boss battle. We counted those three casts for 5:40, the length of a dummy test. In a fight of 20 minutes they are about 2% of the damage, not 7%.
