@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.13.0 (27 December 2026)
+
+- **The six classes Korea does not have are closer together** ([why](DETAILS.md#5-class-and-attack-speed)). They have no Korean clears, so until now their tests counted in full. For 43 Korean classes we can check a test against real clears, and only about two thirds of a difference holds. Now that counts for the differences between these six too. Their lead over the Korean classes stays.
+- At attack speed 10: Kanna +31% -> +26%, Lynn +8% -> +11%, Mo Xuan +16% -> +18%, Hayato +21% -> +20%, Erel Light and Sia Astelle within 1%.
+- Boss lines, the other classes and scores do not change.
+
 ## 2.12.0 (27 December 2026)
 
 - **Better class numbers for GMS** ([how](DETAILS.md#5-class-and-attack-speed)). GMS still has the skills from before Korea's patch of 17 September 2026, and only 200 of our clears are from that time. A player measured on the dummy what the patch did to each class. With that list the 500 newer clears count for GMS as well. Half of the older clears, each judged by numbers it was not part of, now come within 3.3% of the damage they needed. Before it was 3.6%.

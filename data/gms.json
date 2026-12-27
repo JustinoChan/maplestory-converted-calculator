@@ -36,8 +36,8 @@
   "demon-slayer": 1.001,
   "demon-avenger": 1.0228,
   "xenon": 1.119,
-  "hayato": 1.1597,
-  "kanna": 1.2492,
+  "hayato": 1.1495,
+  "kanna": 1.2032,
   "kaiser": 0.9783,
   "angelic-buster": 1.0045,
   "cadena": 1.0966,
@@ -51,12 +51,12 @@
   "ren": 0.9571,
   "kinesis": 1.0106,
   "lethe": 1.0098,
-  "lynn": 1.0308,
-  "mo-xuan": 1.1066,
-  "sia-astelle": 1.1371,
-  "erel-light": 1.1803
+  "lynn": 1.0643,
+  "mo-xuan": 1.127,
+  "sia-astelle": 1.1397,
+  "erel-light": 1.1729
  },
- "lynnWithAwakenBug": 1.1724,
+ "lynnWithAwakenBug": 1.2105,
  "attackSpeedPct": {
   "hero": 10.7,
   "paladin": 7.2,

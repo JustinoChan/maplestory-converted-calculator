@@ -121,10 +121,11 @@ With `awakenBug: true` Lynn counts with `lynnWithAwakenBug`, 14% more than witho
 **Where the class numbers come from.** Two things say how strong a class is at the same score: Drogon's boss tests in GMS, and solo clears. A class that beats bosses with a lower score than others is a stronger one. Since 2.8.0 both count, in the model of [section 7](#7-boss-lines):
 
 - The tests were done at attack speed 10 and Korea plays at 8, so each class's own gain is taken out first. The tests agree better with the clears that way (correlation 0.86 instead of 0.78).
-- Korea changed many classes on 17 September 2026, and GMS does not have that patch yet. So the clears before that day (203) set the numbers here. Of what a test says above or below the average, about 70% holds. The rest is luck of the test.
+- Korea changed many classes on 17 September 2026, and GMS does not have that patch yet. So the clears before that day (203) set the numbers here. Of what a test says above or below the average, about 70% holds. The rest does not show up in real fights.
 - After the patch the classes in Korea are much closer together: only 20% of the old tests holds. The change from before to after in our clears agrees with [what players measured on the test server](https://www.inven.co.kr/board/maple/5974/7162098) (correlation 0.84). We checked that before the model knew the list, so it is a good sign that clears do show how strong a class is. Now the list ties the numbers before and after the patch together. That way the more than 500 newer clears also tell about the skills that GMS still has. The model finds the list to be about 2% off per class. When GMS gets the patch, we will switch to the newer numbers.
 - Checked by leaving out a fifth of the clears at a time: half of those before the patch come within 3.3% of the damage with tests, clears and the list, 3.6% without the list, 4.8% with the tests as they are, and 5.6% with every class the same. With the classes of the list shuffled it is 3.6% too, so the gain comes from what the list says.
-- Kanna, Hayato, Lynn, Mo Xuan, Sia Astelle and Erel Light have no Korean clears, so only their tests count. By what we see for the others, one test is about 4% off.
+- Kanna, Hayato, Lynn, Mo Xuan, Sia Astelle and Erel Light have no Korean clears, so only their tests count. We let 43 Korean classes play that part, each against its own clears: a test taken as it is misses by 3.8%, one that counts two thirds by 2.9%. Strong classes test too strong (+8.7% in the tests, +5.7% in the clears) and weak ones too weak (−6.8% and −3.4%).
+- So of the differences between those six only two thirds count. Their lead over the Korean classes counts in full, because all three sets of tests agree on it (14% on bosses, 12% in both sets of dummy runs). If that lead shrinks in real fights like the differences do, all six are about 5% too high. Only clears can tell: [send one](../../issues/new/choose).
 - 100% is the average Korean class now, not the median one. For the six classes above that alone makes 1.6% less.
 
 **GMS next to Korea: 2% less for the same stats, the attack speed apart.** Solo clears of Extreme Lotus by the same class, from about the same months, that took nearly the whole time or were called the minimum. Both had the old HP and 30 minutes:
@@ -145,20 +146,20 @@ The Korean ones of April 2025 are from [a list of 41 classes](https://www.inven.
 | Class | Boss | Score | When | Our % | |
 | --- | --- | ---: | --- | ---: | --- |
 | Khali | Extreme Lotus | [78,311](https://www.youtube.com/watch?v=SVDr5l4M22E) | February 2025 | 111% | |
-| Mo Xuan | Extreme Lotus | [76,000](https://www.youtube.com/watch?v=wZ7AZirMXOc) | September 2025 | 123% | |
+| Mo Xuan | Extreme Lotus | [76,000](https://www.youtube.com/watch?v=wZ7AZirMXOc) | September 2025 | 125% | |
 | Demon Avenger | Normal Kalos | [62,311](https://www.youtube.com/watch?v=vy6a9UubD4Y) | July 2025 | 142% | about 28:44 of 30:00 |
 | Paladin | Extreme Lotus | [83,660](https://www.youtube.com/watch?v=_aTycjgLgEY) | December 2025 | 143% | called the minimum |
 | Dark Knight | Normal Baldrix | [116,780](https://www.youtube.com/watch?v=gWxti6q8I0Y) | August 2026 | 144% | |
 | Dark Knight | Chaos Kalos | [108,294](https://www.youtube.com/watch?v=AoTYceio9TM) | February 2026 | 148% | |
 | Cadena | Extreme Lotus | [85,000](https://www.youtube.com/watch?v=BrGw81ZKqgA) | August 2025 | 158% | |
-| Lynn | Extreme Lotus | [84,000](https://www.youtube.com/watch?v=YpErqg_CY1w) | February 2026 | 165% | |
+| Lynn | Extreme Lotus | [84,000](https://www.youtube.com/watch?v=YpErqg_CY1w) | February 2026 | 170% | |
 | Shadower | Hard Seren | [58,700](https://www.youtube.com/watch?v=bbIezpanB6U) | September 2025 | 232% | 1 second left |
 
 Three more solo clears took the whole time or were called the minimum, but show only a Combat Power. So their score is ours, with the HEXA levels that are usual at that Combat Power. The search did not say which world the Battle Mage is in, so there are two numbers:
 
 | Class | Boss | Combat Power | When | Our %, Interactive | Heroic |
 | --- | --- | ---: | --- | ---: | ---: |
-| Kanna | Hard Bellona | [1.0B](https://www.youtube.com/watch?v=F_XDoGdvGu4) | December 2026 | | 130% |
+| Kanna | Hard Bellona | [1.0B](https://www.youtube.com/watch?v=F_XDoGdvGu4) | December 2026 | | 125% |
 | Battle Mage | Normal First Adversary | [191M](https://www.youtube.com/watch?v=AoPNlaUUBmI) | before November 2026 | 161% | 146% |
 | Battle Mage | Normal Kalos | [174M](https://www.youtube.com/watch?v=kQHRMO5UDS0) | before November 2026 | 172% | 155% |
 

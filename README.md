@@ -24,7 +24,7 @@ The idea of one score for your whole character comes from [Maplescouter](https:/
 
 A score like that counts every class the same, and boss lines come from Korea. For GMS that leaves out two things:
 
-1. **Class.** With the same score some classes deal more than others. In GMS boss tests Kanna deals 27% more than the median Korean class. For the classes that Korea has, real clears say it too.
+1. **Class.** With the same score some classes deal more than others. In GMS boss tests Kanna deals 27% more than the median Korean class. For the classes that Korea has, real clears say it too, though the differences come out a third smaller. That is why Kanna counts 20% here, before attack speed.
 2. **Attack speed 10.** Korea stops at 8. In GMS you reach 10 with the Extreme Green Potion.
 
 The same invented character as each of the six classes, with every HEXA core at 30. Left counted like the average Korean class, **right with what the class does in GMS**:
@@ -33,13 +33,13 @@ The same invented character as each of the six classes, with every HEXA core at 
 
 | Class | HEXA score | Class damage | Chaos Kalos | Extreme Seren | Hard First Adversary | Normal Limbo |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Kanna** | 94,285 | +31% | 107% → **139%** | 72% → **94%** | 63% → **82%** | 86% → **112%** |
-| **Erel Light** | 93,359 | +23% | 104% → **128%** | 70% → **86%** | 61% → **75%** | 83% → **103%** |
-| **Lynn (Awaken bug)** | 93,524 | +23% | 104% → **128%** | 70% → **86%** | 61% → **75%** | 84% → **102%** |
-| **Hayato** | 95,489 | +21% | 111% → **134%** | 74% → **90%** | 65% → **79%** | 89% → **108%** |
+| **Lynn (Awaken bug)** | 93,524 | +26% | 104% → **132%** | 70% → **89%** | 61% → **77%** | 84% → **106%** |
+| **Kanna** | 94,285 | +26% | 107% → **134%** | 72% → **90%** | 63% → **79%** | 86% → **108%** |
+| **Erel Light** | 93,359 | +23% | 104% → **127%** | 70% → **86%** | 61% → **75%** | 83% → **102%** |
+| **Hayato** | 95,489 | +20% | 111% → **133%** | 74% → **89%** | 65% → **78%** | 89% → **107%** |
 | **Sia Astelle** | 93,290 | +19% | 104% → **123%** | 70% → **83%** | 61% → **72%** | 83% → **99%** |
-| **Mo Xuan** | 93,429 | +16% | 104% → **120%** | 70% → **81%** | 61% → **71%** | 83% → **96%** |
-| **Lynn** | 93,524 | +8% | 104% → **112%** | 70% → **76%** | 61% → **66%** | 84% → **90%** |
+| **Mo Xuan** | 93,429 | +18% | 104% → **122%** | 70% → **82%** | 61% → **72%** | 83% → **98%** |
+| **Lynn** | 93,524 | +11% | 104% → **116%** | 70% → **78%** | 61% → **68%** | 84% → **93%** |
 
 <!-- /bosses -->
 
@@ -217,7 +217,7 @@ Please keep in mind:
 - **The % is about damage only.** 100% means enough damage in the time limit when you play well. It does not know mechanics, deaths or time spent dodging.
 - **The scale is not independent.** The scores behind the clears are the ones that players saw on Maplescouter, and many try a boss once it shows them 100%. So a very good player can clear with less than our line.
 - **Two bosses have a party's line** (`party` in the result): Extreme Kaling and Hard Jupiter. 100% there means that a full party of players like you has enough damage.
-- **In GMS, plan on 120 to 150%.** 100% is a run without a mistake. We checked nine GMS solo clears of eight classes whose players posted their score. All have more than 100% by our count, as they should: 111 to 232%, 144% in the middle ([the list](DETAILS.md#5-class-and-attack-speed)). So nobody has shown us a clear near our 100% in GMS yet. Those nine are from before the bosses changed on 11 November 2026. The closest one since then is [a Kanna at Hard Bellona](https://www.youtube.com/watch?v=F_XDoGdvGu4) with one second left and 1.0 billion Combat Power in a Heroic world: 134% if all her cores are at 30, and 103% if Kanna counted like the average class. Two older minimum clears of a Battle Mage, also with only a Combat Power, come out at [146 to 172%](DETAILS.md#5-class-and-attack-speed). So few runs cannot say how much of that is the class number and how much the player, so newer ones help a lot: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
+- **In GMS, plan on 120 to 150%.** 100% is a run without a mistake. We checked nine GMS solo clears of eight classes whose players posted their score. All have more than 100% by our count, as they should: 111 to 232%, 144% in the middle ([the list](DETAILS.md#5-class-and-attack-speed)). So nobody has shown us a clear near our 100% in GMS yet. Those nine are from before the bosses changed on 11 November 2026. The closest one since then is [a Kanna at Hard Bellona](https://www.youtube.com/watch?v=F_XDoGdvGu4) with one second left and 1.0 billion Combat Power in a Heroic world: 129% if all her cores are at 30, and 103% if Kanna counted like the average class. Two older minimum clears of a Battle Mage, also with only a Combat Power, come out at [146 to 172%](DETAILS.md#5-class-and-attack-speed). So few runs cannot say how much of that is the class number and how much the player, so newer ones help a lot: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
 - **The same stats count 2% less here than in Korea.** It was 11% up to version 2.4.0, and that was too much. Two things say so now. Korea's patch of September 2026, which GMS does not have yet, gave [the average class only about 1%](https://www.inven.co.kr/board/maple/5974/7162098) on a dummy. And six classes have solo clears of the same boss from the same months in GMS and in Korea: the same score did 2% less in GMS in the middle, with its attack speed taken out ([the pairs](DETAILS.md#5-class-and-attack-speed)). Five of the six are between 4% less and 2% more. The Paladin is 41% less, which may be the player. The old number came from counting clears of 2024 forward by a rate that we had only measured on newer ones.
 - **Hard Lucid depends on your burst.** Her last phase is one burst of 45 seconds, which suits some classes far better. [A Bow Master did it with 18,800](https://www.inven.co.kr/board/maple/2296/182443), Lethes needed 21,260 to 23,030.
 - **Kaling and Mayrin have a lot of luck in them.** What they do in a run decides more than a few % of damage. Take their % with care. Mayrin, the boss of the Challenger worlds, is only on the website.
@@ -304,7 +304,7 @@ stat   = 4 × main + secondary                 most classes
 
 **3. Damage to score.** One curve for all classes. A boss with 380% defence gets a score of its own.
 
-**4. Class.** `class number × 1.045`. The class number comes from GMS boss tests and Korean clears together. The 1.045 is the average gain from attack speed 8 to 10, because the lines come from Korean characters at 8. For Kanna that is 1.25 × 1.045 = 1.31.
+**4. Class.** `class number × 1.045`. The class number comes from GMS boss tests and Korean clears together. The 1.045 is the average gain from attack speed 8 to 10, because the lines come from Korean characters at 8. For Kanna that is 1.20 × 1.045 = 1.26.
 
 **5. Boss %.** `boss damage at your score × class × level × force ÷ boss damage at the line`.
 
