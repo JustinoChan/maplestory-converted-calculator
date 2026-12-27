@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.5.0 (27 December 2026)
+
+- **GMS: 2% less damage than in Korea for the same stats, not 11%.** The 11% partly came from counting clears of 2024 forward by a rate that was only measured on clears up to 16 months old. Six classes with solo clears of the same boss from the same months in both regions say 2%, and a dummy says 1% ([the pairs](DETAILS.md#5-class-and-attack-speed)). Every boss % in GMS goes up by about a tenth. A score from Combat Power goes up by about 6% at 60 million, 4.5% at 240 million and 3% at 700 million.
+- **Mastery cores count what they do for other skills.** Many also raise another skill, and some give a skill that does not exist without them. Both were missing. Demon Avenger's fourth mastery core 1.4% -> 6.2%, Dawn Warrior's second one 0% -> 4.2%, Hoyoung's second one 2.4% -> 4.4% (half of its skill was not read), and more for Lara, Blaster, Dark Knight and Dual Blade.
+- **The third skill core counts as it is in GMS,** which does not have Korea's stronger version yet: 2.6% in the middle, 3.7% before. For a Dark Knight 1.4%.
+- **Sol Hecate's level 30 is worth more than the levels before it.** The last part of the skill only comes there. Level 29 counted as 98% of the way, it is 84%.
+- The scores of the tested players are a little closer: half within 1.10% (1.12%), nine in ten within 3.2% (3.3%). Boss lines from their other difficulties are 1.0% off (1.3%).
+- Boss lines above 25,000 move by at most 1.2%, those below that rest on HP by up to 6%.
+
 ## 2.4.0 (27 December 2026)
 
 - **What each HEXA core is worth is now measured for 21 classes,** 13 before. New are Battle Mage, Dawn Warrior, Demon Avenger, Hoyoung, Night Lord, Phantom, Shadower and Wind Archer. Blaze Wizard and Kaiser have newer tests, from after the balance update of September 2026. All posts are linked in [DETAILS](DETAILS.md#3-hexa-levels).

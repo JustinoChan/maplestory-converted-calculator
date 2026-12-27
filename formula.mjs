@@ -143,10 +143,13 @@ export function damageFromCombatPower(classId, combatPower, { heroic = false, le
 
 // ---------------------------------------------------------------- 2. HEXA levels -> share of the full damage
 
-/** How far a core is between what it does at level 0 and at 30. `first` is where level 1 puts it. The boost cores have steps of their own. */
+/** How far a core is between what it does at level 0 and at 30. `first` is where level 1 puts it. The boost cores and Sol Hecate have steps of their own. */
 function coreWay(core, level, first) {
   if (level <= 0) return 0;
-  return core.startsWith('boost') ? SCORE.boostWay[level] : first + ((1 - first) * (level - 1)) / 29;
+  if (core.startsWith('boost')) return SCORE.boostWay[level];
+  // Sol Hecate: 280% and 20% more a level, and the last part of the skill only at 30.
+  if (core === 'solHecate' && level < 30) return (first * (280 + 20 * level)) / 300;
+  return first + ((1 - first) * (level - 1)) / 29;
 }
 
 /** HEXA damage as a share of that with every core at 30. A core that a class does not have counts as maxed. */
