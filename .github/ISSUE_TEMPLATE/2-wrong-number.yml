@@ -1,0 +1,18 @@
+name: Something is wrong
+description: A number, a text or a page that does not work.
+title: "Wrong: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everything here is public. Please leave out your character name.
+  - type: textarea
+    id: what
+    attributes: { label: "What did you see, and what did you expect?" }
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes: { label: "Which page, class or boss?" }
+  - type: input
+    id: source
+    attributes: { label: "Where is the right number from?", placeholder: "In game, patch notes, a wiki page" }

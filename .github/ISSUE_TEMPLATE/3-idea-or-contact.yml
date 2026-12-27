@@ -1,0 +1,11 @@
+name: Idea, question or credit
+description: A wish for the site, a question, or a source that should be named or removed.
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: Everything here is public. Please leave out personal details.
+  - type: textarea
+    id: text
+    attributes: { label: Your message }
+    validations: { required: true }

@@ -1,0 +1,32 @@
+name: A real boss clear
+description: Did you clear a boss, or just miss it? This is what makes the numbers better.
+title: "Clear: "
+body:
+  - type: markdown
+    attributes:
+      value: Everything here is public. Please leave out your character name.
+  - type: input
+    id: class
+    attributes: { label: Class, placeholder: Kanna }
+    validations: { required: true }
+  - type: input
+    id: boss
+    attributes: { label: Boss and difficulty, placeholder: Normal Kaling }
+    validations: { required: true }
+  - type: input
+    id: score
+    attributes: { label: HEXA score or Combat Power, placeholder: "68,000 HEXA" }
+    validations: { required: true }
+  - type: input
+    id: time
+    attributes: { label: "Time used, or HP left if it failed", placeholder: "17:40, or 6% left" }
+    validations: { required: true }
+  - type: input
+    id: party
+    attributes: { label: "Solo, or your share of the damage", placeholder: Solo }
+  - type: dropdown
+    id: speed
+    attributes: { label: Attack speed, options: ["10", "9", "8 or less", "I do not know"] }
+  - type: textarea
+    id: more
+    attributes: { label: Anything else, placeholder: "Level, Arcane and Sacred Force, buffs you did not use, deaths. Lynn: with or without the Awaken bug" }
