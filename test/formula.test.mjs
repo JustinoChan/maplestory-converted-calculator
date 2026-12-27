@@ -83,6 +83,7 @@ test('more damage is a higher score, and an unknown class says so', () => {
   const damage = damageFromStats('hero', { ...stats, level: 285 });
   assert.ok(scoreOfDamage(damage * 1.01) > scoreOfDamage(damage));
   assert.throws(() => calculate('kana', character), /Unknown class/);
+  assert.throws(() => calculate('kanna', { ...character, hexa: { hecate: 30 } }), /Unknown core/);
 });
 
 test('an empty form changes nothing, and everything taken away costs damage', () => {
@@ -101,7 +102,7 @@ test('an empty form changes nothing, and everything taken away costs damage', ()
 });
 
 test('known answers: a change of the formula that moves these has to be meant', () => {
-  const known = [['hero', 79930, 65431, 40.62, 46.61], ['bishop', 76262, 62818, 36.86, 37.79], ['xenon', 74584, 61147, 34.57, 42.38], ['kanna', 78425, 64361, 39.06, 51.83], ['lynn', 77622, 63715, 38.13, 41.76]];
+  const known = [['hero', 80433, 66000, 40.68, 46.68], ['bishop', 76747, 63368, 36.9, 37.82], ['xenon', 75025, 61575, 34.46, 42.24], ['kanna', 78855, 64853, 39, 51.76], ['lynn', 78049, 64201, 38.07, 41.69]];
   for (const [id, normal, hexa, asAverageClass, percent] of known) {
     const r = calculate(id, { ...character, hexa: { origin: 30, ascent: 20, mastery1: 30, boost1: 15 } });
     const kalos = boss(r, 'kalos', 'chaos');

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.3.0 (27 December 2026)
+
+- **What each HEXA core is worth is measured now, not guessed.** Players of 13 classes posted the game's own battle analysis with every core at 30, which shows how much of the damage each skill deals. Before, only Origin and Ascent rested on tests. All posts are linked in [DETAILS](DETAILS.md#3-hexa-levels).
+- The largest corrections: the **third skill core** is worth 3.7% of the damage, not 6.5%. The first mastery core counts for less, the third one and the first boost cores for more. **Sol Hecate** starts at 29% of her full worth at level 1, not 53%, and the branch core at 11%.
+- **Scores are a little closer:** nine in ten players are within 3.3% now (3.6% before), half within 1.09% (1.13%), each left out of the numbers they were tested on. Characters with every core at 30 keep their score within about 1%. Without the third core it is 1 to 2% higher than before, with only a few core levels about 3%, with none at all 3 to 6%. Few players that low are in our data, so that end is the least certain.
+- **Boss damage grows slightly faster with the score,** because clears of the same boss on two difficulties say so. Lines that follow from another difficulty of the boss are 1.4% off now, 1.7% before. No line moves by more than 1.3%.
+- Below 80 million Combat Power nothing got better: 2.5% and 12.5%, 2.4% and 12% before.
+- An unknown core name in `hexa` is an error now. Before, it counted as level 0 without a word, for example `hecate` instead of `solHecate`.
+
 ## 2.2.1 (27 December 2026)
 
 - **The usual stats now come from characters in their boss gear.** They fill in what you do not enter, for example when you only give your Combat Power. Before, 54 of the 171 characters behind them had been saved in other gear, such as drop or EXP gear, which has less damage %. So at 240 million Combat Power the usual damage was 512%, now it is 555%.

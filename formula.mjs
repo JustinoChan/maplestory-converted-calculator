@@ -151,6 +151,7 @@ function coreWay(core, level, first) {
 
 /** HEXA damage as a share of that with every core at 30. A core that a class does not have counts as maxed. */
 export function hexaShare(classId, levels) {
+  for (const core of Object.keys(levels ?? {})) if (!CORES.includes(core)) throw new Error(`Unknown core "${core}". Known: ${CORES.join(', ')}`);
   const { rest, cores, absent } = classOf(classId).hexa;
   let [now, full] = [rest, rest];
   for (const [core, [share, before, first]] of Object.entries(cores)) {
