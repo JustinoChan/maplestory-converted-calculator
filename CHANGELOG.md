@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.1 (27 December 2026)
+
+- **The usual stats now come from characters in their boss gear.** They fill in what you do not enter, for example when you only give your Combat Power. Before, 54 of the 171 characters behind them had been saved in other gear, such as drop or EXP gear, which has less damage %. So at 240 million Combat Power the usual damage was 512%, now it is 555%.
+- Scores of weaker characters lean less: under 70,000 they read 1.2% too high in the middle (2.1% before), from 70,000 to 90,000 0.3% (1.2% before).
+- From full stats half of the players are now within 0.9% and nine in ten within 3.6% (1.0% and 4.0% before), because the curve uses the same table.
+- Boss lines move by at most 0.4%, small bosses that rest on HP by up to 2%.
+
 ## 2.2.0 (27 December 2026)
 
 - **Scores are closer.** Half of the players are now within 1.1% and nine in ten within 3.6% (1.4% and 5.1% before), each left out of the numbers they were tested on. From full stats it is 1.0% and 4.0% (1.2% and 4.9% before).
