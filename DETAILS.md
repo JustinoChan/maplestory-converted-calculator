@@ -126,30 +126,30 @@ We tested it on the bosses whose line is known, each time without any line of th
 
 | Boss | Classes with an older clear | By older clears | By HP | Both |
 |---|---|---|---|---|
-| Hard Seren | 2 | +1.8% | -3.8% | +1.1% |
-| Extreme Lotus | 4 | -0.8% | +5.2% | 0.0% |
-| Easy Kalos | 1 | -2.3% | -6.6% | -2.9% |
-| Normal Kalos | 1 | -4.1% | -8.8% | -4.7% |
-| Chaos Kalos | 4 | +1.8% | -5.1% | +0.9% |
-| Normal Limbo | 1 | -1.8% | -6.6% | -2.4% |
-| Normal Malefic Star | 1 | +1.6% | +2.6% | +1.7% |
-| Hard Lucid | 2 | 0.0% | | |
-| Root mean square | | 2.1% | 5.8% | 2.4% |
+| Hard Seren | 2 | +1.4% | -3.7% | +0.7% |
+| Extreme Lotus | 4 | -1.0% | +5.2% | -0.2% |
+| Easy Kalos | 1 | -2.6% | -6.5% | -3.1% |
+| Normal Kalos | 1 | -4.3% | -8.8% | -4.9% |
+| Chaos Kalos | 4 | +1.6% | -5.1% | +0.7% |
+| Normal Limbo | 1 | -1.9% | -6.6% | -2.5% |
+| Normal Malefic Star | 1 | +1.5% | +2.7% | +1.6% |
+| Easy Kaling | 4 | +2.0% | +4.2% | +2.2% |
+| Hard Lucid | 2 | -0.3% | | |
+| Root mean square | | 2.1% | 5.6% | 2.5% |
 
-So bosses with older clears and no newer ones follow the clears, with a little of HP: 87% and 13%. That is what the two errors give, 2.1% for older clears and 5.5% for HP over all 22 bosses. On these seven lines the clears alone were a little closer still (2.2%; the 2.1% counts Hard Lucid too). Seven lines are too few to drop HP for that. Clears of more classes were not closer than those of one.
+So bosses with older clears and no newer ones follow the clears, with a little of HP: 87% and 13%. That is what the two errors give, 2.1% for older clears and 5.4% for HP over all 23 bosses. On the eight lines that have both, the clears alone were a little closer still. Eight lines are too few to drop HP for that. Clears of more classes were not closer than those of one.
 
 | Boss | By HP | By older clears | Line |
 |---|---|---|---|
-| Hard Will | 17,790 | Evan 17,690, Ren 17,920 | 17,800 |
-| Hard Darknell | 19,710 | Evan 19,450, Ren 18,500 | 19,060 |
-| Hard Verus Hilla | 20,620 | Evan 21,380, Ren 21,050 | 21,140 |
-| Chaos Guardian Angel Slime | 22,820 | Ren 23,200 | 23,150 |
-| Easy Kaling | 39,550 | Ark 39,310, Phantom 41,670, Kain 39,430, Ren 41,460 | 40,330 |
+| Hard Will | 17,800 | Evan 17,640, Ren 17,870 | 17,760 |
+| Hard Darknell | 19,710 | Evan 19,400, Ren 18,460 | 19,020 |
+| Hard Verus Hilla | 20,620 | Evan 21,330, Ren 21,000 | 21,090 |
+| Chaos Guardian Angel Slime | 22,820 | Ren 23,140 | 23,100 |
 
-The other difficulties of the first four follow. What to keep in mind:
+Their Normal and Easy difficulties follow. What to keep in mind:
 
 - The months are known from posts or from how old a video was said to be, so they can be off by a few weeks.
-- Easy Kaling lost HP twice: her third phase by 26% [on 19 March 2026](https://maplestory.nexon.com/News/Update/799), then everything by 32% in June. Her older clears are all from before both. A solo clear of July 2026 with 42,530 took the whole 20 minutes, but nobody called it the minimum, and it is 5% above this line.
+- Easy Kaling lost HP twice: her third phase by 26% [on 19 March 2026](https://maplestory.nexon.com/News/Update/799), then everything by 32% in June. Her older clears are all from before both. Her line comes from two clears of July 2026, an Adele with 39,520 and damage to spare and a Lethe with 42,530 who took the whole 20 minutes. A Kain did it with 38,700, but that post itself says it came from an Ascent skill levelled far above what is usual at that score.
 - Chaos Gloom stays on HP. A Ren cleared her with 22,400 in June 2025 (about 20,400 today), but others did it in the same weeks with less. So it only says that her line is not above that.
 - The guess for the Slime's waves was made with the same two clears that are in his line now.
 - For Hard Lucid we assume that her last phase lost as much HP as the rest. Sources disagree on that.

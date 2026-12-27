@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.3 (27 December 2026)
+
+- **Easy Kaling 40,330 -> 39,670.** Two solo clears of July 2026 set her line now. This was a fair test of the rule for older clears, which did not know the lower one: it was 1.7% too high.
+- She counts for the share a month again (0.87%), so the four lines from older clears move down by 0.2%.
+
 ## 2.1.2 (27 December 2026)
 
 - **Easy Kaling 42,590 -> 40,330.** Her third phase had already lost 26% of its HP on 19 March 2026. We had missed that, so her older clears read too high, and they had made us accept one clear of July 2026 as her line. She now has a line from older clears and HP. Extreme Kaling's party line follows, 101,030 -> 99,010.
