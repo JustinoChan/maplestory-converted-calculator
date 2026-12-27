@@ -1,6 +1,6 @@
 {
-  "name": "lucid-ledger-formula",
-  "version": "2.5.0",
+  "name": "maplestory-converted-calculator",
+  "version": "2.6.0",
   "description": "A damage score and boss clear % for every MapleStory class in GMS, also the ones Korea does not have",
   "type": "module",
   "license": "MIT",

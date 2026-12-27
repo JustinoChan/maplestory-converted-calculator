@@ -132,13 +132,17 @@ function usualStats(classId, combatPower, level) {
   };
 }
 
-/** The same damage from Combat Power alone (unbuffed, in boss gear), for a character with the usual stats at that Combat Power. */
+/**
+ * The same damage from Combat Power alone (unbuffed, in boss gear), for a character with the usual stats at that Combat Power. In-game Combat Power
+ * has the final damage of a Heroic world in it. The usual stats are from Korea, so they go with the Combat Power without that part.
+ */
 export function damageFromCombatPower(classId, combatPower, { heroic = false, level = 280, form } = {}) {
   classOf(classId);
   const { points, lnDamage } = GMS.combatPower;
-  const usual = usualStats(classId, combatPower, level);
+  const plain = combatPower / (heroic ? heroicDamage(level) : 1);
+  const usual = usualStats(classId, plain, level);
   const ownForm = damageFromStats(classId, usual, form) / damageFromStats(classId, usual);
-  return combatPower * Math.exp(onLogLine(points, lnDamage[classId], combatPower)) * ownForm * (heroic ? heroicDamage(level) : 1);
+  return combatPower * Math.exp(onLogLine(points, lnDamage[classId], plain)) * ownForm;
 }
 
 // ---------------------------------------------------------------- 2. HEXA levels -> share of the full damage
@@ -265,7 +269,7 @@ export function calculate(classId, character) {
   for (const [key, value] of Object.entries(needed)) if (!Number.isFinite(value)) throw new Error(`"${key}" is missing or not a number`);
   const entered = stats && { ...stats, level, liberated, heroic };
   const full = entered ? damageFromStats(classId, entered, form) : damageFromCombatPower(classId, combatPower, { heroic, level, form });
-  const own = entered ?? usualStats(classId, combatPower, level);
+  const own = entered ?? usualStats(classId, combatPower / (heroic ? heroicDamage(level) : 1), level);
   const seen = buffed(own, formChange(classId, form, own));
 
   const now = full * hexaShare(classId, hexa);

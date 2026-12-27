@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.6.0 (27 December 2026)
+
+- **The repo has a new name:** MapleStory Converted Calculator. It was called Lucid Ledger formula.
+- **Heroic characters with only a Combat Power got too much.** The final damage of a Heroic world was added on top, but the game already has it in Combat Power. [Seven Heroic characters](DETAILS.md#from-combat-power-alone) show it. For a level 285 character with every core at 30 the score falls by 8 to 14%, and the boss % by about 31%. With full stats nothing changes: there `heroic: true` is still needed.
+- The README says at the top how much clear data there is, and what Korean data does not show: familiars and Heroic worlds.
+
 ## 2.5.0 (27 December 2026)
 
 - **GMS: 2% less damage than in Korea for the same stats, not 11%.** The 11% partly came from counting clears of 2024 forward by a rate that was only measured on clears up to 16 months old. Six classes with solo clears of the same boss from the same months in both regions say 2%, and a dummy says 1% ([the pairs](DETAILS.md#5-class-and-attack-speed)). Every boss % in GMS goes up by about a tenth. A score from Combat Power goes up by about 6% at 60 million, 4.5% at 240 million and 3% at 700 million.

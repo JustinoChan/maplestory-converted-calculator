@@ -17,6 +17,9 @@ body:
     id: score
     attributes: { label: HEXA score or Combat Power, placeholder: "68,000 HEXA" }
     validations: { required: true }
+  - type: dropdown
+    id: world
+    attributes: { label: World, options: [Heroic, Interactive, Challenger (Heroic), Challenger (Interactive)] }
   - type: input
     id: time
     attributes: { label: "Time used, or HP left if it failed", placeholder: "17:40, or 6% left" }

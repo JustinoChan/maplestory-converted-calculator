@@ -1,4 +1,4 @@
-# Lucid Ledger formula
+# MapleStory Converted Calculator
 
 A damage score and boss clear % for **all 54 MapleStory classes in GMS**, also the six that Korea does not have: Kanna, Hayato, Lynn, Mo Xuan, Sia Astelle and Erel Light.
 
@@ -7,9 +7,12 @@ A damage score and boss clear % for **all 54 MapleStory classes in GMS**, also t
   <img src="images/comparison-light.svg" alt="Clear % on Chaos Kalos for the six classes Korea does not have. Each class has a higher % when its own damage in GMS is counted. The numbers are in the table further down." width="760">
 </picture>
 
+> **Our clear data is still small, so take every % as an estimate.** The score rests on 304 solo clears, all from Korea. Of the 47 boss lines 8 rest on dozens of clears each, 17 on a few posted ones, 5 on older clears, and 17 on HP and mechanics alone. From GMS we have nine solo clears with a posted score, all from before the bosses changed on 11 November 2026, and one newer one with only a Combat Power. [Send us yours](../../issues/new/choose), a failed run with the HP that was left helps too.
+
 One readable file, [`formula.mjs`](formula.mjs), with its numbers next to it and no packages. It is the calculation behind the Lucid Ledger website, which is not open yet.
 
 - [What it adds for GMS](#what-it-adds-for-gms)
+- [What Korean data does not show](#what-korean-data-does-not-show)
 - [How exact is it?](#how-exact-is-it)
 - [Use it](#use-it)
 - [How it works](#how-it-works)
@@ -109,6 +112,19 @@ The same stats for everybody, so classes that need other stats look worse than t
 
 </details>
 
+## What Korean data does not show
+
+Our curve, the usual stats and the boss lines come from Korean characters. Some of what you have in GMS does not exist there:
+
+- **Familiars.** [Korea has none, and neither has MapleSEA](https://maplestorywiki.net/w/Familiars). In GMS their lines give Boss Damage, Ignore Defense and more.
+- **Heroic worlds.** Korea closed its last ones in 2024. [In a Heroic world](https://maplestorywiki.net/w/Reboot_World) you have no Bonus Potential and no trading. Instead a passive gives you final damage by level, 45% from level 250.
+
+So two characters with the same Combat Power can have quite different stats in GMS and in Korea. What that means for you:
+
+- **Type your full stats if you can.** From Combat Power alone the formula has to assume the stats that a Korean character has with it.
+- **Set `heroic: true` for a Heroic character** (on the website it is the Reboot / Heroic button). The stat window leaves that final damage out, so without it a level 250+ character with typed stats loses 45% damage.
+- **With Combat Power alone it is not added again,** because the game already counts it there. Seven Heroic characters whose players posted a score and a Combat Power [show this](DETAILS.md#from-combat-power-alone).
+
 ## How exact is it?
 
 Compared with real players who posted their Maplescouter score next to a boss clear. We looked up their gear and skills with NEXON's Open API and worked out the score with this formula:
@@ -191,10 +207,11 @@ Please keep in mind:
 - **The % is about damage only.** 100% means enough damage in the time limit when you play well. It does not know mechanics, deaths or time spent dodging.
 - **The scale is not independent.** The scores behind the clears are the ones that players saw on Maplescouter, and many try a boss once it shows them 100%. So a very good player can clear with less than our line.
 - **Two bosses have a party's line** (`party` in the result): Extreme Kaling and Hard Jupiter. 100% there means that a full party of players like you has enough damage.
-- **In GMS, plan on 120 to 140%.** 100% is a run without a mistake. We checked nine GMS solo clears of eight classes whose players posted their score. All have more than 100% by our count, as they should: 114 to 252%, 142% in the middle ([the list](DETAILS.md#5-class-and-attack-speed)). So nobody has shown us a clear near our 100% in GMS yet. All are from before the bosses changed on 11 November 2026, so newer ones help a lot: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
+- **In GMS, plan on 120 to 140%.** 100% is a run without a mistake. We checked nine GMS solo clears of eight classes whose players posted their score. All have more than 100% by our count, as they should: 114 to 252%, 142% in the middle ([the list](DETAILS.md#5-class-and-attack-speed)). So nobody has shown us a clear near our 100% in GMS yet. Those nine are from before the bosses changed on 11 November 2026. The closest one since then is [a Kanna at Hard Bellona](https://www.youtube.com/watch?v=F_XDoGdvGu4) with one second left and 1.0 billion Combat Power in a Heroic world: 137% if all her cores are at 30, and 103% if Kanna counted like the average class. One run cannot say whether that is the class number or the player, so newer ones help a lot: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
 - **The same stats count 2% less here than in Korea.** It was 11% up to version 2.4.0, and that was too much. Two things say so now. Korea's patch of September 2026, which GMS does not have yet, gave [the average class only about 1%](https://www.inven.co.kr/board/maple/5974/7162098) on a dummy. And six classes have solo clears of the same boss from the same months in GMS and in Korea: the same score did 2% less in GMS in the middle, with its attack speed taken out ([the pairs](DETAILS.md#5-class-and-attack-speed)). Five of the six are between 4% less and 2% more. The Paladin is 41% less, which may be the player. The old number came from counting clears of 2024 forward by a rate that we had only measured on newer ones.
 - **Hard Lucid depends on your burst.** Her line comes from three classes that agree. A Bow Master did it with 18,800, 12% less, because her last phase is one burst of 45 seconds.
-- **Hard Black Mage, Bellona, Baldrix and Mayrin** are the least certain lines. Their HP is a community estimate or changed not long ago. Hard Black Mage rests on three posted solo clears that nobody called the minimum, so he may need less. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move their lines by about 5% either way. The two classes whose older clears are in the Slime's line are 7% apart.
+- **Kaling and Mayrin have a lot of luck in them.** What they do in a run decides more than a few % of damage. Take their % with care. Mayrin, the boss of the Challenger worlds, is only on the website.
+- **Hard Black Mage, Bellona and Baldrix** are the least certain lines. Their HP is a community estimate or changed not long ago. Hard Black Mage rests on three posted solo clears that nobody called the minimum, so he may need less. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move their lines by about 5% either way. The two classes whose older clears are in the Slime's line are 7% apart.
 - **What each HEXA core is worth is measured for 21 classes,** by one or two players each on a training dummy. The other classes get the average of those, with their own Origin and Ascent. Sia Astelle and Erel Light have one test each.
 - Scores above about 145,000 are beyond every clear we have.
 - **Low scores rest on few clears.** Of the 304 clears behind the curve 19 are below 60,000 and 2 below 45,000. Down there it follows dummy tests. A line near 10,000 that rests on HP moves by about 5% when we draw the players again, on top of the error of HP itself.
@@ -238,7 +255,7 @@ calculate('hero', {
     destinyStage2: false,                                // true with a Destiny weapon at stage 2
   },
   liberated: false,    // no Genesis or Destiny weapon. Without this line: you have one from level 265
-  heroic: true,        // Reboot / Heroic final damage
+  heroic: true,        // Reboot / Heroic final damage. Added to stats, Combat Power has it already
   classDamagePct: 20,  // your own number for the class instead of the tested one
   maxedSymbols: false, // no +20% damage from maxed Sacred symbols. Without this line: on from 660 Sacred Force.
                        // Or name the bosses whose symbol you have maxed: ['seren', 'kalos']

@@ -37,7 +37,22 @@ defence part  = 1 − 3 × defence left, at least 0.21
 
 `damage = Combat Power × e^(lnDamage)`. `lnDamage` is in `data/gms.json` for each class at 41 Combat Powers (`points`), with straight lines between them on a log scale of Combat Power. Your form is weighed with the stats that usually go with that Combat Power, from the same file. `liberated` does nothing here, because Combat Power already shows the weapon.
 
-On a Heroic world the bonus above is added on top. That assumes that Combat Power leaves it out. We think so, but no Heroic character has confirmed it yet. Full stats do not depend on it.
+**Heroic worlds.** Combat Power has the final damage of a Heroic world in it, so it is not added again. The usual stats are from Korea, which has no such world, so they are read at the Combat Power without that part. The stat window does not show it, so with full stats it is added.
+
+Up to version 2.5.0 it was added here too. Two things say that this was wrong. The [MapleStory Wiki](https://maplestorywiki.net/w/Combat_Power) names Heroic among the things that Combat Power counts. And seven Heroic characters whose players posted a score and a Combat Power, with the HEXA levels that are usual at that Combat Power:
+
+| Class | Combat Power | Posted score | Ours | Ours, bonus added again |
+| --- | ---: | ---: | ---: | ---: |
+| Ice/Lightning | 739M | [117,400](https://www.youtube.com/watch?v=A9elWaNlzIc) | −3.0% | +7.1% |
+| Bow Master | 587M | [105,200](https://www.youtube.com/watch?v=9XHGVIyFz28) | +1.0% | +13.0% |
+| Night Lord | 530M | [106,356](https://www.youtube.com/watch?v=OXIWaXFb_cQ) | −4.8% | +7.6% |
+| Night Lord | 466M | [100,000](https://www.youtube.com/watch?v=0XL4IcvNjFk) | −3.7% | +10.0% |
+| Lynn | 236M | [70,159](https://www.youtube.com/watch?v=OYTFL0yX5-U) | −0.6% | +20.8% |
+| Ice/Lightning | 157M | [62,733](https://www.youtube.com/watch?v=t-yJ2tIOwtc) | −11.7% | +9.0% |
+| Illium | 33.6M | [27,162](https://www.youtube.com/watch?v=G17G-1npjbk) | +2.5% | +19.5% |
+| **Middle** | | | **−3.0%** | **+10.0%** |
+
+The first Night Lord's score is the one for Kaling. The second Ice/Lightning has no Genesis weapon. We do not know the real HEXA levels of any of them.
 
 ## 2. The form
 
