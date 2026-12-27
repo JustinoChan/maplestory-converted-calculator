@@ -124,7 +124,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 
 **A boss % is further off than a score.** Damage grows faster than the score: 1% of score is about 2.5% of damage below 80,000, 3% at 100,000 and 4% at 120,000.
 
-**Boss lines.** 25 of the 47 lines come from clears made since June 2026, five from older clears together with HP, the other 17 from HP. Of the 25, eight rest on dozens of clears each. Twelve rest on one to three posted clears, so we take the middle of those, of what the boss's HP and other difficulties say, and of older clears where there are any: a single posted clear was 2.0% off on bosses where we can check it, no better than the others. For 24 of the 25 the clears and the line from HP and the boss's other difficulties are within about 2% of each other for half of them, and 7% apart at worst (Hard Black Mage). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP. For a boss without any clear HP is weaker, 4.5% off. Older clears help there: on eleven lines, with the whole boss hidden, the mix was 2.3% off and HP alone 4.6% (see [DETAILS](DETAILS.md)). The least certain lines are those of the weekly bosses with neither, such as Hard Damien, Hard Lotus and Chaos Gloom.
+**Boss lines.** 25 of the 47 lines come from clears made since June 2026, five from older clears together with HP, the other 17 from HP. Of the 25, eight rest on dozens of clears each. Twelve rest on one to three posted clears, so we take the middle of those, of what the boss's HP and other difficulties say, and of older clears where there are any: a single posted clear was 2.0% off on bosses where we can check it, no better than the others. For 24 of the 25 the clears and the line from HP and the boss's other difficulties are within about 2% of each other for half of them, and 7% apart at worst (Hard Black Mage). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP. For a boss without any clear HP is weaker, 4.5% off. Older clears help there: on eleven lines, with the whole boss hidden, the mix was 3.3% off and HP alone 5.3%, and part of that is that one posted clear is about 2% off itself (see [DETAILS](DETAILS.md)). The least certain lines are those of the weekly bosses with neither, such as Hard Damien, Hard Lotus and Chaos Gloom.
 
 <details><summary>All lines: the score that just clears the boss alone in its time limit</summary>
 
@@ -156,10 +156,10 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Seren | 26,730 | posted solo clears and HP |
 | Hard Seren | 37,790 | solo clears with times |
 | Extreme Seren | 105,410 | solo clears with times |
-| Easy Kalos | 31,180 | posted solo clears and HP |
-| Normal Kalos | 49,960 | posted solo clears and HP |
+| Easy Kalos | 31,190 | posted solo clears and HP |
+| Normal Kalos | 49,970 | posted solo clears and HP |
 | Chaos Kalos | 91,630 | solo clears with times |
-| Extreme Kalos | 137,080 | HP and mechanics |
+| Extreme Kalos | 137,090 | HP and mechanics |
 | Easy First Adversary | 35,160 | posted solo clears and HP |
 | Normal First Adversary | 54,100 | posted solo clears and HP |
 | Hard First Adversary | 108,750 | solo clears with times |
@@ -171,12 +171,12 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Easy Bellona | 43,650 | posted solo clears and HP |
 | Normal Bellona | 85,760 | the weakest solo clears |
 | Hard Bellona | 124,120 | the weakest solo clears |
-| Normal Malefic Star | 70,810 | posted solo clears and HP |
+| Normal Malefic Star | 70,820 | posted solo clears and HP |
 | Hard Malefic Star | 118,070 | posted solo clears and HP |
 | Normal Limbo | 99,330 | posted solo clears and HP |
 | Hard Limbo | 120,360 | posted solo clears and HP |
-| Normal Baldrix | 107,440 | older solo clears and HP |
-| Hard Baldrix | 132,340 | solo clears players posted |
+| Normal Baldrix | 107,460 | older solo clears and HP |
+| Hard Baldrix | 132,420 | solo clears players posted |
 | Normal Jupiter | 113,010 | solo clears players posted |
 | Hard Jupiter (party) | 127,260 | HP and mechanics |
 

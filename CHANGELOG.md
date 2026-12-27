@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.12 (27 December 2026)
+
+- **Correction: older clears are less exact than we said.** The test with a whole boss hidden compared them with lines that already had some HP in them. Against the newer clears alone they are 3.3% off, not 2.4%, and together with HP 3.3%, not 2.3%. HP alone is 5.3% off on those lines, not 4.6%. About 2% of that is the error of the posted clears we compare with. The lines do not change: every weight from 65% to 100% does about equally well.
+- **A second clear for Hard Baldrix**, a Bishop with 133,310. The line goes from 132,340 to 132,420.
+- Tested how to combine several posted clears of one boss: nearly the lowest is 1.1% off, their average 1.7% (four bosses). So the rule stays.
+- We had read "2초뚝" in the title of an Easy Kalos clear as 2 seconds left. It is a hat with 2 seconds less cooldown. No effect on the line.
+
 ## 2.1.11 (27 December 2026)
 
 - **Three more boss-specific scores are out** (see the correction in 2.1.10): one Ren's Hard Will, Hard Darknell and Hard Verus Hilla. Hard Will 17,580 -> 17,450, Hard Darknell 18,910 -> 18,970, Hard Verus Hilla 20,720 -> 20,660.
