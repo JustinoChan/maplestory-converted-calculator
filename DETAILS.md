@@ -143,13 +143,15 @@ So bosses with older clears and no newer ones follow the clears, with a little o
 |---|---|---|---|
 | Hard Will | 17,800 | Evan 17,640, Ren 17,870 | 17,760 |
 | Hard Darknell | 19,710 | Evan 19,400, Ren 18,460 | 19,020 |
-| Hard Verus Hilla | 20,620 | Evan 21,330, Ren 21,000 | 21,090 |
+| Hard Verus Hilla | 20,620 | Evan 21,330, Ren 21,000, Lethe 19,960 | 20,740 |
 | Chaos Guardian Angel Slime | 22,820 | Ren 23,140 | 23,100 |
 
 Their Normal and Easy difficulties follow. What to keep in mind:
 
 - The months are known from posts or from how old a video was said to be, so they can be off by a few weeks.
 - Easy Kaling lost HP twice: her third phase by 26% [on 19 March 2026](https://maplestory.nexon.com/News/Update/799), then everything by 32% in June. Her older clears are all from before both. Her line comes from two clears of July 2026, an Adele with 39,520 and damage to spare and a Lethe with 42,530 who took the whole 20 minutes. A Kain did it with 38,700, but that post itself says it came from an Ascent skill levelled far above what is usual at that score.
+- The Lethe at Hard Verus Hilla is from after the change (21,000 in June 2026) and had a burst left. A burst left counts as two minutes less used.
+- Between September and November 2026 scores did not drift: +0.07% a month in the 326 clears behind the curve. So clears since July need no share. Korea's update of 17 December 2026 may have changed the scale again. A Hero beat Hard Verus Hilla with 18,700 two days later, and we do not use that one yet.
 - Chaos Gloom stays on HP. A Ren cleared her with 22,400 in June 2025 (about 20,400 today), but others did it in the same weeks with less. So it only says that her line is not above that.
 - The guess for the Slime's waves was made with the same two clears that are in his line now.
 - For Hard Lucid we assume that her last phase lost as much HP as the rest. Sources disagree on that.

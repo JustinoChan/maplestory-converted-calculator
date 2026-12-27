@@ -149,8 +149,8 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Chaos Gloom | 19,430 | HP and mechanics |
 | Normal Darknell | 8,930 | HP and mechanics |
 | Hard Darknell | 19,020 | older solo clears and HP |
-| Normal Verus Hilla | 15,820 | HP and mechanics |
-| Hard Verus Hilla | 21,090 | older solo clears and HP |
+| Normal Verus Hilla | 15,550 | HP and mechanics |
+| Hard Verus Hilla | 20,740 | older solo clears and HP |
 | Hard Black Mage | 25,890 | a solo clear a player posted |
 | Extreme Black Mage | 96,430 | a solo clear a player posted |
 | Normal Seren | 26,670 | a solo clear a player posted |
@@ -191,6 +191,7 @@ Please keep in mind:
 - **Two bosses have a party's line** (`party` in the result): Extreme Kaling and Hard Jupiter. 100% there means that a full party of players like you has enough damage.
 - **No real GMS clear has confirmed the class part yet.** Yours can: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
 - **The same stats count 11% less here than in Korea,** because GMS still has the skills from before September 2026. That is an estimate from GMS tests against Korean clears.
+- **Hard Lucid depends on your burst.** Her line comes from three classes that agree. A Bow Master did it with 18,800, 12% less, because her last phase is one burst of 45 seconds.
 - **Hard Black Mage, Bellona, Baldrix and Mayrin** are the least certain lines. Their HP is a community estimate or changed not long ago. Hard Black Mage rests on three posted solo clears that nobody called the minimum, so he may need less. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move their lines by about 5% either way. For the Slime the guess follows the same two older clears that are in his line, so they count twice there.
 - **Only the Origin, Ascent and first two mastery cores differ by class.** Nobody has measured the others for each class. Sia Astelle and Erel Light have one test each.
 - Scores above about 145,000 are beyond every clear we have.

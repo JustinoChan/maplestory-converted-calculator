@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.4 (27 December 2026)
+
+- **Hard Verus Hilla 21,090 -> 20,740, Normal 15,820 -> 15,550.** A Lethe beat her with 21,000 after the change of June 2026 and still had a burst left.
+- Checked: scores did not drift between September and November 2026, so newer clears need no correction for their date.
+- Written down: Hard Lucid needs up to 12% less from a class with a very strong burst.
+
 ## 2.1.3 (27 December 2026)
 
 - **Easy Kaling 40,330 -> 39,670.** Two solo clears of July 2026 set her line now. This was a fair test of the rule for older clears, which did not know the lower one: it was 1.7% too high.
