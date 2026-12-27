@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.11.0 (27 December 2026)
+
+- **All 47 boss lines are worked out together** ([how](DETAILS.md#7-boss-lines)). Difficulties of one boss ask for nearly the same damage next to their HP, so a clear of one now tells about the others. HP, older clears and newer clears are weighed in one step, each by how sure it is.
+- We hid the clears of 21 bosses to test it. If other difficulties of the boss have clears, a line with one clear of its own is 1.0% off (it was 1.5%), with two 0.9% (it was 1.4%).
+- What changes: Hard Lucid 19,650 -> 20,540, Normal Darknell 8,150 -> 8,040, Hard Darknell 16,240 -> 17,490, Normal Seren 25,020 -> 25,510. All other lines move by at most 0.9%, class numbers by at most 0.4%.
+- Scores do not change.
+
 ## 2.10.0 (27 December 2026)
 
 - **Bosses without clears learn more from their other difficulties** ([how](DETAILS.md#7-boss-lines)). Every other difficulty counts by how sure its line is, also one with a few clears. Foretelling each of 27 lines from the others misses by 4.1% of damage in the middle. Before it was 4.8%.
