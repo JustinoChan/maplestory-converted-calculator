@@ -127,39 +127,39 @@ The line is the score that just clears the boss alone in its time limit. `from` 
 |---|---|---|
 | One posted clear (none of these is used for a line) | 8 clears | 2.0% |
 | HP and the boss's other difficulties | 7 lines | 1.0% |
-| Older clears | 3 lines | 1.3% |
+| Older clears | 3 lines | 1.8% |
 
-The 1.0% is on the kind side: some of these lines stand next to each other, and without those pairs it is about 1.5%. So a posted clear is no better than the other two, and the middle of all of them should be closer than any one. We cannot prove that gain for a single boss. The largest changes were Normal First Adversary (+4.9%), Normal Kalos (-2.5%) and Normal Limbo (-2.2%).
+The 1.0% is on the kind side: some of these lines stand next to each other, and without those pairs it is about 1.5%. So a posted clear is no better than the other two, and the middle of all of them should be closer than any one. We cannot prove that gain for a single boss. The largest changes were Normal First Adversary (+4.6%), Normal Limbo (-2.3%) and Normal Malefic Star (+2.2%).
 
-**Older clears.** Before 18 June 2026 these bosses had about a third more HP and 30 minutes, so they asked for nearly the same damage per second as today. The scores of that time read higher, though: the older the clear, the more, by about 0.9% for each month before July 2026. The bosses that have a line from newer clears tell that share. An older clear becomes a score of today in three steps: today's HP and time, the heals and shields that a longer fight adds, and that share a month. The first step follows the score's own curve, which gets steeper above 60,000.
+**Older clears.** Before 18 June 2026 these bosses had about a third more HP and 30 minutes, so they asked for nearly the same damage per second as today. The scores of that time read higher, though: the older the clear, the more, by about 1.0% for each month before July 2026. The bosses that have a line from newer clears tell that share. An older clear becomes a score of today in three steps: today's HP and time, the heals and shields that a longer fight adds, and that share a month. The first step follows the score's own curve, which gets steeper above 60,000.
 
 We tested it on the bosses whose line is known, each time without any line of that boss (all difficulties) and without its older clears. For lines from posted clears the comparison is with the middle of those and HP:
 
 | Boss | Classes with an older clear | By older clears | By HP | Both |
 |---|---|---|---|---|
-| Hard Seren | 2 | +0.4% | -2.9% | -0.4% |
-| Extreme Lotus | 4 | -1.8% | +6.0% | +0.1% |
-| Easy Kalos | 1 | -3.7% | -6.1% | -4.3% |
-| Normal Kalos | 1 | -3.6% | -6.6% | -4.3% |
-| Chaos Kalos | 4 | +1.1% | -4.4% | -0.2% |
-| Normal Limbo | 1 | +0.1% | -3.6% | -0.8% |
-| Normal Malefic Star | 1 | 0.0% | +2.4% | +0.6% |
-| Normal Kaling | 1 | +1.3% | +4.8% | +2.2% |
-| Easy Kaling | 4 | +2.0% | +5.1% | +2.7% |
-| Normal First Adversary | 2 | +5.4% | -2.2% | +3.6% |
+| Hard Seren | 2 | -0.9% | -2.9% | -1.4% |
+| Extreme Lotus | 4 | -2.8% | +6.0% | -0.6% |
+| Easy Kalos | 1 | -4.0% | -6.1% | -4.6% |
+| Normal Kalos | 2 | +3.0% | -6.7% | +0.6% |
+| Chaos Kalos | 4 | +0.9% | -4.4% | -0.4% |
+| Normal Limbo | 1 | -0.3% | -3.6% | -1.1% |
+| Normal Malefic Star | 2 | +3.0% | +2.4% | +2.8% |
+| Normal Kaling | 1 | +1.1% | +4.8% | +2.0% |
+| Easy Kaling | 4 | +1.2% | +5.1% | +2.2% |
+| Normal First Adversary | 3 | +4.6% | -2.2% | +2.9% |
 | Easy First Adversary | 1 | -2.7% | -4.2% | -3.1% |
-| Hard Lucid | 2 | -1.1% |  |  |
-| Root mean square | | 2.5% | 4.6% | 2.6% |
+| Hard Lucid | 2 | -2.2% |  |  |
+| Root mean square | | 2.6% | 4.6% | 2.3% |
 
-So bosses with older clears and no newer ones follow the clears, with some of HP: 76% and 24%. That is what the two errors give, 2.5% for older clears and 4.5% for HP over all 24 bosses. On the eleven lines that have both, the clears alone were about as close. Clears of more classes were not closer than those of one. With the share a month and the weight both worked out without the hidden boss, the mix is 2.7% off.
+So bosses with older clears and no newer ones follow the clears, with some of HP: 75% and 25%. That is what the two errors give, 2.6% for older clears and 4.5% for HP over all 24 bosses. On the eleven lines that have both, the mix was closer than either alone. Clears of more classes were not closer than those of one. With the share a month and the weight both worked out without the hidden boss, the mix is 2.4% off.
 
 | Boss | By HP | By older clears | Line |
 |---|---|---|---|
-| Hard Will | 17,930 | Evan 17,520, Ren 17,740 | 17,700 |
-| Hard Darknell | 19,850 | Evan 19,260, Ren 18,320 | 19,030 |
-| Hard Verus Hilla | 20,770 | Evan 21,180, Ren 20,850, Lethe 20,490 | 20,820 |
-| Chaos Guardian Angel Slime | 21,690 | Ren 22,970, Phantom 21,410 | 22,060 |
-| Normal Baldrix | 107,950 | Ark 107,500 | 107,610 |
+| Hard Will | 17,930 | Evan 17,350, Ren 17,580 | 17,580 |
+| Hard Darknell | 19,850 | Evan 19,080, Ren 18,150 | 18,910 |
+| Hard Verus Hilla | 20,770 | Evan 20,980, Ren 20,650, Lethe 20,490 | 20,720 |
+| Chaos Guardian Angel Slime | 21,690 | Ren 22,760, Phantom 21,230 | 21,910 |
+| Normal Baldrix | 107,950 | Ark 107,340 | 107,490 |
 
 The Normal and Easy difficulties of the first four follow. What to keep in mind:
 
@@ -171,5 +171,6 @@ The Normal and Easy difficulties of the first four follow. What to keep in mind:
 - The Slime's line by HP no longer follows his clears. His waves come after 90 seconds [since 17 July 2025](https://maplestory.nexon.com/news/update/777), he takes 85% of the damage and 110% for [15 seconds after a wave](https://www.inven.co.kr/board/maple/2304/44922). The one guess left is that bursts are kept for those seconds and hold half of the damage. His two classes are 7% apart, so this line is one of the less certain ones.
 - For Hard Lucid we assume that her last phase lost as much HP as the rest. Sources disagree on that.
 - Hard Black Mage is left out. He had 60 minutes then, and a Ren who had more than ten of them left reads 8% above his line, which rests on newer clears at lower scores.
-- Two clears that nobody called the minimum say little, but do not disagree: a Ren at Easy First Adversary (38,000 in August 2025, about 35,000 today, line 35,160) and a Kain at Normal Baldrix (107,000 in June 2026, line 107,610). Easy First Adversary has two posted clears since June 2026. A third (35,409) was in practice mode and had a burst left, so it counts with the older clears, as one minute less used.
-- Normal First Adversary is the least settled of the mixed lines. Her one new clear says 52,040, HP 55,210, and older clears of an Ark (59,700 and 56,676) and a Battle Mage (63,600) say 56,570 today. Left out are a Demon Avenger's 57,298, where the post does not say that it was solo, and three solo clears that nobody called the minimum: 57,900, 64,743 and 65,900. With the first of those four her line would be 0.6% lower.
+- Two clears that nobody called the minimum say little, but do not disagree: a Ren at Easy First Adversary (38,000 in August 2025, about 35,000 today, line 35,160) and a Kain at Normal Baldrix (107,000 in June 2026, line 107,490). Easy First Adversary has two posted clears since June 2026. A third (35,409) was in practice mode and had a burst left, so it counts with the older clears, as one minute less used.
+- Normal First Adversary is the least settled of the mixed lines. Her one new clear says 52,040, HP 55,210, and older clears of an Ark (59,700 and 56,676), a Bow Master (62,051) and a Ren (60,800) say 56,130 today. Left out are a Battle Mage's 63,600 (the score for this boss, not the general one), a Demon Avenger's 57,298 and a Ren's 60,715 (nothing says that they were solo), and three solo clears that nobody called the minimum: 57,900, 64,743 and 65,900. With that Demon Avenger her line would be 0.4% lower.
+- For Normal Kalos an Evan's clear of March 2025 counts, so we need to know that he did not lose HP before June 2026. We found no notice of that. Two clears of one class, an Ark's of January 2025 (55,935, too old to count) and of November 2025 (51,500), give 47,100 and 47,700 today, so if there was a change, it was small.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.10 (27 December 2026)
+
+- **Normal Kalos 48,920 -> 50,020.** Version 2.1.9 had put him too low. A third clear since June 2026 (Ice/Lightning mage, 50,900) and an Evan's of March 2025 are new, and the line is back at what players clear him with.
+- **Normal Malefic Star 70,140 -> 70,840**, with an Evan's clear of February 2026, after the star had lost 30% of its HP.
+- **Correction:** the Battle Mage in 2.1.9 had posted the score for that one boss, not the general score. That clear is out. A Bow Master (62,051) and a Ren (60,800) are in. Normal First Adversary 54,570 -> 54,430.
+- In the test with a whole boss hidden, older clears together with HP are now 2.3% off on eleven lines (2.6% before). HP counts for 25%. Scores read 1.0% higher for each month back, not 0.9%, which lowers the lines from older clears by up to 0.7%.
+
 ## 2.1.9 (27 December 2026)
 
 - **Twelve lines that rested on one to three posted clears are now the middle of the evidence there is:** those clears, what HP and the boss's other difficulties say, and older clears where there are any. Next to the lines that rest on dozens of clears, a single posted clear was 2.0% off, HP and the other difficulties 1.0% (about 1.5% if you count strictly) and older clears 1.3%. We can show that for the kinds of evidence, not for each boss.
