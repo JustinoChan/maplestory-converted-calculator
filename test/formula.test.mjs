@@ -46,7 +46,7 @@ test('a boss reads 100% exactly at its line', () => {
 });
 
 test('a Kanna deals about a third more than her score says, whatever her attack speed', () => {
-  for (const speed of [8, 9, 10]) assert.equal(classFactor('kanna', speed).toFixed(2), '1.33');
+  for (const speed of [8, 9, 10]) assert.equal(classFactor('kanna', speed).toFixed(2), '1.31');
   assert.ok(classFactor('hero', 10) > classFactor('hero', 8) * 1.1);
   const r = calculate('kanna', character);
   assert.ok(boss(r, 'kalos', 'chaos').percent > boss(r, 'kalos', 'chaos').asAverageClass * 1.25);
@@ -102,7 +102,7 @@ test('an empty form changes nothing, and everything taken away costs damage', ()
 });
 
 test('known answers: a change of the formula that moves these has to be meant', () => {
-  const known = [['hero', 83986, 68321, 43.88, 50.35], ['bishop', 80123, 65689, 39.85, 40.85], ['xenon', 78423, 63498, 36.68, 44.97], ['kanna', 82304, 67097, 41.98, 55.71], ['lynn', 81499, 66456, 41, 44.9]];
+  const known = [['hero', 83986, 68321, 44.7, 50.08], ['bishop', 80123, 65689, 40.7, 41.41], ['xenon', 78423, 63498, 37.55, 43.09], ['kanna', 82304, 67097, 42.81, 55.89], ['lynn', 81499, 66456, 41.84, 45.07]];
   for (const [id, normal, hexa, asAverageClass, percent] of known) {
     const r = calculate(id, { ...character, hexa: { origin: 30, ascent: 20, mastery1: 30, boost1: 15 } });
     const kalos = boss(r, 'kalos', 'chaos');

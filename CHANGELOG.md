@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.8.0 (27 December 2026)
+
+- **One model for about 750 solo clears.** It works out the boss lines and the class numbers together, from every clear that Korean players posted with a score since 18 June 2026 ([how](DETAILS.md#7-boss-lines)). Before, a boss with few clears got a mix of the lowest scores and HP, whatever the class.
+- **Class numbers from tests and clears together.** Of what a single GMS test says above or below the average, about 70% holds. Xenon, Shadower and Khali come down by 5 to 6%, Kain, Thunder Breaker and Cadena by 4 to 5%, Mihile goes up by 3%. Blaster, Corsair and Lethe, who have no test, now have clears. The six classes that Korea does not have keep their tests, but next to the average Korean class instead of the median one: Kanna 1.31 instead of 1.33 with attack speed 10.
+- **The easier bosses need less than we said.** Hard Darknell 18,870 -> 15,940, Hard Lucid 21,320 -> 19,270, Hard Verus Hilla 20,580 -> 19,010, Normal Seren 26,800 -> 25,140, Easy Kalos 31,230 -> 29,450, Normal Kalos 50,030 -> 47,480, Easy First Adversary 35,580 -> 34,150, Normal Malefic Star 69,870 -> 68,050. Lines from HP alone below 20,000 come down by 3 to 10%. Lines above 85,000 move by at most 1.2%.
+- The curve between score and boss damage no longer needs its extra 0.07: with the new lines clears and dummy tests agree.
+- Scores do not change.
+
 ## 2.7.0 (27 December 2026)
 
 - **The boss lines were checked on 74 solo clears that they were not made from.** Players of the Korean class boards posted them from August to December 2026. On seven bosses the lines are 1.3% too high to 0.4% too low, 0.8% on average ([the list](DETAILS.md#7-boss-lines)).
