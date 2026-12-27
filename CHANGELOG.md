@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.12.0 (27 December 2026)
+
+- **Better class numbers for GMS** ([how](DETAILS.md#5-class-and-attack-speed)). GMS still has the skills from before Korea's patch of 17 September 2026, and only 200 of our clears are from that time. A player measured on the dummy what the patch did to each class. With that list the 500 newer clears count for GMS as well. Half of the older clears, each judged by numbers it was not part of, now come within 3.3% of the damage they needed. Before it was 3.6%.
+- What changes at attack speed 10: Blaster 4.7% up, Demon Avenger 4.3%, Cadena 2.9%, Shade 2.7%, Evan and Mihile 2.5%. Battle Mage comes down by 2.8%, Shadower by 2.7%, Mechanic, Hero and Hoyoung by 2.4%. All others move by at most 2%. The six classes that Korea does not have stay as they are.
+- Boss lines move by at most 0.3%. Scores do not change.
+
 ## 2.11.0 (27 December 2026)
 
 - **All 47 boss lines are worked out together** ([how](DETAILS.md#7-boss-lines)). Difficulties of one boss ask for nearly the same damage next to their HP, so a clear of one now tells about the others. HP, older clears and newer clears are weighed in one step, each by how sure it is.
