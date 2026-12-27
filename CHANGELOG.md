@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.15.0 (27 December 2026)
+
+- **The Ascent core was worth far too much, and now it is right** ([why](DETAILS.md#3-hexa-levels)). An Ascent skill can be used three times in a boss battle. We counted those three casts for 5:40, the length of a dummy test. In a fight of 20 minutes they are about 2% of the damage, not 7%.
+- **What the other cores are worth now rests on 47 classes instead of 21.** NEXON's Open API gives the results of its training room, by skill and with the core levels. We read 121 tests of 70 characters. For classes that players had measured before, both sources agree.
+- **Growth by level comes from the skill texts for the Ascent and the third skill too.** At level 1 they deal 17% and 28% of their full damage. We had taken the Origin's 52% for both.
+- Scores of players who were left out: half within 1.0% (it was 1.1%), nine in ten within 3.3% (3.2%).
+- What changes: a score with all cores at 30 moves by at most 0.9%. With all cores at 10 it is about 1% lower in the middle, and up to 3% for Zero, Bishop and Thunder Breaker. If you levelled the Ascent early you lose more: with everything else at level 1 about 2% in the middle and up to 6%. Boss lines from 20,000 up move by at most 0.3%, the easier ones by up to 1.9%. Class numbers do not change.
+
 ## 2.14.0 (27 December 2026)
 
 - **116 more Korean solo clears**, mostly of warriors and from before Korea's patch of September 2026, which is what counts for GMS. The model now reads 844. Only three classes have no clear from before the patch any more (Battle Mage, Illium, Wild Hunter), it was twelve.
