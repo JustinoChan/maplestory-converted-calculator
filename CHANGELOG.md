@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.9 (27 December 2026)
+
+- **Twelve lines that rested on one to three posted clears are now the middle of the evidence there is:** those clears, what HP and the boss's other difficulties say, and older clears where there are any. Next to the lines that rest on dozens of clears, a single posted clear was 2.0% off, HP and the other difficulties 1.0% (about 1.5% if you count strictly) and older clears 1.3%. We can show that for the kinds of evidence, not for each boss.
+- **Normal First Adversary 52,040 -> 54,570**, also from older clears of an Ark and a Battle Mage. Normal Kalos 50,180 -> 48,920, Normal Limbo 101,700 -> 99,490, Hard Limbo 118,380 -> 120,360, Normal Malefic Star 69,320 -> 70,140, Easy First Adversary 35,530 -> 35,160. The other six move by less than 1%.
+- In the test with a whole boss hidden, older clears are now 2.5% off on twelve lines (2.1% on ten before) and HP 4.5% on 24 bosses (4.3% before). The new lines made that test a bit worse, not better. HP counts for 24% next to older clears, not 19%.
+- The curve is now tested on 18 pairs of difficulties instead of 14, and the README says how few clears there are at low scores.
+
 ## 2.1.8 (27 December 2026)
 
 - **Bellona's Insane Mode counts now** (30% final damage). Her gauge [fills and runs out by 31 of 1,000 a second](https://www.inven.co.kr/board/maple/2304/48169), so it is on for about half of the fight. Her own lines come from clears and stay. But she is one of the bosses that tell how much damage a boss needs for its HP, so the lines from HP are better: with a whole boss hidden they are 4.3% off, not 5.4%. Damien, Lucid (Easy, Normal) and Gloom go up by 0.9%.
