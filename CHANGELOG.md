@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.8 (27 December 2026)
+
+- **Bellona's Insane Mode counts now** (30% final damage). Her gauge [fills and runs out by 31 of 1,000 a second](https://www.inven.co.kr/board/maple/2304/48169), so it is on for about half of the fight. Her own lines come from clears and stay. But she is one of the bosses that tell how much damage a boss needs for its HP, so the lines from HP are better: with a whole boss hidden they are 4.3% off, not 5.4%. Damien, Lucid (Easy, Normal) and Gloom go up by 0.9%.
+- **Easy First Adversary 34,350 -> 35,530**, from three clears since June 2026. HP had missed them by 3.3%.
+- HP counts for 19% next to older clears, not 13%, because it got better. That moves those lines by 0.4% or less.
+
 ## 2.1.7 (27 December 2026)
 
 - **Chaos Guardian Angel Slime 23,080 -> 22,210, Normal 6,540 -> 6,300.** The part for his waves was a guess set with the two clears of a Ren. It now follows the length of his rounds from NEXON's notice and a player's timing of the fight, without any clear. That puts Chaos at 21,480 by HP alone.

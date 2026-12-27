@@ -126,27 +126,27 @@ We tested it on the bosses whose line is known, each time without any line of th
 
 | Boss | Classes with an older clear | By older clears | By HP | Both |
 |---|---|---|---|---|
-| Hard Seren | 2 | +1.3% | -4.0% | +0.6% |
-| Extreme Lotus | 4 | -1.1% | +5.0% | -0.3% |
-| Easy Kalos | 1 | -2.7% | -6.8% | -3.2% |
-| Normal Kalos | 1 | -4.4% | -9.1% | -5.0% |
-| Chaos Kalos | 4 | +1.6% | -5.3% | +0.7% |
-| Normal Limbo | 1 | -1.9% | -6.7% | -2.5% |
-| Normal Malefic Star | 1 | +1.5% | +2.5% | +1.6% |
-| Normal Kaling | 1 | +0.5% | +2.7% | +0.8% |
-| Easy Kaling | 4 | +2.4% | +3.9% | +2.6% |
+| Hard Seren | 2 | +1.3% | -3.0% | +0.5% |
+| Extreme Lotus | 4 | -1.1% | +5.9% | +0.2% |
+| Easy Kalos | 1 | -2.7% | -5.8% | -3.3% |
+| Normal Kalos | 1 | -4.4% | -8.1% | -5.1% |
+| Chaos Kalos | 4 | +1.6% | -4.5% | +0.4% |
+| Normal Limbo | 1 | -1.9% | -5.9% | -2.6% |
+| Normal Malefic Star | 1 | +1.5% | +3.5% | +1.8% |
+| Normal Kaling | 1 | +0.5% | +3.7% | +1.1% |
+| Easy Kaling | 4 | +2.4% | +4.9% | +2.9% |
 | Hard Lucid | 2 | -0.4% |  |  |
-| Root mean square | | 2.1% | 5.5% | 2.4% |
+| Root mean square | | 2.1% | 5.3% | 2.5% |
 
-So bosses with older clears and no newer ones follow the clears, with a little of HP: 87% and 13%. That is what the two errors give, 2.1% for older clears and 5.4% for HP over all 23 bosses. On the nine lines that have both, the clears alone were a little closer still. Nine lines are too few to drop HP for that. Clears of more classes were not closer than those of one. With the share a month and the weight both worked out without the hidden boss, the mix is still 2.4% off.
+So bosses with older clears and no newer ones follow the clears, with a little of HP: 81% and 19%. That is what the two errors give, 2.1% for older clears and 4.3% for HP over all 24 bosses. On the nine lines that have both, the clears alone were a little closer still. Nine lines are too few to drop HP for that. Clears of more classes were not closer than those of one. With the share a month and the weight both worked out without the hidden boss, the mix is still 2.4% off.
 
 | Boss | By HP | By older clears | Line |
 |---|---|---|---|
-| Hard Will | 17,760 | Evan 17,630, Ren 17,860 | 17,750 |
-| Hard Darknell | 19,670 | Evan 19,390, Ren 18,450 | 19,010 |
-| Hard Verus Hilla | 20,580 | Evan 21,320, Ren 20,990, Lethe 20,490 | 20,880 |
-| Chaos Guardian Angel Slime | 21,480 | Ren 23,130, Phantom 21,550 | 22,210 |
-| Normal Baldrix | 107,950 | Ark 107,620 | 107,670 |
+| Hard Will | 17,910 | Evan 17,630, Ren 17,860 | 17,780 |
+| Hard Darknell | 19,830 | Evan 19,390, Ren 18,450 | 19,080 |
+| Hard Verus Hilla | 20,750 | Evan 21,320, Ren 20,990, Lethe 20,490 | 20,890 |
+| Chaos Guardian Angel Slime | 21,670 | Ren 23,130, Phantom 21,550 | 22,200 |
+| Normal Baldrix | 107,950 | Ark 107,620 | 107,690 |
 
 The Normal and Easy difficulties of the first four follow. What to keep in mind:
 
@@ -158,4 +158,4 @@ The Normal and Easy difficulties of the first four follow. What to keep in mind:
 - The Slime's line by HP no longer follows his clears. His waves come after 90 seconds [since 17 July 2025](https://maplestory.nexon.com/news/update/777), he takes 85% of the damage and 110% for [15 seconds after a wave](https://www.inven.co.kr/board/maple/2304/44922). The one guess left is that bursts are kept for those seconds and hold half of the damage. His two classes are 7% apart, so this line is one of the less certain ones.
 - For Hard Lucid we assume that her last phase lost as much HP as the rest. Sources disagree on that.
 - Hard Black Mage is left out. He had 60 minutes then, and a Ren who had more than ten of them left reads 8% above his line, which rests on newer clears at lower scores.
-- Two clears that nobody called the minimum say little, but do not disagree: a Ren at Easy First Adversary (38,000 in August 2025, about 35,000 today, line 34,350) and a Kain at Normal Baldrix (107,000 in June 2026, line 107,670). For Easy First Adversary there is also a clear of 2026 at 35,409 with a burst left. Without that burst it would be about 34,000.
+- Two clears that nobody called the minimum say little, but do not disagree: a Ren at Easy First Adversary (38,000 in August 2025, about 35,000 today, line 35,530) and a Kain at Normal Baldrix (107,000 in June 2026, line 107,690). Easy First Adversary's line comes from three clears since June 2026. The lowest (35,409) was in practice mode and had a burst left, so she may need a little less.

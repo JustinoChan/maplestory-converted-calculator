@@ -124,7 +124,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 
 **A boss % is further off than a score.** Damage grows faster than the score: 1% of score is about 2.5% of damage below 80,000, 3% at 100,000 and 4% at 120,000.
 
-**Boss lines.** 24 of the 47 lines come from clears, five from older clears together with HP, the other 18 from HP. For 23 of the 24 the line from HP and the boss's other difficulties would be within about 2% for half of them, and 7% off at worst (Hard Black Mage). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP. For a boss without any clear HP is weaker, 5.4% off. Older clears help there: on nine lines, with the whole boss hidden, the mix was 2.4% off and HP alone 5.5% (see [DETAILS](DETAILS.md)). The least certain lines are those of the weekly bosses with neither, such as Hard Damien, Hard Lotus and Chaos Gloom.
+**Boss lines.** 25 of the 47 lines come from clears, five from older clears together with HP, the other 17 from HP. For 24 of the 25 the line from HP and the boss's other difficulties would be within about 2% for half of them, and 7% off at worst (Hard Black Mage). Hard Lucid is left out of that test: the 45 seconds of her third phase decide that fight, not her HP. For a boss without any clear HP is weaker, 4.3% off. Older clears help there: on nine lines, with the whole boss hidden, the mix was 2.5% off and HP alone 5.3% (see [DETAILS](DETAILS.md)). The least certain lines are those of the weekly bosses with neither, such as Hard Damien, Hard Lotus and Chaos Gloom.
 
 <details><summary>All lines: the score that just clears the boss alone in its time limit</summary>
 
@@ -135,22 +135,22 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Lotus | 3,440 | HP and mechanics |
 | Hard Lotus | 12,470 | HP and mechanics |
 | Extreme Lotus | 64,850 | solo clears with times |
-| Normal Guardian Angel Slime | 6,300 | HP and mechanics |
-| Chaos Guardian Angel Slime | 22,210 | older solo clears and HP |
-| Normal Damien | 3,020 | HP and mechanics |
-| Hard Damien | 12,570 | HP and mechanics |
-| Easy Lucid | 6,580 | HP and mechanics |
-| Normal Lucid | 8,910 | HP and mechanics |
+| Normal Guardian Angel Slime | 6,290 | HP and mechanics |
+| Chaos Guardian Angel Slime | 22,200 | older solo clears and HP |
+| Normal Damien | 3,040 | HP and mechanics |
+| Hard Damien | 12,680 | HP and mechanics |
+| Easy Lucid | 6,640 | HP and mechanics |
+| Normal Lucid | 8,980 | HP and mechanics |
 | Hard Lucid | 21,320 | a solo clear a player posted |
-| Easy Will | 7,560 | HP and mechanics |
-| Normal Will | 9,010 | HP and mechanics |
-| Hard Will | 17,750 | older solo clears and HP |
-| Normal Gloom | 9,850 | HP and mechanics |
-| Chaos Gloom | 19,390 | HP and mechanics |
-| Normal Darknell | 8,920 | HP and mechanics |
-| Hard Darknell | 19,010 | older solo clears and HP |
-| Normal Verus Hilla | 15,660 | HP and mechanics |
-| Hard Verus Hilla | 20,880 | older solo clears and HP |
+| Easy Will | 7,570 | HP and mechanics |
+| Normal Will | 9,020 | HP and mechanics |
+| Hard Will | 17,780 | older solo clears and HP |
+| Normal Gloom | 9,930 | HP and mechanics |
+| Chaos Gloom | 19,560 | HP and mechanics |
+| Normal Darknell | 8,950 | HP and mechanics |
+| Hard Darknell | 19,080 | older solo clears and HP |
+| Normal Verus Hilla | 15,670 | HP and mechanics |
+| Hard Verus Hilla | 20,890 | older solo clears and HP |
 | Hard Black Mage | 25,890 | a solo clear a player posted |
 | Extreme Black Mage | 96,430 | a solo clear a player posted |
 | Normal Seren | 26,670 | a solo clear a player posted |
@@ -160,10 +160,10 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Kalos | 50,180 | a solo clear a player posted |
 | Chaos Kalos | 91,630 | solo clears with times |
 | Extreme Kalos | 137,060 | HP and mechanics |
-| Easy First Adversary | 34,350 | HP and mechanics |
+| Easy First Adversary | 35,530 | a solo clear a player posted |
 | Normal First Adversary | 52,040 | a solo clear a player posted |
 | Hard First Adversary | 108,750 | solo clears with times |
-| Extreme First Adversary | 141,930 | HP and mechanics |
+| Extreme First Adversary | 142,720 | HP and mechanics |
 | Easy Kaling | 39,670 | a solo clear a player posted |
 | Normal Kaling | 72,360 | a solo clear a player posted |
 | Hard Kaling | 106,530 | the weakest solo clears |
@@ -175,7 +175,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Hard Malefic Star | 118,940 | a solo clear a player posted |
 | Normal Limbo | 101,700 | a solo clear a player posted |
 | Hard Limbo | 118,380 | a solo clear a player posted |
-| Normal Baldrix | 107,670 | older solo clears and HP |
+| Normal Baldrix | 107,690 | older solo clears and HP |
 | Hard Baldrix | 132,340 | a solo clear a player posted |
 | Normal Jupiter | 113,010 | a solo clear a player posted |
 | Hard Jupiter (party) | 127,260 | HP and mechanics |
