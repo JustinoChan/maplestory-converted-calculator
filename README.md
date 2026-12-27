@@ -120,6 +120,8 @@ Compared with real players who posted their Maplescouter score next to a boss cl
 | Score from Combat Power below 80 million, 56 characters | 2.5% | 12.5% |
 | Class damage, next to a second group's dummy tests, 31 classes | 3.7% | 7.7% |
 
+Five strong GMS characters whose players posted both their Combat Power and their Maplescouter score fit as well. Our score from the Combat Power alone, with the HEXA levels that are usual at that Combat Power: [Lynn](https://www.youtube.com/watch?v=YpErqg_CY1w) +0.7%, [Kanna](https://www.youtube.com/watch?v=ACsrHzDBPhY) −0.9%, [Night Lord](https://www.youtube.com/watch?v=0XL4IcvNjFk) −1.5%, [Adele](https://www.youtube.com/watch?v=MdpYPltYsvI) +2.3%, [Khali](https://www.youtube.com/watch?v=SVDr5l4M22E) +4.8%.
+
 Part of the difference is not the formula: gear changes between the clear and the day NEXON saves the character. That is why 22 clears of Hard Kaling are left out here and in the fit. Their scores are all near 100,000, but the saved characters have up to 2.6 times the Combat Power that goes with it. No other boss shows that.
 
 **A boss % is further off than a score.** Damage grows faster than the score: 1% of score is about 2.5% of damage below 80,000, 3% at 100,000 and 4% at 120,000.
@@ -189,7 +191,7 @@ Please keep in mind:
 - **The % is about damage only.** 100% means enough damage in the time limit when you play well. It does not know mechanics, deaths or time spent dodging.
 - **The scale is not independent.** The scores behind the clears are the ones that players saw on Maplescouter, and many try a boss once it shows them 100%. So a very good player can clear with less than our line.
 - **Two bosses have a party's line** (`party` in the result): Extreme Kaling and Hard Jupiter. 100% there means that a full party of players like you has enough damage.
-- **No real GMS clear has confirmed the class part yet.** Yours can: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
+- **In GMS, plan on 110 to 130%.** We checked 12 GMS solo clears of 11 classes whose players posted their score. 11 of them have 100% or more by our count, as they should. The six that took nearly the whole time, or were called the minimum, have 115% in the middle ([the list](DETAILS.md#5-class-and-attack-speed)). All are from before the bosses changed on 11 November 2026, so newer ones help a lot: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
 - **The same stats count 11% less here than in Korea,** because GMS still has the skills from before September 2026. That is an estimate from GMS tests against Korean clears.
 - **Hard Lucid depends on your burst.** Her line comes from three classes that agree. A Bow Master did it with 18,800, 12% less, because her last phase is one burst of 45 seconds.
 - **Hard Black Mage, Bellona, Baldrix and Mayrin** are the least certain lines. Their HP is a community estimate or changed not long ago. Hard Black Mage rests on three posted solo clears that nobody called the minimum, so he may need less. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move their lines by about 5% either way. The two classes whose older clears are in the Slime's line are 7% apart.
