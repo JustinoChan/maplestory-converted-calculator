@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.0 (27 December 2026)
+
+- **A new kind of line: `older clears`.** Five weekly bosses had a line from HP alone. They now also use solo clears from mid 2025, put into today's HP, time and scores. On eight bosses with a known line this is 2.0% off, HP alone 3.8% (DETAILS has the test).
+- Hard Darknell 19,750 -> 19,140, Hard Verus Hilla 20,660 -> 21,080, Chaos Gloom 19,480 -> 20,040, Chaos Guardian Angel Slime 22,870 -> 22,980, Hard Will 17,830 -> 17,800. Their other difficulties move by the same share.
+- Correction: 2.0.10 listed a Ren at Easy First Adversary and a Kain at Normal Baldrix among clears called the minimum. Nobody called them that. They set no line.
+
 ## 2.0.10 (27 December 2026)
 
 - **Easy Kaling goes from 39,550 to 42,590.** Her line came from HP. It now comes from a solo clear that a player posted in July 2026, and four older clears by Ark, Phantom, Kain and Ren support it.
