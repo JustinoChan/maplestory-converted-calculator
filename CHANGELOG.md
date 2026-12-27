@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.1 (27 December 2026)
+
+- **Normal Jupiter 113,000 -> 111,090, Hard Jupiter (party) 126,580 -> 124,780.** The lines count for a character with the full bonus from level and force. Against Jupiter, who is level 295, that takes level 300, and the players behind his clears are mostly level 296 or 297. So his line was too high. A second clear is in as well (a Zero with 115,500 and about a minute left). The line from his HP alone, without these clears, is 111,094.
+- Twelve other lines that rest on HP, wholly or in part, move by less than 0.4%.
+- **Checked on GMS:** 12 solo clears and five characters with a posted score, see [DETAILS](DETAILS.md#5-class-and-attack-speed).
+- **The 11% less damage for GMS stays, but the reason given for it was wrong.** The README says what it rests on now, and that it can be 10% off either way.
+
 ## 2.3.0 (27 December 2026)
 
 - **What each HEXA core is worth is measured now, not guessed.** Players of 13 classes posted the game's own battle analysis with every core at 30, which shows how much of the damage each skill deals. Before, only Origin and Ascent rested on tests. All posts are linked in [DETAILS](DETAILS.md#3-hexa-levels).
