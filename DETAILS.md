@@ -121,7 +121,7 @@ With `awakenBug: true` Lynn counts with `lynnWithAwakenBug`, 14% more than witho
 **Where the class numbers come from.** Two things say how strong a class is at the same score: Drogon's boss tests in GMS, and solo clears. A class that beats bosses with a lower score than others is a stronger one. Since 2.8.0 both count, in the model of [section 7](#7-boss-lines):
 
 - The tests were done at attack speed 10 and Korea plays at 8, so each class's own gain is taken out first. The tests agree better with the clears that way (correlation 0.86 instead of 0.78).
-- Korea changed many classes on 17 September 2026, and GMS does not have that patch yet. So the clears before that day (203) set the numbers here. Of what a test says above or below the average, about 70% holds. The rest does not show up in real fights.
+- Korea changed many classes on 17 September 2026, and GMS does not have that patch yet. So the clears before that day (319) set the numbers here. Of what a test says above or below the average, about 70% holds. The rest does not show up in real fights.
 - After the patch the classes in Korea are much closer together: only 20% of the old tests holds. The change from before to after in our clears agrees with [what players measured on the test server](https://www.inven.co.kr/board/maple/5974/7162098) (correlation 0.84). We checked that before the model knew the list, so it is a good sign that clears do show how strong a class is. Now the list ties the numbers before and after the patch together. That way the more than 500 newer clears also tell about the skills that GMS still has. The model finds the list to be about 2% off per class. When GMS gets the patch, we will switch to the newer numbers.
 - Checked by leaving out a fifth of the clears at a time: half of those before the patch come within 3.3% of the damage with tests, clears and the list, 3.6% without the list, 4.8% with the tests as they are, and 5.6% with every class the same. With the classes of the list shuffled it is 3.6% too, so the gain comes from what the list says.
 - Kanna, Hayato, Lynn, Mo Xuan, Sia Astelle and Erel Light have no Korean clears, so only their tests count. We let 43 Korean classes play that part, each against its own clears: a test taken as it is misses by 3.8%, one that counts two thirds by 2.9%. Strong classes test too strong (+8.7% in the tests, +5.7% in the clears) and weak ones too weak (−6.8% and −3.4%).
@@ -146,14 +146,14 @@ The Korean ones of April 2025 are from [a list of 41 classes](https://www.inven.
 | Class | Boss | Score | When | Our % | |
 | --- | --- | ---: | --- | ---: | --- |
 | Khali | Extreme Lotus | [78,311](https://www.youtube.com/watch?v=SVDr5l4M22E) | February 2025 | 111% | |
-| Mo Xuan | Extreme Lotus | [76,000](https://www.youtube.com/watch?v=wZ7AZirMXOc) | September 2025 | 125% | |
-| Demon Avenger | Normal Kalos | [62,311](https://www.youtube.com/watch?v=vy6a9UubD4Y) | July 2025 | 142% | about 28:44 of 30:00 |
-| Paladin | Extreme Lotus | [83,660](https://www.youtube.com/watch?v=_aTycjgLgEY) | December 2025 | 143% | called the minimum |
-| Dark Knight | Normal Baldrix | [116,780](https://www.youtube.com/watch?v=gWxti6q8I0Y) | August 2026 | 144% | |
-| Dark Knight | Chaos Kalos | [108,294](https://www.youtube.com/watch?v=AoTYceio9TM) | February 2026 | 148% | |
-| Cadena | Extreme Lotus | [85,000](https://www.youtube.com/watch?v=BrGw81ZKqgA) | August 2025 | 158% | |
+| Mo Xuan | Extreme Lotus | [76,000](https://www.youtube.com/watch?v=wZ7AZirMXOc) | September 2025 | 126% | |
+| Demon Avenger | Normal Kalos | [62,311](https://www.youtube.com/watch?v=vy6a9UubD4Y) | July 2025 | 146% | about 28:44 of 30:00 |
+| Paladin | Extreme Lotus | [83,660](https://www.youtube.com/watch?v=_aTycjgLgEY) | December 2025 | 142% | called the minimum |
+| Dark Knight | Normal Baldrix | [116,780](https://www.youtube.com/watch?v=gWxti6q8I0Y) | August 2026 | 143% | |
+| Dark Knight | Chaos Kalos | [108,294](https://www.youtube.com/watch?v=AoTYceio9TM) | February 2026 | 147% | |
+| Cadena | Extreme Lotus | [85,000](https://www.youtube.com/watch?v=BrGw81ZKqgA) | August 2025 | 160% | |
 | Lynn | Extreme Lotus | [84,000](https://www.youtube.com/watch?v=YpErqg_CY1w) | February 2026 | 170% | |
-| Shadower | Hard Seren | [58,700](https://www.youtube.com/watch?v=bbIezpanB6U) | September 2025 | 232% | 1 second left |
+| Shadower | Hard Seren | [58,700](https://www.youtube.com/watch?v=bbIezpanB6U) | September 2025 | 235% | 1 second left |
 
 Three more solo clears took the whole time or were called the minimum, but show only a Combat Power. So their score is ours, with the HEXA levels that are usual at that Combat Power. The search did not say which world the Battle Mage is in, so there are two numbers:
 
@@ -161,7 +161,7 @@ Three more solo clears took the whole time or were called the minimum, but show 
 | --- | --- | ---: | --- | ---: | ---: |
 | Kanna | Hard Bellona | [1.0B](https://www.youtube.com/watch?v=F_XDoGdvGu4) | December 2026 | | 125% |
 | Battle Mage | Normal First Adversary | [191M](https://www.youtube.com/watch?v=AoPNlaUUBmI) | before November 2026 | 161% | 146% |
-| Battle Mage | Normal Kalos | [174M](https://www.youtube.com/watch?v=kQHRMO5UDS0) | before November 2026 | 172% | 155% |
+| Battle Mage | Normal Kalos | [174M](https://www.youtube.com/watch?v=kQHRMO5UDS0) | before November 2026 | 174% | 157% |
 
 What they cannot settle: the class damage is from tests of late 2026, and classes changed in two years. The months are counted back from the age that a video search shows. And a run that takes the whole time is not always one with too little damage, as the Shadower shows.
 
@@ -185,9 +185,9 @@ Each boss has one level, defence and force in `data/bosses.json`, those of its h
 
 ## 7. Boss lines
 
-The line is the score that just clears the boss alone in its time limit, for the average class with the full level and force bonus. `clears` in `data/bosses.json` says how many solo clears stand behind it, `from` says it in words: `many clears` (28 and more), `clears` (5 to 14), `few clears` (1 to 4, together with HP), `older clears` and `HP`.
+The line is the score that just clears the boss alone in its time limit, for the average class with the full level and force bonus. `clears` in `data/bosses.json` says how many solo clears stand behind it, `from` says it in words: `many clears` (28 and more), `clears` (5 to 27), `few clears` (1 to 4, together with HP), `older clears` and `HP`.
 
-**One model for all clears.** Since 18 June 2026 the bosses in Korea have less HP and 20 minutes. About 320 solo clears since then are from MapleBossLab, about 400 more from the class boards of Inven, where players write their score into the title, and a few from videos. For each of them:
+**One model for all clears.** Since 18 June 2026 the bosses in Korea have less HP and 20 minutes. About 320 solo clears since then are from MapleBossLab, about 520 more from the class boards of Inven, where players write their score into the title, and a few from videos. For each of them:
 
 ```
 damage of the score = line of the boss − strength of the class + time + world + damage to spare + luck
@@ -196,8 +196,8 @@ damage of the score = line of the boss − strength of the class + time + world 
 - **Line of the boss** and **strength of the class** (before and after Korea's patch of 17 September 2026) are what we want to know.
 - **Damage to spare** is never below 0, because everybody here won. It is 6% on average.
 - **Luck** is the rest: patterns, mistakes, typing errors, rounded scores. Every boss has its own: 3 to 4% of damage for most, 7% for Extreme Lotus, 8% for Hard Black Mage, 11% for Hard Lucid. No calculator can be closer than that on a single clear.
-- **Time:** scores from before the patch read 4.5% more damage, and 0.8% more for every month before that.
-- **World:** in Challenger worlds players needed 7% (± 2%) less damage than their score says. We do not know why. Most clears of the easier bosses are from there, so without this those lines would be too low.
+- **Time:** scores from before the patch read 3.9% more damage, and 1.4% more for every month before that.
+- **World:** in Challenger worlds players needed 4% (± 1%) less damage than their score says. We do not know why. Most clears of the easier bosses are from there, so without this those lines would be too low.
 
 The model is solved by drawing thousands of possible answers (Gibbs sampling), so every line comes with its own error. What else is known goes in as a first guess with an error: the boss's HP (12% of damage, or 4 to 5% once other difficulties of the boss have many clears), older clears (9%) and, for five bosses, the times of the clears (5%). With many clears that hardly matters, with one or two it does.
 
@@ -205,41 +205,43 @@ The model is solved by drawing thousands of possible answers (Gibbs sampling), s
 
 | Boss | Clears | Lowest score | Line |
 | --- | ---: | ---: | ---: |
-| Hard Darknell | 1 | [14,600](https://www.inven.co.kr/board/maple/2294/480515), Hero | 17,490 |
-| Hard Verus Hilla | 4 | [18,121](https://www.inven.co.kr/board/maple/2295/296753), Lethe | 19,180 |
-| Hard Lucid | 6 | [18,800](https://www.inven.co.kr/board/maple/2296/182443), Bow Master | 20,540 |
-| Normal Seren | 3 | [23,800](https://www.inven.co.kr/board/maple/2294/480658), Hero | 25,510 |
-| Easy Kalos | 4 | [29,206](https://www.inven.co.kr/board/maple/2298/223861), Corsair | 29,740 |
-| Easy First Adversary | 8 | [33,529](https://www.inven.co.kr/board/maple/2298/223862), Corsair | 34,290 |
-| Hard Seren | 11 | [37,105](https://www.inven.co.kr/board/maple/2295/313022), Kinesis | 37,300 |
-| Easy Kaling | 9 | [38,875](https://www.inven.co.kr/board/maple/2294/475633), Adele | 39,690 |
-| Easy Bellona | 6 | [41,721](https://www.inven.co.kr/board/maple/2297/334263), Cadena | 42,970 |
-| Normal Kalos | 12 | [46,241](https://www.inven.co.kr/board/maple/2297/333692), Cadena | 47,820 |
-| Normal Malefic Star | 11 | [68,391](https://www.inven.co.kr/board/maple/2295/308615), Lethe | 68,390 |
-| Extreme Black Mage | 6 | [93,969](https://www.inven.co.kr/board/maple/2294/476235), Adele | 94,390 |
-| Normal Limbo | 2 | [100,315](https://www.inven.co.kr/board/maple/2297/338605), Dual Blade | 98,830 |
-| Hard Baldrix | 6 | [127,800](https://www.inven.co.kr/board/maple/2294/477486), Adele | 129,230 |
+| Hard Darknell | 1 | [14,600](https://www.inven.co.kr/board/maple/2294/480515), Hero | 17,550 |
+| Hard Verus Hilla | 4 | [18,121](https://www.inven.co.kr/board/maple/2295/296753), Lethe | 19,090 |
+| Hard Lucid | 6 | [18,800](https://www.inven.co.kr/board/maple/2296/182443), Bow Master | 20,490 |
+| Normal Seren | 4 | [23,800](https://www.inven.co.kr/board/maple/2294/480658), Hero | 25,590 |
+| Easy Kalos | 6 | [29,206](https://www.inven.co.kr/board/maple/2298/223861), Corsair | 29,560 |
+| Easy First Adversary | 9 | [33,529](https://www.inven.co.kr/board/maple/2298/223862), Corsair | 34,100 |
+| Hard Seren | 13 | [37,105](https://www.inven.co.kr/board/maple/2295/313022), Kinesis | 37,170 |
+| Easy Kaling | 13 | [38,875](https://www.inven.co.kr/board/maple/2294/475633), Adele | 39,610 |
+| Easy Bellona | 11 | [41,721](https://www.inven.co.kr/board/maple/2297/334263), Cadena | 43,480 |
+| Normal Kalos | 17 | [46,241](https://www.inven.co.kr/board/maple/2297/333692), Cadena | 47,640 |
+| Normal Malefic Star | 12 | [68,391](https://www.inven.co.kr/board/maple/2295/308615), Lethe | 68,520 |
+| Extreme Black Mage | 12 | [93,969](https://www.inven.co.kr/board/maple/2294/476235), Adele | 94,960 |
+| Normal Limbo | 2 | [100,315](https://www.inven.co.kr/board/maple/2297/338605), Dual Blade | 98,880 |
+| Hard Baldrix | 8 | [127,800](https://www.inven.co.kr/board/maple/2294/477486), Adele | 129,160 |
 
 A strong class beats the line, and so does a Challenger world. That is why a line can be above the lowest clear.
 
-**How far off.** For the eight bosses with 28 to 146 clears we hid all clears but a few, and the times too, four times with other clears each time. The line moved by:
+**How far off.** For the eight bosses with 34 to 157 clears we hid all clears but a few, and the times too, four times with other clears each time. The line moved by:
 
 | Clears left | Off (root mean square) | Worst |
 | ---: | ---: | ---: |
-| 0 | 2.1% | 5.4% |
-| 1 | 1.5% | 3.8% |
-| 2 | 1.2% | 3.4% |
-| 4 | 1.1% | 4.2% |
-| 8 | 0.9% | 2.6% |
-| 16 | 0.4% | 1.2% |
+| 0 | 2.1% | 5.3% |
+| 1 | 1.4% | 4.0% |
+| 2 | 1.3% | 4.4% |
+| 4 | 0.9% | 2.9% |
+| 8 | 0.4% | 0.9% |
+| 16 | 0.4% | 1.3% |
 
-The worst one is nearly always Extreme Lotus, where one clear says least.
+The worst one is mostly Extreme Lotus, where one clear says least.
+
+**A blind test.** On 27 December 2026 we searched the class boards of Inven once more, for summer 2026, and found 116 clears that no number of ours had seen. 96 of them are of bosses on our list with a known fight. Half came within 3.4% of the damage that our numbers said, nine in ten within 11%. That is as good as in the tests where we hide clears ourselves. Now they are in the model too, and they moved no line by more than 1% and no class by more than 1.3%.
 
 **HP.** A boss without clears gets the line that its HP asks for, divided by what full force gives (150% damage for Arcane Force, 110% against the Black Mage, 125% for Sacred Force, nothing for bosses without force), with what the fight adds: shields, heals, and phases in which you deal more or less damage. Then comes what other lines needed next to their HP. Bosses differ by about 11% of damage in that, difficulties of one boss only by about 3.5%. The model knows this and works out all 47 lines together, so each clear also tells about the other difficulties of its boss, by how sure it is. With each boss hidden, HP is 3.5% off on 20 bosses. Next to the lines with clears it is within 1.5% of score for 19 of 27, and within 3% for all but Extreme Lotus (5%) and Hard Darknell (8%, one clear).
 
 **Level and force.** The lines count both as full. For a clear we take what the 30 players nearest to that score in our data have of it. That is all of it everywhere except at Normal Jupiter: he is level 295, so only level 300 gets the full bonus. For the Black Mage full means 1,452 Arcane Force. 212 of 350 players have a second set of Hyper Stats saved that takes them there.
 
-**Older clears.** Before 18 June 2026 the bosses had about a third more HP and 30 minutes, so they asked for nearly the same damage per second as today. The scores of that time read higher: by the 4.5% and 0.8% a month from above, and by about 1% of score for each month before July 2026. Only two lines rest on them now, Hard Will (an Evan) and the Chaos Slime (a Ren and a Phantom), together with HP. For bosses with fewer than five newer clears, and for Hard Lucid, they are a first guess. On 15 bosses, each time without any line of that boss, older clears were 2.9% off.
+**Older clears.** Before 18 June 2026 the bosses had about a third more HP and 30 minutes, so they asked for nearly the same damage per second as today. The scores of that time read higher: by the 3.9% and 1.4% a month from above, and by about 1% of score for each month before July 2026. Only two lines rest on them now, Hard Will (an Evan) and the Chaos Slime (a Ren and a Phantom), together with HP. For bosses with fewer than five newer clears, and for Hard Lucid, they are a first guess. On 15 bosses, each time without any line of that boss, older clears were 2.9% off.
 
 What to keep in mind:
 

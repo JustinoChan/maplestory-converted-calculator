@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.14.0 (27 December 2026)
+
+- **116 more Korean solo clears**, mostly of warriors and from before Korea's patch of September 2026, which is what counts for GMS. The model now reads 844. Only three classes have no clear from before the patch any more (Battle Mage, Illium, Wild Hunter), it was twelve.
+- **A blind test came with them** ([how](DETAILS.md#7-boss-lines)): no number had seen these clears. Half came within 3.4% of the damage we said, nine in ten within 11%.
+- What changes: Easy Bellona's line is 1.0% up, Hard Black Mage's 0.9%, all others move by at most 0.8%. Class numbers move by at most 1.2% (Zero up, Hero down).
+- Scores do not change.
+
 ## 2.13.0 (27 December 2026)
 
 - **The six classes Korea does not have are closer together** ([why](DETAILS.md#5-class-and-attack-speed)). They have no Korean clears, so until now their tests counted in full. For 43 Korean classes we can check a test against real clears, and only about two thirds of a difference holds. Now that counts for the differences between these six too. Their lead over the Korean classes stays.
