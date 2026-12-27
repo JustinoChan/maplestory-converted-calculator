@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.5 (27 December 2026)
+
+- The lines of Bellona and the Malefic Star now count that most players near them have a maxed Arteria symbol (20% damage there), as the other Grandis bosses already did with theirs. They rise by up to 0.55%.
+- New in DETAILS: a test of the boss damage curve with pairs of difficulties.
+
 ## 2.0.4 (27 December 2026)
 
 - The lines that rest on HP now count full force: 150% damage at the Arcane River bosses, 125% at the Sacred ones, none at Lotus, Damien and the Guardian Angel Slime. Before, all bosses were treated alike. Lucid (Easy, Normal), Will, Gloom, Darknell and Verus Hilla need about 9% less score, Damien and the Slime about 8% more.

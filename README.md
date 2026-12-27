@@ -135,22 +135,22 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Lotus | 3,440 | HP and mechanics |
 | Hard Lotus | 12,470 | HP and mechanics |
 | Extreme Lotus | 64,850 | solo clears with times |
-| Normal Guardian Angel Slime | 5,410 | HP and mechanics |
-| Chaos Guardian Angel Slime | 18,460 | HP and mechanics |
+| Normal Guardian Angel Slime | 5,420 | HP and mechanics |
+| Chaos Guardian Angel Slime | 18,480 | HP and mechanics |
 | Normal Damien | 3,020 | HP and mechanics |
-| Hard Damien | 12,580 | HP and mechanics |
-| Easy Lucid | 6,590 | HP and mechanics |
+| Hard Damien | 12,590 | HP and mechanics |
+| Easy Lucid | 6,600 | HP and mechanics |
 | Normal Lucid | 8,920 | HP and mechanics |
 | Hard Lucid | 21,320 | a solo clear a player posted |
-| Easy Will | 7,570 | HP and mechanics |
-| Normal Will | 9,020 | HP and mechanics |
-| Hard Will | 17,780 | HP and mechanics |
-| Normal Gloom | 9,100 | HP and mechanics |
-| Chaos Gloom | 17,930 | HP and mechanics |
-| Normal Darknell | 9,240 | HP and mechanics |
-| Hard Darknell | 19,690 | HP and mechanics |
-| Normal Verus Hilla | 15,450 | HP and mechanics |
-| Hard Verus Hilla | 20,600 | HP and mechanics |
+| Easy Will | 7,580 | HP and mechanics |
+| Normal Will | 9,030 | HP and mechanics |
+| Hard Will | 17,790 | HP and mechanics |
+| Normal Gloom | 9,110 | HP and mechanics |
+| Chaos Gloom | 17,950 | HP and mechanics |
+| Normal Darknell | 9,250 | HP and mechanics |
+| Hard Darknell | 19,700 | HP and mechanics |
+| Normal Verus Hilla | 15,460 | HP and mechanics |
+| Hard Verus Hilla | 20,620 | HP and mechanics |
 | Hard Black Mage | 25,890 | a solo clear a player posted |
 | Extreme Black Mage | 96,430 | a solo clear a player posted |
 | Normal Seren | 26,670 | a solo clear a player posted |
@@ -168,11 +168,11 @@ Part of the difference is not the formula: gear changes between the clear and th
 | Normal Kaling | 72,360 | a solo clear a player posted |
 | Hard Kaling | 106,530 | the weakest solo clears |
 | Extreme Kaling (party) | 99,010 | HP and mechanics |
-| Easy Bellona | 43,630 | a solo clear a player posted |
+| Easy Bellona | 43,690 | a solo clear a player posted |
 | Normal Bellona | 85,760 | the weakest solo clears |
-| Hard Bellona | 123,480 | the weakest solo clears |
-| Normal Malefic Star | 69,050 | a solo clear a player posted |
-| Hard Malefic Star | 119,700 | a solo clear a player posted |
+| Hard Bellona | 124,120 | the weakest solo clears |
+| Normal Malefic Star | 69,320 | a solo clear a player posted |
+| Hard Malefic Star | 120,360 | a solo clear a player posted |
 | Normal Limbo | 101,700 | a solo clear a player posted |
 | Hard Limbo | 120,450 | a solo clear a player posted |
 | Normal Baldrix | 107,950 | HP and mechanics |

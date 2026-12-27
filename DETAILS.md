@@ -76,6 +76,8 @@ share = (rest + Σ share × (before + (1 − before) × way)) ÷ (rest + Σ shar
 
 There is a second curve, `bossPower`: how much boss damage a score stands for. It is a little steeper than the first one. Everything that is real boss damage (class, attack speed, level, force) counts on it.
 
+This curve can be tested without any calculator: two difficulties of one boss are nearly the same fight, and the game says how much more HP the harder one has. Between the lines of 14 such pairs, from 26,000 to 124,000, the slope is within 0.2 of ours for 13 of them (Normal to Hard Limbo is 0.4 off), and 0.01 off on average. Below 26,000 there is nothing to test it with.
+
 **380% defence.** The step from 300% to 380% is worked out once, at your HEXA score:
 
 ```
