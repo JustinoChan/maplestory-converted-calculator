@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.22.1 (27 December 2026)
+
+- **Hard Lucid 20,910 → 21,210.** Her last phase kept its HP in June 2026: NEXON gives 28.5% less for the whole boss and 31 to 33% for the others, which fits 32% off the first two phases and nothing off the last. We had counted that phase as easier. Now only her seven newer clears count.
+- **The test of older clears was not clean.** Bosses with fewer than five newer clears were compared with lines that already had the older clears in them. On the 11 other bosses, older clears and HP together are 1.6% off (we said 2.3%), and the list of 2024 with HP 2.8% (we said 2.7%).
+- All other lines move by 0.6% at most, scores not at all.
+
 ## 2.22.0 (27 December 2026)
 
 - **Gloom and the Guardian Angel Slime are easier than we said** ([how](DETAILS.md#7-boss-lines)). No newer clear with a score turned up for them, so their lines came from HP, for the Slime with a few older clears. Now a list of minimum scores that a Korean player wrote in July 2024 counts too, and one more clear of the Slime with 3 seconds left. Chaos Gloom 18,740 → 16,680, Normal Gloom 9,440 → 8,480, Chaos Guardian Angel Slime 21,270 → 20,420, Normal 5,870 → 5,660.
