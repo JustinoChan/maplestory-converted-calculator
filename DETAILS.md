@@ -91,11 +91,11 @@ share = (rest + Σ share × (before + (1 − before) × way)) ÷ (rest + Σ shar
 - A skill that somebody did not use in the test, while others of the class did, says nothing about its core. One Bishop forgot a buff, and Mihile's Royal Guard is missing in the test since the update. The total of such a test is raised by what the skill does for the others. Hoyoung's clones hit harder during Clone Rampage, and only one test shows those hits by themselves (83% of what the clones do), so the other tests are split like that one.
 - **An Ascent skill can be used [three times in a boss battle](https://maplestorywiki.net/w/HEXA_Matrix), and nothing brings a use back.** Up to August 2026 the tests of 5:40 show three casts, and the skill made about 9% of the damage there, 6% after NEXON [cut its damage by 30%](https://maplestory.nexon.com/News/Update/806) in June. In a fight of 20 minutes the same three casts are a little less than 2%. Since September the training room allows one cast in 5:40, which comes to about the same. GMS has the cut too: [6108% at level 30](https://maplestorywiki.net/w/Ultrasonic_Slash) for Hero, the number after it. That is what we count. Up to version 2.14.0 it was 7%, as if every fight took 5:40.
 - **The Origin comes every 6 minutes:** once in a test of 5:40, four times in a fight of 20 minutes. So it counts 1.13 times what the test shows.
-- **Growth.** At level 1 the Origin deals 52% of its damage at level 30, the Ascent 17%, the third skill 28%. That is the middle class in the skill texts at different levels.
+- **Growth.** At level 1 the Origin deals 52% of its damage at level 30, the Ascent 17%, the third skill 28%. That is the middle class in the skill texts at different levels. 14 mastery skills only exist with their core: at level 1 they deal 63% in the middle, from 28% to 73%, and each has its own number.
 - Without a skill core all of its skill is gone. Without a boost core 37.5% of its skill is gone, because level 30 adds 60%. Without a mastery core the older skill comes back, and the skill texts say how strong that one is. A skill that only the core gives is gone. A mastery core that also raises another skill takes that part along: Dual Blade's second one adds 75 points to Phantom Blow's 485% and the fourth 72, so 75 of 632 parts of Phantom Blow go without the second. Once Phantom Blow's own core is at level 1, such points come on top and stay the same at every level of it. So they do not count for that core: it is worth what its own 485% grow by. Lara's bonuses are final damage, which grows with the skill, so hers count for both.
 - **How strong the older skill is.** For the first two mastery cores the game data of GMS says it, passives included. For most of the third and fourth, and for 11 of the first two, we read NEXON's Korean skill texts: both skills, how often they hit, and the passives that make the older one stronger (often a skill does not say so itself: Evan's Dragon Breath adds 630 points to Dive of Earth). For most skills the older one does about half of what the new one does at level 30, and level 1 is a little stronger than the older one. A few were made anew: Night Lord's Four Seasons without its core does 12% of what it does at 30, Kain's Death Blessing 21%. Where the texts leave it open, or show less than 42% without more hits, more objects or another cooldown to explain it, we take the usual value of the core. Nine skills that Korea changed in September 2026 go by GMS's numbers from [MapleStory Wiki](https://maplestorywiki.net/w/HEXA_Genesis).
-- In the middle a class loses this much of its damage without the core: Origin 5.5%, Ascent 1.8%, third skill 2.7%, mastery 5.0 to 5.6% each, boost 2.2 to 2.6% each, Sol Hecate 6.5%, class branch 3.0%. The fit on real clears may move the measured numbers a little.
-- **Classes differ a lot.** Bishop's first mastery core is worth 16.3%, Zero's first one 14.2%, Battle Mage's fourth one 1.4%.
+- In the middle a class loses this much of its damage without the core: Origin 5.5%, Ascent 1.8%, third skill 2.8%, mastery 5.2 to 5.7% each, boost 2.2 to 2.7% each, Sol Hecate 6.5%, class branch 3.0%. The fit on real clears may move the measured numbers a little.
+- **Classes differ a lot.** Bishop's first mastery core is worth 16.7%, Zero's first one 14.5%, Battle Mage's fourth one 1.4%.
 - For 12 classes all cores together would be more than all of the damage. There the damage that is left without them is made smaller until it fits, most for Paladin and Lara.
 - **Known limit:** a bonus to a HEXA skill does nothing while the core of that skill is at level 0. We count it all the same, so that the cores add up. That only matters if you level the second core first.
 - **A skill that takes the place of another one counts with what it adds.** Aran's third skill replaces normal swings, so less than half of its damage is new. Kain's Death Blessing during the Origin and Dark Knight's third skill are like that too.
@@ -146,33 +146,33 @@ With `awakenBug: true` Lynn counts with `lynnWithAwakenBug`, 14% more than witho
 | Class | GMS | Korea | Damage for the same score |
 | --- | --- | --- | ---: |
 | Dawn Warrior | [92,800](https://www.youtube.com/watch?v=grzF3MC5n-E), September 2024 | 94,000 to 95,000, named in that video | 1.02 |
-| Battle Mage | [90,096](https://www.youtube.com/watch?v=4veH3b9HUkI), September 2024 | 81,150, April 2025 | 0.98 |
-| Zero | [75,000](https://www.youtube.com/watch?v=8LxLIJ_xxno), December 2024 | [83,000 in 28 minutes](https://www.inven.co.kr/board/maple/2294/381616), August 2024, and 72,000, April 2025 | 0.98 |
-| Khali | [78,311](https://www.youtube.com/watch?v=SVDr5l4M22E), February 2025 | 76,400 and 79,835, April 2025 | 0.98 |
+| Battle Mage | [90,096](https://www.youtube.com/watch?v=4veH3b9HUkI), September 2024 | 81,150, April 2025 | 0.96 |
+| Zero | [75,000](https://www.youtube.com/watch?v=8LxLIJ_xxno), December 2024 | [83,000 in 28 minutes](https://www.inven.co.kr/board/maple/2294/381616), August 2024, and 72,000, April 2025 | 0.99 |
+| Khali | [78,311](https://www.youtube.com/watch?v=SVDr5l4M22E), February 2025 | 76,400 and 79,835, April 2025 | 1.01 |
 | Demon Avenger | [74,800](https://www.youtube.com/watch?v=WmD3ED2nmus), set out to match the Korean one | 74,986, named in that video | 0.96 |
-| Paladin | [83,660](https://www.youtube.com/watch?v=_aTycjgLgEY), December 2025 | 79,886, April 2025 | 0.60 |
+| Paladin | [83,660](https://www.youtube.com/watch?v=_aTycjgLgEY), December 2025 | 79,886, April 2025 | 0.59 |
 
 The Korean ones of April 2025 are from [a list of 41 classes](https://www.inven.co.kr/board/maple/5974/4849446). Between two days we count 1.67% of score a month, which is how fast the Korean minimums fell from summer 2024 to April 2025 (the middle of four classes, 1.4 to 2.1%). The middle of the six is 0.98. A dummy says 0.99: that is what [Korea's patch of September 2026](https://www.inven.co.kr/board/maple/5974/7162098), which GMS does not have, gave the average class. We use 0.98.
 
-**Checked on GMS solo clears.** A player who won dealt at least the damage of the boss, so our % for that day should not be below 100. These are solo clears whose players posted their Maplescouter score. All are from before 11 November 2026, when GMS cut the bosses' HP and the time to 20 minutes (v.272), so they count with the HP and the 30 minutes of that day, and with the 1% a month that scores of that time read higher ([section 7](#7-boss-lines)). That share is measured on clears of up to 16 months, so older ones are left out here:
+**Checked on GMS solo clears.** A player who won dealt at least the damage of the boss, so our % for that day should not be below 100. These are solo clears whose players posted their Maplescouter score. All are from before 11 November 2026, when GMS cut the bosses' HP and the time to 20 minutes (v.272), so they count with the HP and the 30 minutes of that day, and with what scores of that time read higher ([section 7](#7-boss-lines)): 1% of score for each month before July 2026, and what they fell between July and today. That share is measured on clears of up to 16 months, so older ones are left out here:
 
 | Class | Boss | Score | When | Our % | |
 | --- | --- | ---: | --- | ---: | --- |
-| Khali | Extreme Lotus | [78,311](https://www.youtube.com/watch?v=SVDr5l4M22E) | February 2025 | 111% | |
-| Mo Xuan | Extreme Lotus | [76,000](https://www.youtube.com/watch?v=wZ7AZirMXOc) | September 2025 | 126% | |
-| Demon Avenger | Normal Kalos | [62,311](https://www.youtube.com/watch?v=vy6a9UubD4Y) | July 2025 | 146% | about 28:44 of 30:00 |
-| Paladin | Extreme Lotus | [83,660](https://www.youtube.com/watch?v=_aTycjgLgEY) | December 2025 | 142% | called the minimum |
-| Dark Knight | Normal Baldrix | [116,780](https://www.youtube.com/watch?v=gWxti6q8I0Y) | August 2026 | 143% | |
-| Dark Knight | Chaos Kalos | [108,294](https://www.youtube.com/watch?v=AoTYceio9TM) | February 2026 | 146% | |
-| Cadena | Extreme Lotus | [85,000](https://www.youtube.com/watch?v=BrGw81ZKqgA) | August 2025 | 160% | |
-| Lynn | Extreme Lotus | [84,000](https://www.youtube.com/watch?v=YpErqg_CY1w) | February 2026 | 170% | |
-| Shadower | Hard Seren | [58,700](https://www.youtube.com/watch?v=bbIezpanB6U) | September 2025 | 234% | 1 second left |
+| Khali | Extreme Lotus | [78,311](https://www.youtube.com/watch?v=SVDr5l4M22E) | February 2025 | 104% | |
+| Mo Xuan | Extreme Lotus | [76,000](https://www.youtube.com/watch?v=wZ7AZirMXOc) | September 2025 | 117% | |
+| Demon Avenger | Normal Kalos | [62,311](https://www.youtube.com/watch?v=vy6a9UubD4Y) | July 2025 | 136% | about 28:44 of 30:00 |
+| Paladin | Extreme Lotus | [83,660](https://www.youtube.com/watch?v=_aTycjgLgEY) | December 2025 | 132% | called the minimum |
+| Dark Knight | Normal Baldrix | [116,780](https://www.youtube.com/watch?v=gWxti6q8I0Y) | August 2026 | 146% | |
+| Dark Knight | Chaos Kalos | [108,294](https://www.youtube.com/watch?v=AoTYceio9TM) | February 2026 | 133% | |
+| Cadena | Extreme Lotus | [85,000](https://www.youtube.com/watch?v=BrGw81ZKqgA) | August 2025 | 149% | |
+| Lynn | Extreme Lotus | [84,000](https://www.youtube.com/watch?v=YpErqg_CY1w) | February 2026 | 158% | |
+| Shadower | Hard Seren | [58,700](https://www.youtube.com/watch?v=bbIezpanB6U) | September 2025 | 218% | 1 second left |
 
 Three more solo clears took the whole time or were called the minimum, but show only a Combat Power. So their score is ours, with the HEXA levels that are usual at that Combat Power. The search did not say which world the Battle Mage is in, so there are two numbers:
 
 | Class | Boss | Combat Power | When | Our %, Interactive | Heroic |
 | --- | --- | ---: | --- | ---: | ---: |
-| Kanna | Hard Bellona | [1.0B](https://www.youtube.com/watch?v=F_XDoGdvGu4) | December 2026 | | 125% |
+| Kanna | Hard Bellona | [1.0B](https://www.youtube.com/watch?v=F_XDoGdvGu4) | December 2026 | | 124% |
 | Battle Mage | Normal First Adversary | [191M](https://www.youtube.com/watch?v=AoPNlaUUBmI) | before November 2026 | 162% | 147% |
 | Battle Mage | Normal Kalos | [174M](https://www.youtube.com/watch?v=kQHRMO5UDS0) | before November 2026 | 175% | 158% |
 
@@ -212,30 +212,30 @@ damage of the score = line of the boss − strength of the class + time + world 
 - **Time:** scores from before the patch read 3.9% more damage, and 1.4% more for every month before that.
 - **World:** in Challenger worlds players needed 4% (± 1%) less damage than their score says. We do not know why. Most clears of the easier bosses are from there, so without this those lines would be too low.
 
-The model is solved by drawing thousands of possible answers (Gibbs sampling), so every line comes with its own error. What else is known goes in as a first guess with an error: the boss's HP (12% of damage, or 4 to 5% once other difficulties of the boss have many clears), older clears (9%) and, for five bosses, the times of the clears (5%). With many clears that hardly matters, with one or two it does.
+The model is solved by drawing thousands of possible answers (Gibbs sampling), so every line comes with its own error. What else is known goes in as a first guess with an error: the boss's HP (12% of damage, or 4 to 5% once other difficulties of the boss have many clears), and older clears (9%). With many clears that hardly matters, with one or two it does.
 
 **What it changed.** Up to 2.7.0 the lines of bosses with few clears were the lowest posted scores mixed with HP, whatever the class and the world. The lowest clears we have for some of them, with our line:
 
 | Boss | Clears | Lowest score | Line |
 | --- | ---: | ---: | ---: |
-| Hard Darknell | 1 | [14,600](https://www.inven.co.kr/board/maple/2294/480515), Hero | 17,530 |
-| Hard Verus Hilla | 4 | [18,121](https://www.inven.co.kr/board/maple/2295/296753), Lethe | 19,080 |
+| Hard Darknell | 1 | [14,600](https://www.inven.co.kr/board/maple/2294/480515), Hero | 17,590 |
+| Hard Verus Hilla | 4 | [18,121](https://www.inven.co.kr/board/maple/2295/296753), Lethe | 19,100 |
 | Hard Lucid | 6 | [18,800](https://www.inven.co.kr/board/maple/2296/182443), Bow Master | 20,490 |
-| Normal Seren | 4 | [23,800](https://www.inven.co.kr/board/maple/2294/480658), Hero | 25,570 |
-| Easy Kalos | 6 | [29,206](https://www.inven.co.kr/board/maple/2298/223861), Corsair | 29,550 |
-| Easy First Adversary | 9 | [33,529](https://www.inven.co.kr/board/maple/2298/223862), Corsair | 34,090 |
-| Hard Seren | 13 | [37,105](https://www.inven.co.kr/board/maple/2295/313022), Kinesis | 37,160 |
-| Easy Kaling | 13 | [38,875](https://www.inven.co.kr/board/maple/2294/475633), Adele | 39,600 |
-| Easy Bellona | 11 | [41,721](https://www.inven.co.kr/board/maple/2297/334263), Cadena | 43,460 |
+| Normal Seren | 4 | [23,800](https://www.inven.co.kr/board/maple/2294/480658), Hero | 25,600 |
+| Easy Kalos | 6 | [29,206](https://www.inven.co.kr/board/maple/2298/223861), Corsair | 29,560 |
+| Easy First Adversary | 9 | [33,529](https://www.inven.co.kr/board/maple/2298/223862), Corsair | 34,100 |
+| Hard Seren | 13 | [37,105](https://www.inven.co.kr/board/maple/2295/313022), Kinesis | 37,180 |
+| Easy Kaling | 13 | [38,875](https://www.inven.co.kr/board/maple/2294/475633), Adele | 39,610 |
+| Easy Bellona | 11 | [41,721](https://www.inven.co.kr/board/maple/2297/334263), Cadena | 43,480 |
 | Normal Kalos | 17 | [46,241](https://www.inven.co.kr/board/maple/2297/333692), Cadena | 47,640 |
-| Normal Malefic Star | 12 | [68,391](https://www.inven.co.kr/board/maple/2295/308615), Lethe | 68,520 |
-| Extreme Black Mage | 12 | [93,969](https://www.inven.co.kr/board/maple/2294/476235), Adele | 94,970 |
-| Normal Limbo | 2 | [100,315](https://www.inven.co.kr/board/maple/2297/338605), Dual Blade | 98,860 |
-| Hard Baldrix | 8 | [127,800](https://www.inven.co.kr/board/maple/2294/477486), Adele | 129,170 |
+| Normal Malefic Star | 12 | [68,391](https://www.inven.co.kr/board/maple/2295/308615), Lethe | 68,510 |
+| Extreme Black Mage | 12 | [93,969](https://www.inven.co.kr/board/maple/2294/476235), Adele | 94,950 |
+| Normal Limbo | 2 | [100,315](https://www.inven.co.kr/board/maple/2297/338605), Dual Blade | 98,870 |
+| Hard Baldrix | 8 | [127,800](https://www.inven.co.kr/board/maple/2294/477486), Adele | 129,160 |
 
 A strong class beats the line, and so does a Challenger world. That is why a line can be above the lowest clear.
 
-**How far off.** For the eight bosses with 34 to 157 clears we hid all clears but a few, and the times too, four times with other clears each time. The line moved by:
+**How far off.** For the eight bosses with 34 to 157 clears we hid all clears but a few, four times with other clears each time. The line moved by:
 
 | Clears left | Off (root mean square) | Worst |
 | ---: | ---: | ---: |
@@ -250,7 +250,7 @@ The worst one is mostly Extreme Lotus, where one clear says least.
 
 **A blind test.** On 27 December 2026 we searched the class boards of Inven once more, for summer 2026, and found 116 clears that no number of ours had seen. 96 of them are of bosses on our list with a known fight. Half came within 3.4% of the damage that our numbers said, nine in ten within 11%. That is as good as in the tests where we hide clears ourselves. Now they are in the model too, and they moved no line by more than 1% and no class by more than 1.3%.
 
-**HP.** A boss without clears gets the line that its HP asks for, divided by what full force gives (150% damage for Arcane Force, 110% against the Black Mage, 125% for Sacred Force, nothing for bosses without force), with what the fight adds: shields, heals, and phases in which you deal more or less damage. Then comes what other lines needed next to their HP. Bosses differ by about 11% of damage in that, difficulties of one boss only by about 3.5%. The model knows this and works out all 47 lines together, so each clear also tells about the other difficulties of its boss, by how sure it is. With each boss hidden, HP is 3.4% off on 22 lines. If only the line itself is hidden and the boss's other difficulties may help, it is within 1.5% of score for 17 of 27, and within 3% for all but Extreme Lotus (5%) and Hard Darknell (7%, one clear).
+**HP.** A boss without clears gets the line that its HP asks for, divided by what full force gives (150% damage for Arcane Force, 110% against the Black Mage, 125% for Sacred Force, nothing for bosses without force), with what the fight adds: shields, heals, and phases in which you deal more or less damage. Then comes what other lines needed next to their HP. Bosses differ by about 11% of damage in that, difficulties of one boss only by about 3.5%. The model knows this and works out all 47 lines together, so each clear also tells about the other difficulties of its boss, by how sure it is. With each boss hidden, HP is 3.4% off on 22 lines. For the 22 lines with five or more clears we also hid all clears of the line itself, while the boss's other difficulties could help, and worked out the whole model again: 15 come within 1.5% of score, and all but Extreme Lotus (5%) within 3%.
 
 **Level and force.** The lines count both as full. For a clear we take what the 30 players nearest to that score in our data have of it. That is all of it everywhere except at Normal Jupiter: he is level 295, so only level 300 gets the full bonus. For the Black Mage full means 1,452 Arcane Force. 212 of 350 players have a second set of Hyper Stats saved that takes them there.
 

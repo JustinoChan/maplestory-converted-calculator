@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.19.0 (27 December 2026)
+
+- **No boss line uses the times of clears any more.** For five bosses the time that a clear took was a small part of the first guess. The archive gives those times next to a boss % of Maplescouter, and that % is not a number of ours. Without it the five lines move by 0.1% at most. For older clears that were done early we had also taken from there that 15% of the time does not get shorter with more damage. Now it is 10%, our own estimate: one minute of waiting for the next burst, which comes every 2 minutes, and one for phase changes. That moves no line by more than 0.1%.
+- **Tests with cores below level 30 are read better** ([how](DETAILS.md#3-hexa-levels)). 14 mastery skills only exist with their core, and they now have a level 1 of their own from the skill texts (63% in the middle). Before, we took the usual growth of the core. Points that a mastery core adds to another skill are now added, not multiplied. The Origin and the third skill of Aran, Kain and Dark Knight count with their whole line, and Sol Hecate in tests from before September 2026 with the share she had then. We left out 24 players with GMS's skills whose class has another tester: half of their cores come within 2.7% of what the others say (3.0% before), nine in ten within 11.5% (12.9%).
+- **Ice/Lightning's Lightning Orb** (third mastery core): the older skill does 52% of the new one at level 30, from the texts.
+- **380% defence for weaker characters:** the usual Ignore Defense at a score now also goes by the usual HEXA levels at that score. For a character with 30,000 to 60,000 that is 0.2 to 0.4% more damage against such a boss.
+- **What changes.** Without any core a score is up to 1.2% lower (Ark), and half of the classes move by 0.8% or less. With all cores at level 1 Shade and Paladin are 3.2% higher, and half of the classes move by 0.5% or less. With every core at 30 it is 0.4% at most. Boss lines move by 1.5% at most (Easy Lucid, 6,160). On real clears, each left out: half within 1.0%, nine in ten within 3.3%, and 1.7% for half of those below 70,000 (2.1% before).
+- **Corrected in the details:** the test with hidden lines had still seen the clears of the boss it hid. Done properly, 15 of 22 lines come within 1.5% and 21 within 3%. The table of GMS solo clears had left out that scores of before July 2026 read higher than today's, so its numbers are lower now.
+
 ## 2.18.0 (27 December 2026)
 
 - **The Greater Blessing of the Guild is no longer a buff here.** It is a passive guild skill now, in Korea since February 2026 and in GMS since [v.269](https://g.nexonstatic.com/maplestory/cms/v1/news/41138). Your stat window has its 30 ATT already, so we counted it twice. The usual buffs add 235 ATT now, not 265.
