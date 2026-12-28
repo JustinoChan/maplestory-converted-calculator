@@ -263,7 +263,7 @@ The Korean ones of April 2025 are from [a list of 41 classes](https://www.inven.
 
 The Destiny mission of Hard Kaling gives 20% final damage, which is counted. We take it that GMS did not have [Korea's HP cut of March 2026](https://maplestory.nexon.com/News/Update/799) for her third phase yet. If it had, those would be higher.
 
-Of all 44 clears 38 have 100% or more, the middle is 117%, and half lie between 108 and 132%. A single clear is off by about 11% either way, so the five with 90 to 99% are no surprise.
+Of all 44 clears 38 have 100% or more, the middle is 117%, and half lie between 107 and 132%. A single clear is off by about 11% either way, so the five with 90 to 99% are no surprise.
 
 The Zero at Extreme Lotus is the lowest. Two Korean Zeros won with as little: 69,953 and 70,976 in April and May 2025, about 10% below the line for that time. We cannot say whether Zeros were stronger then than today's class number, or whether these three played very well. It is not that a class has bosses that suit it: in 852 newer Korean clears, a class that does well at one boss does no better there than at other bosses. So one number for each class is enough.
 
