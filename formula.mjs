@@ -217,13 +217,16 @@ function against380(score, { damage, left }, maxedSymbols) {
 /**
  * Damage of a class in GMS next to the average Korean class (attack speed 8) with the same score. 1.33 is 33% more.
  * `awakenBug`: a Lynn who uses [Focus] Awaken on herself, a bug that needs somebody else in the party. Does nothing for other classes.
+ * `cooldownSkipPct`: your chance to skip a cooldown. Without it the usual one of the class counts. Our estimate, see DETAILS.md.
  */
-export function classFactor(classId, attackSpeed = 10, { awakenBug = false } = {}) {
+export function classFactor(classId, attackSpeed = 10, { awakenBug = false, cooldownSkipPct } = {}) {
   classOf(classId);
-  const { bossDamage, attackSpeedPct, averageAttackSpeedPct, lynnWithAwakenBug } = GMS;
+  const { bossDamage, attackSpeedPct, averageAttackSpeedPct, lynnWithAwakenBug, cooldownSkip } = GMS;
   const own = 1 + (attackSpeedPct[classId] ?? averageAttackSpeedPct) / 100; // what 10 gives next to 8
   const tested = classId === 'lynn' && awakenBug ? lynnWithAwakenBug : (bossDamage[classId] ?? 1);
-  return tested * (1 + averageAttackSpeedPct / 100) * own ** ((clamp(attackSpeed, 8, 10) - 10) / 2);
+  const skip = cooldownSkipPct === undefined ? undefined : cooldownSkip.byClass[classId];
+  const skipped = skip ? 1 + skip.share * ((100 - skip.usual) / (100 - clamp(cooldownSkipPct, 0, cooldownSkip.most)) - 1) : 1;
+  return tested * (1 + averageAttackSpeedPct / 100) * own ** ((clamp(attackSpeed, 8, 10) - 10) / 2) * skipped;
 }
 
 // ---------------------------------------------------------------- 6. the boss %
@@ -256,13 +259,14 @@ export function forceDamage({ type, req }, arcane, sacred) {
  * @param {object} character `level`, `arcaneForce`, `sacredForce`, `hexa` (levels by CORES, default none), `attackSpeed` (8 to 10, default 10),
  *   `classDamagePct` (your own figure instead of the tested one, 0 = like the average Korean class), `heroic`,
  *   `awakenBug` (Lynn: she uses [Focus] Awaken on herself in a party, default false),
+ *   `cooldownSkipPct` (chance to skip a cooldown, 27.5 at most; without it the usual one of your class counts),
  *   `liberated` (a Genesis or Destiny weapon, default: from level 265, hardly anyone has it before),
  *   `maxedSymbols` (the +20% damage of maxed Sacred symbols on bosses with 380% defence. Default: from 660 Sacred Force.
  *   Or the ids of the bosses whose symbol you have maxed, such as ['seren', 'kalos']),
  *   `form` (your buffs, guild skills, links and rings, see formChange), and either `stats` (see the README) or `combatPower`
  */
 export function calculate(classId, character) {
-  const { level, arcaneForce = 0, sacredForce = 0, hexa = {}, attackSpeed = 10, classDamagePct, awakenBug, liberated = level >= 265, heroic, form, stats, combatPower } = character;
+  const { level, arcaneForce = 0, sacredForce = 0, hexa = {}, attackSpeed = 10, classDamagePct, awakenBug, cooldownSkipPct, liberated = level >= 265, heroic, form, stats, combatPower } = character;
   const { maxedSymbols = sacredForce >= SCORE.defence380.symbolsFrom } = character;
   classOf(classId);
   const needed = stats ? { level, ...Object.fromEntries(['attack', 'attackPct', 'damagePct', 'bossDamagePct', 'critDamagePct', 'iedPct'].map((key) => [key, stats[key]])) } : { level, combatPower };
@@ -276,7 +280,7 @@ export function calculate(classId, character) {
   const hexaScore = scoreOfDamage(now);
   const [without, withSymbols] = [false, true].map((on) => scoreOfDamage(now * against380(hexaScore, seen, on)));
   const symbolsAt = (boss) => (Array.isArray(maxedSymbols) ? maxedSymbols.includes(boss.id) : maxedSymbols);
-  const factor = classDamagePct === undefined ? classFactor(classId, attackSpeed, { awakenBug }) : 1 + classDamagePct / 100;
+  const factor = classDamagePct === undefined ? classFactor(classId, attackSpeed, { awakenBug, cooldownSkipPct }) : 1 + classDamagePct / 100;
 
   // Everything that multiplies the real damage counts on the curve of boss damage.
   const percent = (boss) => {

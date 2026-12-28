@@ -150,3 +150,13 @@ test('the +20% of a maxed Sacred symbol can be on for single bosses', () => {
   // Extreme Lotus has 380% defence but no symbol.
   assert.equal(boss(on, 'lotus', 'extreme').percent, boss(off, 'lotus', 'extreme').percent);
 });
+
+test('the chance to skip a cooldown changes the boss % of classes that take it, and never the score', () => {
+  const character = { level: 285, arcaneForce: 1350, sacredForce: 700, combatPower: 5e8, hexa: MAXED };
+  const [usual, same, without] = [undefined, 27.5, 7.5].map((cooldownSkipPct) => calculate('khali', { ...character, cooldownSkipPct }));
+  assert.equal(same.classFactor, usual.classFactor);
+  assert.equal(without.hexaScore, usual.hexaScore);
+  assert.equal((without.bosses[0].percent / usual.bosses[0].percent).toFixed(3), '0.952');
+  assert.equal(classFactor('khali', 10, { cooldownSkipPct: 90 }), classFactor('khali'));
+  for (const id of ['hero', 'kanna']) assert.equal(classFactor(id, 10, { cooldownSkipPct: 0 }), classFactor(id));
+});

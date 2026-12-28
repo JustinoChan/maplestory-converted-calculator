@@ -129,6 +129,36 @@ damage against 380% = damage × max(0, 1 − 3.8 × defence left) ÷ defence par
 
 With `awakenBug: true` Lynn counts with `lynnWithAwakenBug`, 14% more than without. That is the row of the same sheet in which she uses [Focus] Awaken on herself, which needs somebody else in the party.
 
+**The chance to skip a cooldown** (`cooldownSkipPct`) works on skills of 4th job and below and their HEXA versions, not on 5th job skills. The score does not know it. The class numbers come from clears of players who have what is usual for their class, so it only changes something if you enter a different chance:
+
+`factor = 1 + share × ((100 − usual) ÷ (100 − yours) − 1)`, in `data/gms.json` (`cooldownSkip`)
+
+| Class | Usual | Share | Only the 7.5% of the Legion Artifact | With 27.5% |
+| --- | ---: | ---: | ---: | ---: |
+| Cadena | 27.5% | 0.24 | −5.2% | usual |
+| Khali | 27.5% | 0.22 | −4.8% | usual |
+| Luminous | 27.5% | 0.19 | −4.1% | usual |
+| Lethe | 27.5% | 0.19 | −4.1% | usual |
+| Ark | 27.5% | 0.19 | −4.1% | usual |
+| Kaiser | 27.5% | 0.16 | −3.5% | usual |
+| Demon Avenger | 27.5% | 0.14 | −3.0% | usual |
+| Corsair | 27.5% | 0.125 | −2.7% | usual |
+| Pathfinder | 27.5% | 0.125 | −2.7% | usual |
+| Phantom | 27.5% | 0.08 | −1.7% | usual |
+| Adele | 17.5% | 0.07 | −0.8% | +1.0% |
+| Dark Knight | 17.5% | 0.07 | −0.8% | +1.0% |
+| Zero | 17.5% | 0.07 | −0.8% | +1.0% |
+| Evan | 17.5% | 0.043 | −0.5% | +0.6% |
+
+**The share is our estimate, nobody has measured it.** In 121 training room runs the skills were not used more often than their cooldown allows, but no skill was tested both ways within a class. So it lies between two limits, as their geometric mean:
+
+- **At least what players give up for it.** We looked at the Inner Ability of 350 strong Korean characters. Nine classes put 20% skip first and 10% boss damage second, not the other way round. So the second 10% of skip is worth more than 10% boss damage, which is 1.47% damage for the middle one of them. The other five give up 21 ATT for the first 10%, which is 0.46%.
+- **At most all of the damage from skills it works on,** by the training room. For classes that stop at 10%, at most the 1.47%.
+
+The two limits are far apart for some: Khali without the line loses between 2.6% and 8.5%. In the other 34 Korean classes most players do not take the line, so the first 10% is worth less than 0.46% there and nothing is counted. For the six GMS-only classes there is no such data.
+
+**Summon duration** is not counted. The skill texts say for only a few summons whether it makes them stay longer.
+
 **Kanna's luck.** When one of her Shikigami uses a skill, the next one [has a chance to Resonate](https://maplestorywiki.net/w/Kanna/Skills) and then uses an Order skill for free. The game does not say how big the chance is, so the average can only come from tests. Her number is the average of three boss runs by one player. At the same score they lie about 3% around their middle. Three dummy runs in the second sheet lie about 1% around theirs, so over whole runs of 5 minutes 40 her luck mostly evens out, and over 20 minutes more so. A single burst is another matter: the two later bursts of one run were 318 and 576 trillion, 81% apart, where the middle of 59 runs of all classes is 7%. Skills that are only ready every second burst may be part of that.
 
 **Where the class numbers come from.** Two things say how strong a class is at the same score: Drogon's boss tests in GMS, and solo clears. A class that beats bosses with a lower score than others is a stronger one. Since 2.8.0 both count, in the model of [section 7](#7-boss-lines):

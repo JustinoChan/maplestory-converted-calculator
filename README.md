@@ -270,6 +270,7 @@ calculate('hero', {
   liberated: false,    // no Genesis or Destiny weapon. Without this line: you have one from level 265
   heroic: true,        // Reboot / Heroic final damage. Added to stats, Combat Power has it already
   classDamagePct: 20,  // your own number for the class instead of the tested one
+  cooldownSkipPct: 7.5, // chance to skip a cooldown. Without this line: what is usual for your class. Changes the boss %, not the score
   maxedSymbols: false, // no +20% damage from maxed Sacred symbols. Without this line: on from 660 Sacred Force.
                        // Or name the bosses whose symbol you have maxed: ['seren', 'kalos']
 });

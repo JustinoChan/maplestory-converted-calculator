@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.21.0 (27 December 2026)
+
+- **New: `cooldownSkipPct`, your chance to skip a cooldown** ([how](DETAILS.md#5-class-and-attack-speed)). For 14 classes that live from it the boss % changes if yours is not the usual one. With only the 7.5% of the Legion Artifact a Cadena deals 5.2% less, a Khali 4.8%, a Lethe 4.1%, an Adele 0.8%. This is our estimate between two limits, not a measurement.
+- Without the new option nothing changes. The score does not know the skip chance.
+
 ## 2.20.0 (27 December 2026)
 
 - **The first two mastery cores go by NEXON's skill texts now** ([how](DETAILS.md#3-hexa-levels)). Before, the game data of GMS decided. For some skills it gives level 1 for all hits, but the growth for one hit, so low levels looked too strong: we had Khali's Chakram Split at 84% of its full damage at level 1, the text says 54%. The texts count wherever they cover at least 60% of what a core deals, which is 47 of 94 cores. The game data fills most of the rest.
