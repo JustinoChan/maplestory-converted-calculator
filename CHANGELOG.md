@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.20.0 (27 December 2026)
+
+- **The first two mastery cores go by NEXON's skill texts now** ([how](DETAILS.md#3-hexa-levels)). Before, the game data of GMS decided. For some skills it gives level 1 for all hits, but the growth for one hit, so low levels looked too strong: we had Khali's Chakram Split at 84% of its full damage at level 1, the text says 54%. The texts count wherever they cover at least 60% of what a core deals, which is 47 of 94 cores. The game data fills most of the rest.
+- **Dark Knight's Final Attack** triggers less often at level 1, which we had missed: 46% of level 30, not 75%.
+- **What changes.** With every core at 30 a score moves by 0.5% at most (Khali), half of the classes by 0.25% or less. With all cores at level 1 Khali and Wild Hunter are 2.2 to 2.6% lower and Wind Archer up to 1.3% higher. Without any core it is 3.2 to 3.9% less for Wild Hunter and Marksman and 2.4 to 3.3% more for Pathfinder. Boss lines move by 0.7% at most where the boss has clears. Without, they move by up to 3.3% (Normal Damien, 2,800).
+- **On real clears**, each left out: half within 1.0%, nine in ten within 3.3%, as before. Below 70,000 it is half within 1.6% (1.7% before). Most of these players have their cores near 30, so they say little about low levels.
+- **Corrected in the details:** all cores together would be more than all of the damage for 17 classes. The text still said 12, and it was 15 in 2.19.0.
+
 ## 2.19.0 (27 December 2026)
 
 - **No boss line uses the times of clears any more.** For five bosses the time that a clear took was a small part of the first guess. The archive gives those times next to a boss % of Maplescouter, and that % is not a number of ours. Without it the five lines move by 0.1% at most. For older clears that were done early we had also taken from there that 15% of the time does not get shorter with more damage. Now it is 10%, our own estimate: one minute of waiting for the next burst, which comes every 2 minutes, and one for phase changes. That moves no line by more than 0.1%.

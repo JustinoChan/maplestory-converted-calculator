@@ -102,7 +102,7 @@ test('an empty form changes nothing, and everything taken away costs damage', ()
 });
 
 test('known answers: a change of the formula that moves these has to be meant', () => {
-  const known = [['hero', 83842, 68012, 44.14, 47.56], ['bishop', 80127, 66210, 41.39, 41.83], ['xenon', 78510, 64189, 38.44, 45.07], ['kanna', 82070, 66335, 41.58, 52.33], ['lynn', 81263, 65705, 40.64, 45.17]];
+  const known = [['hero', 83799, 67824, 43.79, 47.19], ['bishop', 80208, 65530, 40.31, 40.73], ['xenon', 78517, 64220, 38.4, 45.03], ['kanna', 82071, 66363, 41.55, 52.31], ['lynn', 81265, 65393, 40.11, 44.56]];
   for (const [id, normal, hexa, asAverageClass, percent] of known) {
     const r = calculate(id, { ...character, hexa: { origin: 30, ascent: 20, mastery1: 30, boost1: 15 } });
     const kalos = boss(r, 'kalos', 'chaos');
