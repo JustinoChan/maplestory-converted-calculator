@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.29.0 (28 December 2026)
+
+**HEXA cores**
+
+- **What a core does through a buff counts now.** A test only shows a skill's own hits. For cores that make a buff stronger or longer we work out the rest from the skill text, second by second. Thunder Breaker's first boost core goes from 1.1 to 4.8% of the damage, Zero's from 0.5 to 4.3%, Xenon's second from 0.6 to 5.4%, Bishop's and Mihile's first from 2.6 to about 5.4%, Cadena's second mastery core from 3.3 to 6.9%. [All of them](DETAILS.md#3-hexa-levels).
+- **Three cores do nothing against a boss:** Hero's Worldreaver, Kinesis's Psychic Shockwave and Zero's third mastery core. They counted like the average core before.
+- **Cores grow by class.** What level 1 of the third skill and of the branch core gives is read from each class's text: 5% of the full core for Angelic Buster's third skill, 85% for Erel Light's. The Origin gets its steps at levels 10, 20 and 30.
+- **More tests:** 194 of 126 characters, 157 of 101 before.
+- **Does it fit better?** For players who were left out, half of the core values come within 3.0% (3.6% before), nine in ten within 13% (17%). For the same fragments, our order of cores gives at most 1.6% more damage than what nine in ten of 237 Korean players chose (1.9% before).
+
+**Scores and lines**
+
+- Low characters with low cores get up to 5% more score. From 70,000 on nothing moves by more than 4%, and most by less than 1%.
+- Lines below 13,000 rise by 2 to 5%: Normal Lotus 3,180 → 3,350, Normal Damien 2,910 → 3,050, Normal Slime 5,610 → 5,800, Hard Lotus 12,000 → 12,330, Normal Darknell 8,410 → 8,640. Korean players with low cores now count with Korea's cores there. Lines above 20,000 move by about 1% at most.
+- 24 more solo clears (about 1,040), one more failed run (16) and 20 more older clears (412). One more GMS clear to check with (44).
+
 ## 2.28.1 (28 December 2026)
 
 - **Two buffs that exclude each other are an error now.** Honorable Elixir and the Blessings of the 250, 275 and 300, for example, do not work together in the game. Naming two of them used to add both up: a Hero with 200M Combat Power got 74,880 in place of 74,320. Without such a pair no result changes.
