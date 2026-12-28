@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.17.1 (27 December 2026)
+
+- **Nine mastery skills go by GMS's own numbers.** Korea changed them on 17 September 2026, and GMS still has the former ones. For some we had the level 1 of the new Korean skill. Now the damage at level 1 and 30 is from MapleStory Wiki (GMS v.268 and v.269).
+- The strength of the older skill is known for 16 more skills, from the skill texts. For 13 of them the measured level 1 fits: it is 10 to 23% of the way from the older skill to level 30.
+- What changes: without its core Wind Archer's third mastery skill costs 2.6% of the damage (it was 3.8%), Mihile's third 4.7% (3.8%), Mechanic's third 5.5% (5.0%). With all cores at the same level from 1 to 29 a score moves by 0.7% at most, with every core at 30 by 0.05%, boss lines by 0.4%. The test on real clears says the same as before.
+
 ## 2.17.0 (27 December 2026)
 
 - **The later mastery cores have numbers of their own** ([how](DETAILS.md#3-hexa-levels)): the third one for 39 classes, the fourth one for 32. What such a core is worth hangs on how strong the older skill is that it replaces. Until now we took 52% for every class, the middle of the second core. Now it comes from NEXON's skill texts, with the passives that make the older skill stronger. The same fills 11 gaps in the first two cores. Kanna's level 1 comes from the texts on MapleStory Wiki.
