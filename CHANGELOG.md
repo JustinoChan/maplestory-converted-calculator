@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.22.0 (27 December 2026)
+
+- **Gloom and the Guardian Angel Slime are easier than we said** ([how](DETAILS.md#7-boss-lines)). No newer clear with a score turned up for them, so their lines came from HP, for the Slime with a few older clears. Now a list of minimum scores that a Korean player wrote in July 2024 counts too, and one more clear of the Slime with 3 seconds left. Chaos Gloom 18,740 → 16,680, Normal Gloom 9,440 → 8,480, Chaos Guardian Angel Slime 21,270 → 20,420, Normal 5,870 → 5,660.
+- **Hard Lucid 20,520 → 20,910.** Three clears from Challenger worlds had been counted as normal ones.
+- Ten newer clears and ten older ones are new. All other lines move by 1.4% at most, class numbers by 0.6%. Scores do not change.
+- **On lines whose own clears we hid** (23 now): half within 1.1%, 22 within 3%, Extreme Lotus 4% off.
+- Hard Darknell stays the least certain line with a clear: 17,960, while a Hero did it with 14,600.
+
 ## 2.21.0 (27 December 2026)
 
 - **New: `cooldownSkipPct`, your chance to skip a cooldown** ([how](DETAILS.md#5-class-and-attack-speed)). For 14 classes that live from it the boss % changes if yours is not the usual one. With only the 7.5% of the Legion Artifact a Cadena deals 5.2% less, a Khali 4.8%, a Lethe 4.1%, an Adele 0.8%. This is our estimate between two limits, not a measurement.
