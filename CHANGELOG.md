@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.16.1 (27 December 2026)
+
+- **Skills that two cores raise are not taken off twice any more** ([how](DETAILS.md#3-hexa-levels)). Many mastery cores also add points to a skill of another core, for example Dual Blade's second and fourth to Phantom Blow. The skill texts say that these points come on top, the same at every level of the skill's own core from 1 on. We had counted them as a part of what that core gives as well, in 30 classes.
+- What changes: the core that owns such a skill is worth less, most for Ice/Lightning (third mastery core 6.0% of the damage, it was 9.6%), Dual Blade (third 5.6%, it was 8.5%) and Thunder Breaker (first 7.5%, it was 10.3%). With all cores at the same level from 1 to 29, a score is up to 2.3% higher (Dual Blade) or up to 0.6% lower (Lara), and half of the classes move by 0.3% or less. Without any core it is up to 4.1% higher and 1.0% lower. With every core at 30 it moves by at most 0.3%. Boss lines move by 0.3% at most.
+- Scores of left-out players: half within 1.0%, nine in ten within 3.3% (1.1% and 3.4% before).
+
 ## 2.16.0 (27 December 2026)
 
 - **HEXA cores count with the skills that GMS has** ([how](DETAILS.md#3-hexa-levels)). Korea changed many skills on 17 September 2026, and GMS does not have that update. Until now tests from before and after it were mixed. Now those from before count where there are any, which is so for 41 of 47 classes. For players who were left out, half of the cores come within 4.1% of what we say, next to each other. With the mix it was 8.3%.
