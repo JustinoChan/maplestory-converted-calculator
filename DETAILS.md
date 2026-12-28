@@ -19,7 +19,7 @@ defence part  = 1 − 3 × defence left, at least 0.21
 
 | Added | From |
 | --- | --- |
-| ATT 265 | all buffs of `data/form.json` with their `usual` level |
+| ATT 235 | all buffs of `data/form.json` with their `usual` level |
 | Damage 249% | 48 from buffs, 96 from links that only work in a fight, 60 from guild skills, 45 from a Lv 5 Continuous Ring |
 | Critical damage 43% | Sayram's Elixir, a tempering potion and the guild skill |
 | Stat 57 | stat pill, VIP Buff, and Collector's Elixir for 8 of 20 minutes |

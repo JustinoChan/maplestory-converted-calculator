@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.18.0 (27 December 2026)
+
+- **The Greater Blessing of the Guild is no longer a buff here.** It is a passive guild skill now, in Korea since February 2026 and in GMS since [v.269](https://g.nexonstatic.com/maplestory/cms/v1/news/41138). Your stat window has its 30 ATT already, so we counted it twice. The usual buffs add 235 ATT now, not 265.
+- The clears behind our curve are newer than that, so they had it twice as well. With everything fitted again a score from Combat Power moves by less than 0.1%, one from typed-in stats by up to 0.3% (lower with little ATT), a boss line by 0.4% at most. If you had switched `greaterGuildBlessing` off yourself, leave it out now: it does nothing any more.
+- The test on real clears says the same as before.
+
 ## 2.17.1 (27 December 2026)
 
 - **Nine mastery skills go by GMS's own numbers.** Korea changed them on 17 September 2026, and GMS still has the former ones. For some we had the level 1 of the new Korean skill. Now the damage at level 1 and 30 is from MapleStory Wiki (GMS v.268 and v.269).

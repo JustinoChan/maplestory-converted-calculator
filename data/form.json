@@ -103,16 +103,6 @@
    }
   },
   {
-   "id": "greaterGuildBlessing",
-   "name": "Greater Blessing of the Guild",
-   "usual": 1,
-   "max": 1,
-   "minutes": 30,
-   "gain": {
-    "attack": 30
-   }
-  },
-  {
    "id": "masyureusGift",
    "name": "Masyureu's Gift (weather)",
    "usual": 1,

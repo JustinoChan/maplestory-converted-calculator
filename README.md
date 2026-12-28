@@ -33,13 +33,13 @@ The same invented character as each of the six classes, with every HEXA core at 
 
 | Class | HEXA score | Class damage | Chaos Kalos | Extreme Seren | Hard First Adversary | Normal Limbo |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Lynn (Awaken bug)** | 93,331 | +26% | 103% → **131%** | 70% → **88%** | 61% → **77%** | 83% → **105%** |
-| **Kanna** | 94,095 | +26% | 106% → **133%** | 71% → **90%** | 63% → **79%** | 85% → **107%** |
+| **Lynn (Awaken bug)** | 93,331 | +26% | 103% → **131%** | 69% → **88%** | 61% → **77%** | 83% → **105%** |
+| **Kanna** | 94,093 | +26% | 106% → **133%** | 71% → **90%** | 63% → **79%** | 85% → **107%** |
 | **Erel Light** | 93,166 | +23% | 103% → **126%** | 69% → **85%** | 61% → **75%** | 83% → **101%** |
-| **Hayato** | 95,304 | +20% | 110% → **132%** | 74% → **89%** | 65% → **78%** | 88% → **106%** |
+| **Hayato** | 95,299 | +20% | 110% → **132%** | 74% → **89%** | 65% → **78%** | 88% → **106%** |
 | **Sia Astelle** | 93,096 | +19% | 103% → **122%** | 69% → **82%** | 61% → **72%** | 82% → **98%** |
 | **Mo Xuan** | 93,235 | +18% | 103% → **121%** | 69% → **82%** | 61% → **72%** | 83% → **97%** |
-| **Lynn** | 93,331 | +11% | 103% → **115%** | 70% → **77%** | 61% → **68%** | 83% → **92%** |
+| **Lynn** | 93,331 | +11% | 103% → **115%** | 69% → **77%** | 61% → **68%** | 83% → **92%** |
 
 <!-- /bosses -->
 
@@ -57,54 +57,54 @@ On the website it looks like this (a made-up Kanna, weaker than the one above):
 
 | Class | HEXA score | Class damage | Chaos Kalos |
 | --- | ---: | ---: | ---: |
-| Xenon | 87,902 | +17% | 103% |
-| Cadena | 87,401 | +16% | 100% |
-| Khali | 91,002 | +13% | 109% |
-| Ark | 96,375 | +13% | 129% |
+| Xenon | 87,899 | +17% | 103% |
+| Cadena | 87,404 | +16% | 100% |
+| Khali | 90,980 | +13% | 109% |
+| Ark | 96,361 | +13% | 129% |
 | Mercedes | 91,999 | +12% | 111% |
-| Kain | 90,931 | +11% | 107% |
-| Zero | 97,240 | +11% | 129% |
-| Thunder Breaker | 91,726 | +10% | 108% |
-| Illium | 88,212 | +9% | 96% |
-| Blaster | 95,736 | +9% | 121% |
-| Aran | 91,361 | +8% | 106% |
-| Shadower | 91,760 | +8% | 107% |
-| Shade | 90,239 | +8% | 102% |
-| Hero | 95,876 | +8% | 120% |
-| Demon Avenger | 28,298 | +8% | 6% |
-| Buccaneer | 93,718 | +7% | 112% |
-| Corsair | 94,746 | +6% | 115% |
-| Kinesis | 90,907 | +6% | 102% |
-| Night Walker | 94,109 | +5% | 112% |
-| Lethe | 96,306 | +5% | 119% |
-| Angelic Buster | 96,773 | +5% | 121% |
-| Demon Slayer | 98,115 | +4% | 125% |
-| Adele | 93,003 | +4% | 107% |
-| Arch Mage (Fire, Poison) | 93,061 | +4% | 106% |
-| Night Lord | 95,961 | +4% | 116% |
-| Wind Archer | 86,843 | +3% | 88% |
+| Kain | 90,906 | +11% | 107% |
+| Zero | 97,229 | +11% | 129% |
+| Thunder Breaker | 91,753 | +10% | 109% |
+| Illium | 88,221 | +9% | 96% |
+| Blaster | 95,755 | +9% | 121% |
+| Aran | 91,351 | +8% | 106% |
+| Shadower | 91,778 | +8% | 107% |
+| Shade | 90,203 | +8% | 101% |
+| Hero | 95,874 | +8% | 120% |
+| Demon Avenger | 28,366 | +8% | 6% |
+| Buccaneer | 93,695 | +7% | 112% |
+| Corsair | 94,737 | +6% | 115% |
+| Kinesis | 90,902 | +6% | 101% |
+| Night Walker | 94,127 | +5% | 112% |
+| Lethe | 96,307 | +5% | 119% |
+| Angelic Buster | 96,775 | +5% | 121% |
+| Demon Slayer | 98,104 | +4% | 125% |
+| Adele | 92,970 | +4% | 107% |
+| Arch Mage (Fire, Poison) | 93,056 | +4% | 106% |
+| Night Lord | 95,988 | +4% | 116% |
+| Wind Archer | 86,840 | +3% | 88% |
 | Luminous | 95,423 | +3% | 114% |
-| Arch Mage (Ice, Lightning) | 92,050 | +3% | 102% |
-| Lara | 93,951 | +3% | 108% |
-| Battle Mage | 87,280 | +2% | 88% |
-| Marksman | 91,109 | +2% | 99% |
-| Kaiser | 91,731 | +2% | 100% |
-| Dark Knight | 95,766 | +2% | 113% |
-| Hoyoung | 91,741 | +1% | 100% |
-| Wild Hunter | 86,122 | +1% | 84% |
-| Blaze Wizard | 93,615 | +1% | 106% |
-| Dawn Warrior | 92,091 | +1% | 101% |
-| Bishop | 92,189 | +1% | 101% |
-| Cannoneer | 91,486 | +1% | 99% |
-| Ren | 98,044 | +1% | 120% |
-| Bow Master | 92,620 | +1% | 102% |
-| Dual Blade | 92,597 | +0% | 101% |
-| Evan | 88,610 | +0% | 89% |
-| Phantom | 95,266 | -1% | 109% |
-| Mihile | 91,042 | -2% | 95% |
-| Pathfinder | 94,101 | -2% | 104% |
-| Paladin | 94,811 | -2% | 106% |
-| Mechanic | 96,318 | -10% | 102% |
+| Arch Mage (Ice, Lightning) | 92,056 | +3% | 102% |
+| Lara | 93,949 | +3% | 108% |
+| Battle Mage | 87,284 | +2% | 88% |
+| Marksman | 91,107 | +2% | 99% |
+| Kaiser | 91,744 | +2% | 100% |
+| Dark Knight | 95,745 | +2% | 113% |
+| Hoyoung | 91,735 | +1% | 100% |
+| Wild Hunter | 86,116 | +1% | 84% |
+| Blaze Wizard | 93,614 | +1% | 106% |
+| Dawn Warrior | 92,104 | +1% | 101% |
+| Bishop | 92,175 | +1% | 101% |
+| Cannoneer | 91,489 | +1% | 99% |
+| Ren | 98,041 | +1% | 120% |
+| Bow Master | 92,647 | +1% | 102% |
+| Dual Blade | 92,591 | +0% | 101% |
+| Evan | 88,618 | +0% | 89% |
+| Phantom | 95,275 | -1% | 109% |
+| Mihile | 91,027 | -2% | 95% |
+| Pathfinder | 94,106 | -2% | 104% |
+| Paladin | 94,815 | -2% | 106% |
+| Mechanic | 96,315 | -10% | 102% |
 
 <!-- /all -->
 
@@ -161,53 +161,53 @@ On all 22 lines with clears and a known fight, HP is 3.4% off. If other difficul
 
 | Boss | Line | From |
 | --- | ---: | --- |
-| Normal Lotus | 3,130 | HP and mechanics |
-| Hard Lotus | 11,790 | HP and mechanics |
+| Normal Lotus | 3,140 | HP and mechanics |
+| Hard Lotus | 11,810 | HP and mechanics |
 | Extreme Lotus | 64,300 | 35 solo clears |
-| Normal Guardian Angel Slime | 5,750 | HP and mechanics |
-| Chaos Guardian Angel Slime | 21,150 | older solo clears and HP |
-| Normal Damien | 2,720 | HP and mechanics |
-| Hard Damien | 11,830 | HP and mechanics |
-| Easy Lucid | 6,050 | HP and mechanics |
-| Normal Lucid | 8,290 | HP and mechanics |
+| Normal Guardian Angel Slime | 5,760 | HP and mechanics |
+| Chaos Guardian Angel Slime | 21,160 | older solo clears and HP |
+| Normal Damien | 2,730 | HP and mechanics |
+| Hard Damien | 11,850 | HP and mechanics |
+| Easy Lucid | 6,070 | HP and mechanics |
+| Normal Lucid | 8,300 | HP and mechanics |
 | Hard Lucid | 20,500 | 6 solo clears |
-| Easy Will | 7,010 | HP and mechanics |
-| Normal Will | 8,410 | HP and mechanics |
-| Hard Will | 16,960 | older solo clears and HP |
-| Normal Gloom | 9,190 | HP and mechanics |
-| Chaos Gloom | 18,510 | HP and mechanics |
-| Normal Darknell | 8,090 | HP and mechanics |
-| Hard Darknell | 17,580 | 1 solo clear and HP |
-| Normal Verus Hilla | 14,230 | HP and mechanics |
+| Easy Will | 7,020 | HP and mechanics |
+| Normal Will | 8,420 | HP and mechanics |
+| Hard Will | 16,970 | older solo clears and HP |
+| Normal Gloom | 9,210 | HP and mechanics |
+| Chaos Gloom | 18,540 | HP and mechanics |
+| Normal Darknell | 8,100 | HP and mechanics |
+| Hard Darknell | 17,590 | 1 solo clear and HP |
+| Normal Verus Hilla | 14,240 | HP and mechanics |
 | Hard Verus Hilla | 19,100 | 4 solo clears and HP |
-| Hard Black Mage | 26,530 | 12 solo clears |
+| Hard Black Mage | 26,550 | 12 solo clears |
 | Extreme Black Mage | 94,960 | 12 solo clears |
-| Normal Seren | 25,600 | 4 solo clears and HP |
+| Normal Seren | 25,620 | 4 solo clears and HP |
 | Hard Seren | 37,180 | 13 solo clears |
 | Extreme Seren | 105,650 | 43 solo clears |
-| Easy Kalos | 29,570 | 6 solo clears |
-| Normal Kalos | 47,650 | 17 solo clears |
+| Easy Kalos | 29,580 | 6 solo clears |
+| Normal Kalos | 47,660 | 17 solo clears |
 | Chaos Kalos | 91,700 | 104 solo clears |
-| Extreme Kalos | 134,240 | HP and mechanics |
-| Easy First Adversary | 34,110 | 9 solo clears |
-| Normal First Adversary | 52,340 | 15 solo clears |
+| Extreme Kalos | 134,160 | HP and mechanics |
+| Easy First Adversary | 34,120 | 9 solo clears |
+| Normal First Adversary | 52,350 | 15 solo clears |
 | Hard First Adversary | 108,570 | 80 solo clears |
-| Extreme First Adversary | 141,500 | HP and mechanics |
-| Easy Kaling | 39,620 | 13 solo clears |
+| Extreme First Adversary | 141,420 | HP and mechanics |
+| Easy Kaling | 39,630 | 13 solo clears |
 | Normal Kaling | 70,490 | 5 solo clears |
 | Hard Kaling | 106,750 | 157 solo clears |
-| Extreme Kaling (party) | 99,020 | HP and mechanics |
-| Easy Bellona | 43,490 | 11 solo clears |
+| Extreme Kaling (party) | 98,990 | HP and mechanics |
+| Easy Bellona | 43,500 | 11 solo clears |
 | Normal Bellona | 86,200 | 58 solo clears |
 | Hard Bellona | 124,340 | 34 solo clears |
 | Normal Malefic Star | 68,520 | 12 solo clears |
 | Hard Malefic Star | 117,240 | 19 solo clears |
-| Normal Limbo | 98,860 | 2 solo clears and HP |
+| Normal Limbo | 98,870 | 2 solo clears and HP |
 | Hard Limbo | 119,170 | 35 solo clears |
-| Normal Baldrix | 105,520 | 1 solo clear and HP |
-| Hard Baldrix | 129,170 | 8 solo clears |
+| Normal Baldrix | 105,530 | 1 solo clear and HP |
+| Hard Baldrix | 129,160 | 8 solo clears |
 | Normal Jupiter | 109,760 | 11 solo clears |
-| Hard Jupiter (party) | 123,820 | HP and mechanics |
+| Hard Jupiter (party) | 123,800 | HP and mechanics |
 
 <!-- /lines -->
 
