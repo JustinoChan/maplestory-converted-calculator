@@ -153,61 +153,63 @@ Part of the difference is not the formula: gear changes between the clear and th
 | 8 | 0.4% |
 | 16 | 0.3% |
 
-On all 23 lines with clears and a known fight, HP is 3.3% off. If other difficulties of the boss have clears it is 1.5% off, and 1.0% with one clear of its own. The least certain lines are Damien and the easier Lucids, about 5%: nothing but HP says anything about them.
+On all 23 lines with clears and a known fight, HP is 3.6% off. If other difficulties of the boss have clears it is 1.5% off, and 1.0% with one clear of its own. The least certain lines are the easier Lucids, about 5%, and Damien, 4%: nearly nothing but HP says anything about them.
 
 <details><summary>All lines: the score that just clears the boss alone in its time limit</summary>
 
+± is how far off the line itself can be, in % of score, by the count of the model. We checked that on 23 lines by hiding their own clears: 17 came back within their ±, all within twice that. Those lines are all above 25,000. Below, the score itself is less tested, and that is not in the ±. It also says nothing about how well you play.
+
 <!-- lines -->
 
-| Boss | Line | From |
-| --- | ---: | --- |
-| Normal Lotus | 3,210 | HP and mechanics |
-| Hard Lotus | 12,020 | HP and mechanics |
-| Extreme Lotus | 64,160 | 36 solo clears |
-| Normal Guardian Angel Slime | 5,610 | HP and mechanics |
-| Chaos Guardian Angel Slime | 20,250 | older solo clears and HP |
-| Normal Damien | 2,760 | HP and mechanics |
-| Hard Damien | 11,890 | older solo clears and HP |
-| Easy Lucid | 6,210 | HP and mechanics |
-| Normal Lucid | 8,420 | HP and mechanics |
-| Hard Lucid | 21,210 | 7 solo clears |
-| Easy Will | 7,060 | HP and mechanics |
-| Normal Will | 8,430 | HP and mechanics |
-| Hard Will | 16,730 | older solo clears and HP |
-| Normal Gloom | 8,620 | HP and mechanics |
-| Chaos Gloom | 16,990 | older solo clears and HP |
-| Normal Darknell | 8,240 | HP and mechanics |
-| Hard Darknell | 17,630 | 1 solo clear and HP |
-| Normal Verus Hilla | 14,250 | older solo clears and HP |
-| Hard Verus Hilla | 19,010 | 4 solo clears and HP |
-| Hard Black Mage | 26,850 | 14 solo clears |
-| Extreme Black Mage | 94,710 | 14 solo clears |
-| Normal Seren | 25,880 | 5 solo clears |
-| Hard Seren | 37,180 | 13 solo clears |
-| Extreme Seren | 105,630 | 43 solo clears |
-| Easy Kalos | 29,650 | 7 solo clears |
-| Normal Kalos | 47,560 | 17 solo clears |
-| Chaos Kalos | 91,660 | 104 solo clears |
-| Extreme Kalos | 133,920 | HP and mechanics |
-| Easy First Adversary | 34,080 | 9 solo clears |
-| Normal First Adversary | 52,300 | 15 solo clears |
-| Hard First Adversary | 108,540 | 80 solo clears |
-| Extreme First Adversary | 141,160 | HP and mechanics |
-| Easy Kaling | 39,670 | 14 solo clears |
-| Normal Kaling | 70,440 | 5 solo clears |
-| Hard Kaling | 106,730 | 157 solo clears |
-| Extreme Kaling (party) | 98,850 | HP and mechanics |
-| Easy Bellona | 43,410 | 11 solo clears |
-| Normal Bellona | 86,140 | 58 solo clears |
-| Hard Bellona | 124,300 | 34 solo clears |
-| Normal Malefic Star | 68,500 | 12 solo clears |
-| Hard Malefic Star | 117,250 | 19 solo clears |
-| Normal Limbo | 98,950 | 2 solo clears and HP |
-| Hard Limbo | 119,160 | 36 solo clears |
-| Normal Baldrix | 105,510 | 1 solo clear and HP |
-| Hard Baldrix | 129,160 | 8 solo clears |
-| Normal Jupiter | 109,740 | 11 solo clears |
-| Hard Jupiter (party) | 123,680 | HP and mechanics |
+| Boss | Line | ± | From |
+| --- | ---: | ---: | --- |
+| Normal Lotus | 3,210 | 2.1% | HP and mechanics |
+| Hard Lotus | 12,020 | 2.2% | HP and mechanics |
+| Extreme Lotus | 64,160 | 0.7% | 36 solo clears |
+| Normal Guardian Angel Slime | 5,610 | 2.8% | HP and mechanics |
+| Chaos Guardian Angel Slime | 20,250 | 2.0% | older solo clears and HP |
+| Normal Damien | 2,760 | 4.0% | HP and mechanics |
+| Hard Damien | 11,890 | 3.8% | older solo clears and HP |
+| Easy Lucid | 6,210 | 5.2% | HP and mechanics |
+| Normal Lucid | 8,420 | 5.1% | HP and mechanics |
+| Hard Lucid | 21,210 | 2.8% | 7 solo clears |
+| Easy Will | 7,060 | 2.9% | HP and mechanics |
+| Normal Will | 8,430 | 2.9% | HP and mechanics |
+| Hard Will | 16,730 | 2.2% | older solo clears and HP |
+| Normal Gloom | 8,620 | 2.8% | HP and mechanics |
+| Chaos Gloom | 16,990 | 2.1% | older solo clears and HP |
+| Normal Darknell | 8,240 | 2.8% | HP and mechanics |
+| Hard Darknell | 17,630 | 2.1% | 1 solo clear and HP |
+| Normal Verus Hilla | 14,250 | 2.1% | older solo clears and HP |
+| Hard Verus Hilla | 19,010 | 1.5% | 4 solo clears and HP |
+| Hard Black Mage | 26,850 | 1.2% | 14 solo clears |
+| Extreme Black Mage | 94,710 | 0.5% | 14 solo clears |
+| Normal Seren | 25,880 | 1.4% | 5 solo clears |
+| Hard Seren | 37,180 | 0.7% | 13 solo clears |
+| Extreme Seren | 105,630 | 0.2% | 43 solo clears |
+| Easy Kalos | 29,650 | 0.9% | 7 solo clears |
+| Normal Kalos | 47,560 | 0.6% | 17 solo clears |
+| Chaos Kalos | 91,660 | 0.2% | 104 solo clears |
+| Extreme Kalos | 133,920 | 0.9% | HP and mechanics |
+| Easy First Adversary | 34,080 | 0.9% | 9 solo clears |
+| Normal First Adversary | 52,300 | 0.6% | 15 solo clears |
+| Hard First Adversary | 108,540 | 0.2% | 80 solo clears |
+| Extreme First Adversary | 141,160 | 0.8% | HP and mechanics |
+| Easy Kaling | 39,670 | 0.8% | 14 solo clears |
+| Normal Kaling | 70,440 | 0.8% | 5 solo clears |
+| Hard Kaling | 106,730 | 0.1% | 157 solo clears |
+| Extreme Kaling (party) | 98,850 | 0.8% | HP and mechanics |
+| Easy Bellona | 43,410 | 0.9% | 11 solo clears |
+| Normal Bellona | 86,140 | 0.4% | 58 solo clears |
+| Hard Bellona | 124,300 | 0.3% | 34 solo clears |
+| Normal Malefic Star | 68,500 | 0.6% | 12 solo clears |
+| Hard Malefic Star | 117,250 | 0.3% | 19 solo clears |
+| Normal Limbo | 98,950 | 1.0% | 2 solo clears and HP |
+| Hard Limbo | 119,160 | 0.2% | 36 solo clears |
+| Normal Baldrix | 105,510 | 1.2% | 1 solo clear and HP |
+| Hard Baldrix | 129,160 | 0.4% | 8 solo clears |
+| Normal Jupiter | 109,740 | 0.5% | 11 solo clears |
+| Hard Jupiter (party) | 123,680 | 1.0% | HP and mechanics |
 
 <!-- /lines -->
 

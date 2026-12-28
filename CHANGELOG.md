@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.24.0 (27 December 2026)
+
+- **New: every boss line has a ±** (`offPct` in `data/bosses.json`, and in the README's table). It is 1% of score or less for 26 of the 47 lines, 2% or less for 31, and 5% for the easier Lucids. We checked it by hiding the clears of 23 lines: 17 came back within their ±, all within twice that.
+- Where the older clears stop reading higher on easy bosses cannot be told from the data: every choice between 5,000 and 45,000 fits about as well, and no line would move by more than 3%. It stays at 40,000.
+- No line, score or class number changes.
+
 ## 2.23.1 (27 December 2026)
 
 Only texts, no number changes.

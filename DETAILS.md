@@ -233,7 +233,7 @@ Each boss has one level, defence and force in `data/bosses.json`, those of its h
 
 ## 7. Boss lines
 
-The line is the score that just clears the boss alone in its time limit, for the average class with the full level and force bonus. `clears` in `data/bosses.json` says how many solo clears stand behind it, `from` says it in words: `many clears` (25 and more), `clears` (5 to 24), `few clears` (1 to 4, together with HP), `older clears` and `HP`.
+The line is the score that just clears the boss alone in its time limit, for the average class with the full level and force bonus. `clears` in `data/bosses.json` says how many solo clears stand behind it, `from` says it in words: `many clears` (25 and more), `clears` (5 to 24), `few clears` (1 to 4, together with HP), `older clears` and `HP`. `offPct` is the standard error of the line, in % of score.
 
 **One model for all clears.** Since 18 June 2026 the bosses in Korea have less HP and 20 minutes. About 320 solo clears since then are from MapleBossLab, about 515 more from the class boards of Inven, where players write their score into the title, and 18 from videos. For each of them:
 
@@ -243,7 +243,7 @@ damage of the score = line of the boss − strength of the class + time + world 
 
 - **Line of the boss** and **strength of the class** (before and after Korea's patch of 17 September 2026) are what we want to know.
 - **Damage to spare** is never below 0, because everybody here won. It is 6% on average.
-- **Luck** is the rest: patterns, mistakes, typing errors, rounded scores. Every boss has its own: 3 to 4% of damage for most, 7% for Extreme Lotus, 8% for Hard Black Mage, 11% for Hard Lucid. So for a single clear no calculator can promise to be closer than that.
+- **Luck** is the rest: patterns, mistakes, typing errors, rounded scores. Every boss has its own: 3 to 4% of damage for most, 6% for Extreme Lotus, 9% for Hard Black Mage, 14% for Hard Lucid. So for a single clear no calculator can promise to be closer than that.
 - **Time:** scores from before the patch read 4.1% more damage, and 1.3% more for every month before that.
 - **World:** in Challenger worlds players needed 3% (± 1%) less damage than their score says. We do not know why. One guess: in the season since 17 December 2026 a skill of these worlds that is always on gives 5% shorter cooldowns and summons that last 10% longer ([notice](https://maplestory.nexon.com/news/update/819)), which the score does not show. Most of our clears are from the season before, and for that one we found no text of the skill. Most clears of the easier bosses are from there, so without this those lines would be too low.
 
