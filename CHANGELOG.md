@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.30.0 (28 December 2026)
+
+- **Ignore Defense can stand next to Combat Power.** Combat Power says nothing about Ignore Defense, and that made the largest misses. Of 56 characters below 80 million, eight had 63 to 77% of it, where 81 to 95% is usual, and their scores read 9 to 27% too high. Give it as `iedPct` next to `combatPower`, and nine in ten of the 56 come within 7.1% (11.8% before). Half come within 2.7% (2.4% before), so for a character with the usual amount it changes little.
+- **Chaos Gloom 17,690 → 18,860 and Chaos Guardian Angel Slime 20,570 → 21,370,** with their normal versions, Gloom 9,040 → 9,580 and the Slime 5,800 → 6,000. One player's list of minimum scores from 2024 lies far below what 13 and 12 other classes needed there, and it counted as much as all of them together. Now it counts like one class. [What speaks for it and what does not](DETAILS.md#7-boss-lines).
+- Other lines move by 0.4% at most.
+
 ## 2.29.0 (28 December 2026)
 
 **HEXA cores**

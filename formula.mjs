@@ -141,15 +141,16 @@ function usualStats(classId, combatPower, level) {
 
 /**
  * The same damage from Combat Power alone (unbuffed, in boss gear), for a character with the usual stats at that Combat Power. In-game Combat Power
- * has the final damage of a Heroic world in it. The usual stats are from Korea, so they go with the Combat Power without that part.
+ * has the final damage of a Heroic world in it. The usual stats are from Korea, so they go with the Combat Power without that part. Combat Power says
+ * nothing about Ignore Defense, so give `iedPct` if you know it: it counts instead of the usual one.
  */
-export function damageFromCombatPower(classId, combatPower, { heroic = false, level = 280, form } = {}) {
+export function damageFromCombatPower(classId, combatPower, { heroic = false, level = 280, form, iedPct } = {}) {
   classOf(classId);
   const { points, lnDamage } = GMS.combatPower;
   const plain = combatPower / (heroic ? heroicDamage(level) : 1);
   const usual = usualStats(classId, plain, level);
-  const ownForm = damageFromStats(classId, usual, form) / damageFromStats(classId, usual);
-  return combatPower * Math.exp(onLogLine(points, lnDamage[classId], plain)) * ownForm;
+  const own = damageFromStats(classId, { ...usual, iedPct: iedPct ?? usual.iedPct }, form) / damageFromStats(classId, usual);
+  return combatPower * Math.exp(onLogLine(points, lnDamage[classId], plain)) * own;
 }
 
 // ---------------------------------------------------------------- 2. HEXA levels -> share of the full damage
@@ -279,17 +280,19 @@ export function forceDamage({ type, req }, arcane, sacred) {
  *   `liberated` (a Genesis or Destiny weapon, default: from level 265, hardly anyone has it before),
  *   `maxedSymbols` (the +20% damage of maxed Sacred symbols on bosses with 380% defence. Default: from 660 Sacred Force.
  *   Or the ids of the bosses whose symbol you have maxed, such as ['seren', 'kalos']),
- *   `form` (your buffs, guild skills, links and rings, see formChange), and either `stats` (see the README) or `combatPower`
+ *   `form` (your buffs, guild skills, links and rings, see formChange), and either `stats` (see the README) or `combatPower`,
+ *   with `iedPct` next to it if you know it
  */
 export function calculate(classId, character) {
-  const { level, arcaneForce = 0, sacredForce = 0, hexa = {}, attackSpeed, classDamagePct, awakenBug, cooldownSkipPct, liberated = level >= 265, heroic, form, stats, combatPower } = character;
+  const { level, arcaneForce = 0, sacredForce = 0, hexa = {}, attackSpeed, classDamagePct, awakenBug, cooldownSkipPct, liberated = level >= 265, heroic, form, stats, combatPower, iedPct } = character;
   const { maxedSymbols = sacredForce >= SCORE.defence380.symbolsFrom } = character;
   classOf(classId);
-  const needed = stats ? { level, ...Object.fromEntries(['attack', 'attackPct', 'damagePct', 'bossDamagePct', 'critDamagePct', 'iedPct'].map((key) => [key, stats[key]])) } : { level, combatPower };
+  const known = iedPct === undefined ? {} : { iedPct };
+  const needed = stats ? { level, ...Object.fromEntries(['attack', 'attackPct', 'damagePct', 'bossDamagePct', 'critDamagePct', 'iedPct'].map((key) => [key, stats[key]])) } : { level, combatPower, ...known };
   for (const [key, value] of Object.entries(needed)) if (!Number.isFinite(value)) throw new Error(`"${key}" is missing or not a number`);
   const entered = stats && { ...stats, level, liberated, heroic };
-  const full = entered ? damageFromStats(classId, entered, form) : damageFromCombatPower(classId, combatPower, { heroic, level, form });
-  const own = entered ?? usualStats(classId, combatPower / (heroic ? heroicDamage(level) : 1), level);
+  const full = entered ? damageFromStats(classId, entered, form) : damageFromCombatPower(classId, combatPower, { heroic, level, form, iedPct });
+  const own = entered ?? { ...usualStats(classId, combatPower / (heroic ? heroicDamage(level) : 1), level), ...known };
   const seen = buffed(own, formChange(classId, form, own));
 
   const now = full * hexaShare(classId, hexa);

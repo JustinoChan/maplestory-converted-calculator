@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { BOSSES, BUFFS, burstFactor, calculate, CLASS_IDS, classFactor, CORES, damageFromStats, FIGHT_LINKS, forceDamage, formChange, hexaShare, levelDamage, MAXED, scoreOfDamage } from '../formula.mjs';
+import { BOSSES, BUFFS, burstFactor, calculate, CLASS_IDS, classFactor, CORES, damageFromCombatPower, damageFromStats, FIGHT_LINKS, forceDamage, formChange, hexaShare, levelDamage, MAXED, scoreOfDamage } from '../formula.mjs';
 
 const stats = {
   main: { base: 6200, pct: 610, flat: 27000 }, second: { base: 3100, pct: 120, flat: 600 }, third: { base: 3100, pct: 120 },
@@ -113,7 +113,7 @@ test('an empty form changes nothing, and everything taken away costs damage', ()
 });
 
 test('known answers: a change of the formula that moves these has to be meant', () => {
-  const known = [['hero', 83071, 68148, 43.09, 46.64], ['bishop', 80379, 64977, 38.39, 38.69], ['xenon', 78471, 61696, 33.87, 38.94], ['kanna', 81973, 66027, 39.92, 50.07], ['lynn', 81168, 65061, 38.51, 42.46]];
+  const known = [['hero', 83071, 68148, 43.08, 46.63], ['bishop', 80379, 64977, 38.38, 38.67], ['xenon', 78471, 61696, 33.86, 38.93], ['kanna', 81973, 66027, 39.9, 50.05], ['lynn', 81168, 65061, 38.5, 42.45]];
   for (const [id, normal, hexa, asAverageClass, percent] of known) {
     const r = calculate(id, { ...character, hexa: { origin: 30, ascent: 20, mastery1: 30, boost1: 15 } });
     const kalos = boss(r, 'kalos', 'chaos');
@@ -166,6 +166,15 @@ test('the +20% of a maxed Sacred symbol can be on for single bosses', () => {
   assert.ok(boss(on, 'kalos', 'chaos').percent > boss(off, 'kalos', 'chaos').percent);
   // Extreme Lotus has 380% defence but no symbol.
   assert.equal(boss(on, 'lotus', 'extreme').percent, boss(off, 'lotus', 'extreme').percent);
+});
+
+test('Ignore Defense can stand next to Combat Power', () => {
+  const at = (iedPct) => damageFromCombatPower('hero', 2e7, { level: 270, iedPct });
+  const full = (iedPct) => damageFromStats('hero', { ...character.stats, level: 270, iedPct });
+  assert.ok(Math.abs(at(75) / at(92) / (full(75) / full(92)) - 1) < 1e-9);
+  const score = (iedPct) => calculate('hero', { level: 270, combatPower: 2e7, iedPct }).hexaScore;
+  assert.ok(score(75) < score() && score() < score(97));
+  assert.throws(() => score(NaN), /"iedPct" is missing/);
 });
 
 test('the chance to skip a cooldown changes the boss % of classes that take it, and never the score', () => {
