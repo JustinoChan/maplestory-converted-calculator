@@ -4,6 +4,7 @@
 
 - **Hard Lucid counts the burst of your class.** Her last phase is one burst of 45 seconds, so a class number from whole fights says little there. Her % is now multiplied by what your class deals in one burst next to the median Korean class: Hayato +52%, Kain +24%, Kanna +19%, Cadena +16%, Bow Master +14%, down to Zero and Shadower −13%, Kaiser and Evan −14% ([all of them, and what clears say to it](DETAILS.md#5-class-and-attack-speed)). The bursts are measured in Drogon's sheet. Blaster, Corsair and Lethe have no test and stay as they were.
 - New: `burstFactor(classId, bossId, difficulty)`, and `burst` in `data/gms.json`.
+- At 19 other bosses with 12 or more clears the burst makes no difference that we can measure, so it counts at Hard Lucid only.
 - With the burst counted, the clears of Hard Lucid agree better: her line's ± falls from 2.8% to 2.4%, the line itself moves 21,200 → 21,180.
 - **One guess less.** For Gloom and the Slime we guessed that bursts hold half of the damage. Measured in the same sheet it is 48%.
 - All other lines move by 0.2% at most. Scores and class numbers do not change.

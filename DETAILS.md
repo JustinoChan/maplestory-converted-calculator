@@ -166,7 +166,11 @@ Nobody tested a Blaster, Corsair or Lethe. They count with 1.
 
 </details>
 
-Do clears agree? We have 18 solo clears of her by 15 of these classes, the older ones only where her last phase nearly ran out. How much damage they needed, counted for today, spreads by 25% with the class number alone and by 22% with the burst as well. Of random numbers in place of the bursts, 3 in 100 do as well. The clears would even like 1.6 times the difference (± 0.75), so we count it in full and not more. Two testers of one class differ by 3.5% in the middle. What it does not know: the tests are from characters with high HEXA levels. Whoever fights Hard Lucid with a score near her line probably has a lower Origin, so their burst holds a smaller part of their damage.
+Do clears agree? We have 18 solo clears of her by 15 of these classes, the older ones only where her last phase nearly ran out. How much damage they needed, counted for today, spreads by 25% with the class number alone and by 22% with the burst as well. Of random numbers in place of the bursts, 3 in 100 do as well. The clears would even like 1.6 times the difference (± 0.75), so we count it in full and not more. Two testers of one class differ by 3.5% in the middle.
+
+Why only there? We asked the same of the 19 other bosses with 12 or more clears, each with a number of its own for how much the burst counts, where 1 is in full. All are between −0.2 and 0.3, and each is within twice its error of 0. In a fight of 20 minutes the class number is enough.
+
+What the burst does not know: the tests are from characters with high HEXA levels. Whoever fights Hard Lucid with a score near her line probably has a lower Origin, so their burst holds a smaller part of their damage.
 
 **The chance to skip a cooldown** (`cooldownSkipPct`) works on skills of 4th job and below and their HEXA versions, not on 5th job skills. The score does not know it. The class numbers come from clears of players who have what is usual for their class, so it only changes something if you enter a different chance:
 
