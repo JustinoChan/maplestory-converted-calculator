@@ -229,6 +229,12 @@ export function classFactor(classId, attackSpeed = 10, { awakenBug = false, cool
   return tested * (1 + averageAttackSpeedPct / 100) * own ** ((clamp(attackSpeed, 8, 10) - 10) / 2) * skipped;
 }
 
+/** What a class deals in a fight that one burst decides (Hard Lucid's last phase) next to what its class factor says. 1 at every other boss, and for a class without a test. */
+export function burstFactor(classId, bossId, difficulty) {
+  classOf(classId);
+  return GMS.burst.bosses.includes(`${bossId}:${difficulty}`) ? (GMS.burst.byClass[classId] ?? 1) : 1;
+}
+
 // ---------------------------------------------------------------- 6. the boss %
 
 /** Final damage from the level difference. */
@@ -293,9 +299,9 @@ export function calculate(classId, character) {
     hexaScore,
     hexaScore380: maxedSymbols === true ? withSymbols : without,
     classFactor: factor,
-    // `percent` has your class and attack speed in it. `asAverageClass` counts you like the average Korean class at attack speed 8.
+    // `percent` has your class and attack speed in it, and at Hard Lucid the burst of your class. `asAverageClass` counts you like the average Korean class at attack speed 8.
     bosses: BOSSES.map((boss) => ({
-      id: boss.id, difficulty: boss.difficulty, name: boss.name, party: boss.party, from: boss.from, percent: factor * percent(boss), asAverageClass: percent(boss),
+      id: boss.id, difficulty: boss.difficulty, name: boss.name, party: boss.party, from: boss.from, percent: factor * burstFactor(classId, boss.id, boss.difficulty) * percent(boss), asAverageClass: percent(boss),
     })),
   };
 }

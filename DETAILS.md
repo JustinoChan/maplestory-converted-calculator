@@ -129,6 +129,45 @@ damage against 380% = damage × max(0, 1 − 3.8 × defence left) ÷ defence par
 
 With `awakenBug: true` Lynn counts with `lynnWithAwakenBug`, 14% more than without. That is the row of the same sheet in which she uses [Focus] Awaken on herself, which needs somebody else in the party.
 
+**One burst at Hard Lucid.** Her last phase has a limit of 45 seconds, and she cannot be hurt in the first 5 ([wiki](https://maplestorywiki.net/w/Lucid/Monster)). What a class deals in a whole fight says little there. So at Hard Lucid, and nowhere else, the % is multiplied by the `burst` of your class (`data/gms.json`): the opening burst of 24 seconds and 16 seconds of the time between bursts, as a share of the whole run of 5:40, next to the median Korean class. All of it is from [Drogon's sheet](README.md#where-the-numbers-come-from).
+
+<details>
+<summary>The burst of 51 classes</summary>
+
+| Burst | Classes |
+| ---: | --- |
+| 1.52 | Hayato |
+| 1.24 | Kain |
+| 1.19 | Kanna |
+| 1.16 | Cadena |
+| 1.14 | Bow Master |
+| 1.12 | Demon Slayer |
+| 1.07 | Aran, Luminous, Pathfinder, Phantom, Wild Hunter, Wind Archer |
+| 1.06 | Ark, Night Lord, Ren |
+| 1.05 | Erel Light |
+| 1.04 | Dual Blade, Mihile |
+| 1.03 | Kinesis |
+| 1.02 | Hoyoung |
+| 1.01 | Angelic Buster, Battle Mage, Night Walker |
+| 1.00 | Adele, Dawn Warrior, Hero, Mercedes, Shade |
+| 0.99 | Arch Mage (Ice, Lightning), Bishop |
+| 0.98 | Thunder Breaker, Xenon |
+| 0.97 | Cannoneer, Marksman, Sia Astelle |
+| 0.96 | Arch Mage (Fire, Poison), Buccaneer, Demon Avenger, Illium |
+| 0.95 | Blaze Wizard, Khali, Lara |
+| 0.93 | Lynn |
+| 0.91 | Mechanic |
+| 0.89 | Paladin |
+| 0.88 | Dark Knight, Mo Xuan |
+| 0.87 | Shadower, Zero |
+| 0.86 | Evan, Kaiser |
+
+Nobody tested a Blaster, Corsair or Lethe. They count with 1.
+
+</details>
+
+Do clears agree? We have 18 solo clears of her by 15 of these classes, the older ones only where her last phase nearly ran out. How much damage they needed, counted for today, spreads by 25% with the class number alone and by 22% with the burst as well. Of random numbers in place of the bursts, 3 in 100 do as well. The clears would even like 1.6 times the difference (± 0.75), so we count it in full and not more. Two testers of one class differ by 3.5% in the middle. What it does not know: the tests are from characters with high HEXA levels. Whoever fights Hard Lucid with a score near her line probably has a lower Origin, so their burst holds a smaller part of their damage.
+
 **The chance to skip a cooldown** (`cooldownSkipPct`) works on skills of 4th job and below and their HEXA versions, not on 5th job skills. The score does not know it. The class numbers come from clears of players who have what is usual for their class, so it only changes something if you enter a different chance:
 
 `factor = 1 + share × ((100 − usual) ÷ (100 − yours) − 1)`, in `data/gms.json` (`cooldownSkip`)
@@ -243,7 +282,7 @@ damage of the score = line of the boss − strength of the class + time + world 
 
 - **Line of the boss** and **strength of the class** (before and after Korea's patch of 17 September 2026) are what we want to know.
 - **Damage to spare** is never below 0, because everybody here won. It is 6% on average.
-- **Luck** is the rest: patterns, mistakes, typing errors, rounded scores. Every boss has its own: 3 to 4% of damage for most, 6% for Extreme Lotus, 9% for Hard Black Mage, 14% for Hard Lucid. So for a single clear no calculator can promise to be closer than that.
+- **Luck** is the rest: patterns, mistakes, typing errors, rounded scores. Every boss has its own: 3 to 4% of damage for most, 6% for Extreme Lotus, 9% for Hard Black Mage, 10% for Hard Lucid (14% before we counted the burst of each class). So for a single clear no calculator can promise to be closer than that.
 - **Time:** scores from before the patch read 4.1% more damage, and 1.3% more for every month before that.
 - **World:** in Challenger worlds players needed 3% (± 1%) less damage than their score says. We do not know why. One guess: in the season since 17 December 2026 a skill of these worlds that is always on gives 5% shorter cooldowns and summons that last 10% longer ([notice](https://maplestory.nexon.com/news/update/819)), which the score does not show. Most of our clears are from the season before, and for that one we found no text of the skill. Most clears of the easier bosses are from there, so without this those lines would be too low.
 
@@ -254,19 +293,19 @@ The model is solved by drawing thousands of possible answers (Gibbs sampling), s
 | Boss | Clears | Lowest score | Line |
 | --- | ---: | ---: | ---: |
 | Hard Darknell | 1 | [14,600](https://www.inven.co.kr/board/maple/2294/480515), Hero | 17,610 |
-| Hard Verus Hilla | 4 | [18,121](https://www.inven.co.kr/board/maple/2295/296753), Lethe | 18,980 |
-| Hard Lucid | 7 | [18,800](https://www.inven.co.kr/board/maple/2296/182443), Bow Master | 21,200 |
-| Normal Seren | 5 | [23,800](https://www.inven.co.kr/board/maple/2294/480658), Hero | 25,890 |
+| Hard Verus Hilla | 4 | [18,121](https://www.inven.co.kr/board/maple/2295/296753), Lethe | 18,970 |
+| Hard Lucid | 7 | [18,800](https://www.inven.co.kr/board/maple/2296/182443), Bow Master | 21,180 |
+| Normal Seren | 5 | [23,800](https://www.inven.co.kr/board/maple/2294/480658), Hero | 25,880 |
 | Easy Kalos | 7 | [29,206](https://www.inven.co.kr/board/maple/2298/223861), Corsair | 29,660 |
-| Easy First Adversary | 9 | [33,529](https://www.inven.co.kr/board/maple/2298/223862), Corsair | 34,100 |
-| Hard Seren | 13 | [37,105](https://www.inven.co.kr/board/maple/2295/313022), Kinesis | 37,180 |
-| Easy Kaling | 14 | [38,875](https://www.inven.co.kr/board/maple/2294/475633), Adele | 39,660 |
-| Easy Bellona | 11 | [41,721](https://www.inven.co.kr/board/maple/2297/334263), Cadena | 43,460 |
-| Normal Kalos | 17 | [46,241](https://www.inven.co.kr/board/maple/2297/333692), Cadena | 47,560 |
-| Normal Malefic Star | 12 | [68,391](https://www.inven.co.kr/board/maple/2295/308615), Lethe | 68,490 |
-| Extreme Black Mage | 14 | [93,969](https://www.inven.co.kr/board/maple/2294/476235), Adele | 94,700 |
-| Normal Limbo | 2 | [100,315](https://www.inven.co.kr/board/maple/2297/338605), Dual Blade | 98,980 |
-| Hard Baldrix | 8 | [127,800](https://www.inven.co.kr/board/maple/2294/477486), Adele | 129,180 |
+| Easy First Adversary | 9 | [33,529](https://www.inven.co.kr/board/maple/2298/223862), Corsair | 34,090 |
+| Hard Seren | 13 | [37,105](https://www.inven.co.kr/board/maple/2295/313022), Kinesis | 37,170 |
+| Easy Kaling | 14 | [38,875](https://www.inven.co.kr/board/maple/2294/475633), Adele | 39,650 |
+| Easy Bellona | 11 | [41,721](https://www.inven.co.kr/board/maple/2297/334263), Cadena | 43,430 |
+| Normal Kalos | 17 | [46,241](https://www.inven.co.kr/board/maple/2297/333692), Cadena | 47,550 |
+| Normal Malefic Star | 12 | [68,391](https://www.inven.co.kr/board/maple/2295/308615), Lethe | 68,480 |
+| Extreme Black Mage | 14 | [93,969](https://www.inven.co.kr/board/maple/2294/476235), Adele | 94,690 |
+| Normal Limbo | 2 | [100,315](https://www.inven.co.kr/board/maple/2297/338605), Dual Blade | 98,970 |
+| Hard Baldrix | 8 | [127,800](https://www.inven.co.kr/board/maple/2294/477486), Adele | 129,170 |
 
 A strong class beats the line, and so does a Challenger world. That is why a line can be above the lowest clear.
 
@@ -294,18 +333,18 @@ The worst one is mostly Extreme Lotus, where one clear says least.
 | Months before July 2026 | 6 | 12 | 18 | 24 |
 | --- | ---: | ---: | ---: | ---: |
 | Easy Kaling (39,660) | 9% | 18% | 28% | 41% |
-| Extreme Lotus (64,210) | 6% | 12% | 19% | 27% |
+| Extreme Lotus (64,190) | 6% | 12% | 19% | 27% |
 | Chaos Kalos | 5% | 9% | 14% | 21% |
 
 So it is more on easier bosses, and it went faster before November 2024. Below 40,000 we do not let it grow further, because nothing shows that it does. Up to 2.22.1 we had 54 clears and one share for all, 0.9% a month.
 
-Six lines rest on older clears, the list below and HP: the Chaos Slime (8 classes), Chaos Gloom (7), Hard Will (6), Normal Verus Hilla (6), Hard Damien and Hard Lotus (3 each). One of Hard Will's is from two days after the change, with a rounded score. For the other bosses with fewer than five newer clears they are a first guess. Each class counts once, and the middle one decides. On 12 bosses with more newer clears, each time without any line of that boss, older clears were 2.7% off, HP 4.2% and both together 1.9%. One class alone is 5.0% off. Hard Lucid is not among them: her last phase is one burst, and the Ascent core, which goes into it, got much stronger in June and September 2026. Her older clears would say 20,700 to 22,700, her seven newer ones say 21,200.
+Six lines rest on older clears, the list below and HP: the Chaos Slime (8 classes), Chaos Gloom (7), Hard Will (6), Normal Verus Hilla (6), Hard Damien and Hard Lotus (3 each). One of Hard Will's is from two days after the change, with a rounded score. For the other bosses with fewer than five newer clears they are a first guess. Each class counts once, and the middle one decides. On 12 bosses with more newer clears, each time without any line of that boss, older clears were 2.7% off, HP 4.2% and both together 1.9%. One class alone is 5.0% off. Hard Lucid is not among them: her last phase is one burst, and the Ascent core, which goes into it, got much stronger in June and September 2026. Her older clears would say 20,700 to 22,700 (without the burst of each class), her seven newer ones say 21,180.
 
 **Classes that disagree count less.** We drew three to five classes at random from the bosses whose line is known. Where the classes disagreed most, their middle one missed by 8 to 10% of damage, where they agreed best by 5 to 7%. So since 2.25.0 a boss counts by the spread of its own older clears, with the usual spread as two more classes. That matters for Hard Damien (12,980, 13,850 and 17,570) and Hard Lotus (5,700, 10,450 and 11,440): both lines stay close to what HP says, 12,050 for each.
 
 **Hard Lucid's first two phases.** They hold most of her HP and are an ordinary fight, like the easier versions, which nobody posts scores for. Seven older clears by seven classes say when the last phase began, or how long the whole fight took ([one](https://www.inven.co.kr/board/maple/2294/405885), [two](https://www.inven.co.kr/board/maple/2297/307977), [three](https://www.inven.co.kr/board/maple/2295/266069), [four](https://www.inven.co.kr/board/maple/2294/420288), [five](https://www.inven.co.kr/board/maple/2294/416280), [six](https://www.inven.co.kr/board/maple/2294/402537), [seven](https://www.inven.co.kr/board/maple/2296/162671)). In 20 minutes these phases alone would ask for 15,200 by the middle one of them, 15,920 by HP and 15,400 by both. They have no line of their own, but Easy and Normal Lucid go by them: 2% lower than before, and their ± fell from about 5% to 3.4%.
 
-**A list from 2024.** At the end of July 2024 a Night Lord wrote down [the lowest score that clears each boss](https://www.inven.co.kr/board/maple/2297/281715), from own clears and those of three others. We take eleven bosses from it. Class and age are the same for the whole list, so the bosses with a line of their own tell how much higher it reads, and only what is left counts. On the six of them with five or more newer clears, each time without any line of that boss, the list was 4.2% off, HP 4.6% and both together 2.9%. At Chaos Gloom it says 15,640, the older clears of seven classes 17,470 in the middle and HP 18,720. The line is 16,890.
+**A list from 2024.** At the end of July 2024 a Night Lord wrote down [the lowest score that clears each boss](https://www.inven.co.kr/board/maple/2297/281715), from own clears and those of three others. We take eleven bosses from it. Class and age are the same for the whole list, so the bosses with a line of their own tell how much higher it reads, and only what is left counts. On the six of them with five or more newer clears, each time without any line of that boss, the list was 4.2% off, HP 4.6% and both together 2.9%. At Chaos Gloom it says 15,640, the older clears of seven classes 17,470 in the middle and HP 18,720. The line is 16,900.
 
 What to keep in mind:
 
@@ -314,5 +353,5 @@ What to keep in mind:
 - We read the titles of the posts and opened the ones that decide a line. Some titles that look like a clear were a failed or unfinished run. Those are out, and so are practice mode and parties where the post says so. Eleven failed runs that ended with 5% or less of the HP left are in, each as a win over that much less HP. Two clears are from Korea's test server in July 2026 (Extreme Black Mage and Hard Baldrix).
 - Some players post the score that Maplescouter shows for one boss, for example "진 힐라 기준". That is not the general score, so we leave it out. Where a post only says HEXA we take it as the general score, which may be wrong now and then.
 - The Destiny mission of Hard Kaling gives 20% final damage, which is counted back. The Destiny missions of Seren and the First Adversary and the Union Champion bosses have rules of their own. They tell about the classes, not about a line here.
-- Hard Lucid's last phase is one burst of 45 seconds, so her line says nothing about other fights, and theirs nothing about hers.
-- The Slime's waves come after 90 seconds [since 17 July 2025](https://maplestory.nexon.com/news/update/777), he takes 85% of the damage and 110% for [15 seconds after a wave](https://www.inven.co.kr/board/maple/2304/44922). The one guess left is that bursts are kept for those seconds and hold half of the damage.
+- Hard Lucid's last phase is one burst of 45 seconds, so her line says nothing about other fights, and theirs nothing about hers. Her line is for a class with the median burst: the clears count with the [burst of their class](#5-class-and-attack-speed) taken out.
+- The Slime's waves come after 90 seconds [since 17 July 2025](https://maplestory.nexon.com/news/update/777), he takes 85% of the damage and 110% for [15 seconds after a wave](https://www.inven.co.kr/board/maple/2304/44922). The one guess left is that bursts are kept for those seconds. What bursts hold is measured: ten of 24 seconds in 20 minutes are 48% of the damage for the middle one of 51 classes in Drogon's dummy runs, and 40 to 54% for nine in ten.

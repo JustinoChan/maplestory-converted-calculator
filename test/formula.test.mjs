@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { BOSSES, BUFFS, calculate, CLASS_IDS, classFactor, CORES, damageFromStats, FIGHT_LINKS, forceDamage, formChange, hexaShare, levelDamage, MAXED, scoreOfDamage } from '../formula.mjs';
+import { BOSSES, BUFFS, burstFactor, calculate, CLASS_IDS, classFactor, CORES, damageFromStats, FIGHT_LINKS, forceDamage, formChange, hexaShare, levelDamage, MAXED, scoreOfDamage } from '../formula.mjs';
 
 const stats = {
   main: { base: 6200, pct: 610, flat: 27000 }, second: { base: 3100, pct: 120, flat: 600 }, third: { base: 3100, pct: 120 },
@@ -54,6 +54,17 @@ test('a Kanna deals about a quarter more than her score says, whatever her attac
   assert.equal(own.classFactor, 1.15);
 });
 
+test('the burst of a class counts at Hard Lucid and nowhere else', () => {
+  for (const [id, stronger] of [['kanna', true], ['bow-master', true], ['kaiser', false], ['shadower', false]]) {
+    const r = calculate(id, character);
+    const times = (b) => b.percent / b.asAverageClass / r.classFactor;
+    assert.equal(times(boss(r, 'lucid', 'hard')) > 1.1, stronger, id);
+    assert.equal(times(boss(r, 'lucid', 'hard')) < 0.9, !stronger, id);
+    for (const b of r.bosses) if (b.id !== 'lucid' || b.difficulty !== 'hard') assert.ok(Math.abs(times(b) - 1) < 1e-9, `${id} ${b.name}`);
+  }
+  assert.equal(burstFactor('corsair', 'lucid', 'hard'), 1); // nobody tested one
+});
+
 test('Lynn with the Awaken bug is stronger on bosses, with the same score', () => {
   const [without, bug] = [false, true].map((awakenBug) => calculate('lynn', { ...character, awakenBug }));
   assert.equal(bug.hexaScore, without.hexaScore);
@@ -102,7 +113,7 @@ test('an empty form changes nothing, and everything taken away costs damage', ()
 });
 
 test('known answers: a change of the formula that moves these has to be meant', () => {
-  const known = [['hero', 83799, 67824, 43.83, 47.27], ['bishop', 80208, 65530, 40.35, 40.81], ['xenon', 78517, 64220, 38.44, 45.07], ['kanna', 82071, 66363, 41.59, 52.41], ['lynn', 81265, 65393, 40.15, 44.57]];
+  const known = [['hero', 83799, 67824, 43.84, 47.27], ['bishop', 80208, 65530, 40.36, 40.82], ['xenon', 78517, 64220, 38.45, 45.08], ['kanna', 82071, 66363, 41.61, 52.43], ['lynn', 81265, 65393, 40.16, 44.58]];
   for (const [id, normal, hexa, asAverageClass, percent] of known) {
     const r = calculate(id, { ...character, hexa: { origin: 30, ascent: 20, mastery1: 30, boost1: 15 } });
     const kalos = boss(r, 'kalos', 'chaos');
