@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.16.0 (27 December 2026)
+
+- **HEXA cores count with the skills that GMS has** ([how](DETAILS.md#3-hexa-levels)). Korea changed many skills on 17 September 2026, and GMS does not have that update. Until now tests from before and after it were mixed. Now those from before count where there are any, which is so for 41 of 47 classes. For players who were left out, half of the cores come within 4.1% of what we say, next to each other. With the mix it was 8.3%.
+- **Sol Hecate is worth more in GMS than we said:** 6.5% of the damage in the middle, 4.8% in 2.15.1. Korea took most of Styx, one of her skills, out with that update, and we had left it out for GMS as well.
+- **The Origin counts four times in a fight of 20 minutes.** The tests of 5:40 have it once. With the older tests that makes 5.5%, it was 5.1%.
+- **Mistakes that are gone:** the share of a mastery or boost core was worked out next to the average third skill, Sol Hecate and branch core of all classes, not next to those of the same test. And a skill that a tester did not use counted as worth nothing. Hoyoung's Clone Rampage was counted with another core. And 11 tests did not count, because Korea has renamed some cores since.
+- Cores move more than scores do, so the best order of your next levels can change. Single cores of Hoyoung, Demon Slayer, Mihile, Kaiser, Bishop, Battle Mage and Mechanic changed most.
+- **Mihile's mastery cores** are counted with the skills that they have in GMS. Korea has regrouped them.
+- What changes: with every core at 30 a score moves by at most 0.4%. With all cores at one lower level it is up to 2.3% lower (Aran) or 1.6% higher (Pathfinder), and within 0.3% in the middle. Without any core it is about 0.3 to 0.8% lower in the middle. With all at 30 but no Sol Hecate it is 0.4 to 1.0% lower in the middle. Boss lines move by less than 0.1%. Class numbers move by 0.01% at most. Scores of left-out players: half within 1.1%, nine in ten within 3.4%.
+- Corrected in the texts: a broken link, and some figures that were still those of an older version.
+
 ## 2.15.1 (27 December 2026)
 
 - **The class branch core adds what it really adds** ([how](DETAILS.md#3-hexa-levels)). It makes an older skill stronger, and for most classes we had guessed that the old skill did 30% of today's damage. NEXON's texts of both versions give it for each class, and ten classes tested before the core existed agree. The core is worth more now for most classes, above all Kain, Angelic Buster, Kaiser, Cadena, Lara, Ren, Hoyoung, Hero and Paladin, and less for Thunder Breaker, Mihile and Night Walker.
