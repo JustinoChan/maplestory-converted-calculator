@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.31.0 (28 December 2026)
+
+- **Gloom and Will are a little easier.** Each has one clear from after the change of 18 June 2026 now, and it needed less than older clears and HP say: a Hero won against Chaos Gloom with 15,300, a Bow Master against Hard Will with 14,000. Chaos Gloom goes from 18,860 to 17,870, Normal Gloom from 9,580 to 9,140, Hard Will from 17,360 to 17,040, Normal and Easy Will from 8,810 and 7,400 to 8,670 and 7,290. One clear is little, so Chaos Gloom has ± 3.4%. Other lines move by 0.4% at most.
+- **HP says less than we thought.** Those two clears do not fit what the HP asks for, so with each boss hidden HP alone is now 4.3% off (3.2% before). The lines with clears are as good as before: with their own clears hidden, 17 of 23 come back within 1.5% and 22 within 3%.
+- **Scores from Combat Power alone, below 20 million, are lower:** 3.8% at 3 million, 2.8% at 5, 1.5% at 10, 0.5% at 20. The class passives, which Combat Power leaves out, were set to add nothing there, and the weak characters we have say they take a little away. Half of 55 characters below 80 million come within 2.5%, nine in ten within 10.6% (11.8% before), or 6.4% with their own Ignore Defense (7.1%).
+- **More clears:** 1,055 since June 2026 and 442 older ones (412 in 2.29.0).
+
 ## 2.30.0 (28 December 2026)
 
 - **Ignore Defense can stand next to Combat Power.** Combat Power says nothing about Ignore Defense, and that made the largest misses. Of 56 characters below 80 million, eight had 63 to 77% of it, where 81 to 95% is usual, and their scores read 9 to 27% too high. Give it as `iedPct` next to `combatPower`, and nine in ten of the 56 come within 7.1% (11.8% before). Half come within 2.7% (2.4% before), so for a character with the usual amount it changes little.
