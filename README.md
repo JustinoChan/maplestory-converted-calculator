@@ -33,13 +33,13 @@ The same invented character as each of the six classes, with every HEXA core at 
 
 | Class | HEXA score | Class damage | Chaos Kalos | Extreme Seren | Hard First Adversary | Normal Limbo |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Lynn (Awaken bug)** | 93,337 | +26% | 104% → **131%** | 70% → **88%** | 61% → **77%** | 83% → **104%** |
+| **Lynn (Awaken bug)** | 93,337 | +26% | 104% → **131%** | 69% → **88%** | 61% → **77%** | 83% → **104%** |
 | **Kanna** | 94,100 | +26% | 106% → **134%** | 71% → **90%** | 63% → **79%** | 85% → **107%** |
 | **Erel Light** | 93,172 | +23% | 103% → **126%** | 69% → **85%** | 61% → **75%** | 82% → **101%** |
 | **Hayato** | 95,307 | +20% | 110% → **132%** | 74% → **89%** | 65% → **78%** | 88% → **106%** |
 | **Sia Astelle** | 93,102 | +19% | 103% → **122%** | 69% → **82%** | 61% → **72%** | 82% → **98%** |
 | **Mo Xuan** | 93,241 | +18% | 103% → **121%** | 69% → **82%** | 61% → **72%** | 82% → **97%** |
-| **Lynn** | 93,337 | +11% | 104% → **115%** | 70% → **77%** | 61% → **68%** | 83% → **92%** |
+| **Lynn** | 93,337 | +11% | 104% → **115%** | 69% → **77%** | 61% → **68%** | 83% → **92%** |
 
 <!-- /bosses -->
 
@@ -69,7 +69,7 @@ On the website it looks like this (a made-up Kanna, weaker than the one above):
 | Aran | 91,395 | +9% | 106% |
 | Blaster | 95,788 | +9% | 121% |
 | Shadower | 91,776 | +8% | 107% |
-| Hero | 95,826 | +8% | 120% |
+| Hero | 95,826 | +8% | 121% |
 | Shade | 90,056 | +8% | 101% |
 | Demon Avenger | 28,519 | +8% | 6% |
 | Corsair | 94,821 | +7% | 116% |
@@ -153,7 +153,7 @@ Part of the difference is not the formula: gear changes between the clear and th
 | 8 | 0.4% |
 | 16 | 0.3% |
 
-On all 23 lines with clears and a known fight, HP is 3.5% off. If other difficulties of the boss have clears it is 1.5% off, and 1.1% with one clear of its own. The least certain line is Damien, about 4.5%: his three older clears disagree. The easier Lucids are next with 3.4%.
+On all 23 lines with clears and a known fight, HP is 3.5% off. If other difficulties of the boss have clears it is 1.5% off, and 1.1% with one clear of its own. The least certain line is Damien, about 4.5%: his four older clears disagree. The easier Lucids are next with 3.4%.
 
 <details><summary>All lines: the score that just clears the boss alone in its time limit</summary>
 
@@ -166,41 +166,41 @@ On all 23 lines with clears and a known fight, HP is 3.5% off. If other difficul
 | Normal Lotus | 3,210 | 2.1% | HP and mechanics |
 | Hard Lotus | 12,010 | 2.1% | older solo clears and HP |
 | Extreme Lotus | 64,210 | 0.7% | 36 solo clears |
-| Normal Guardian Angel Slime | 5,580 | 2.9% | HP and mechanics |
-| Chaos Guardian Angel Slime | 20,120 | 2.2% | older solo clears and HP |
-| Normal Damien | 2,850 | 4.6% | HP and mechanics |
-| Hard Damien | 12,340 | 4.5% | older solo clears and HP |
-| Easy Lucid | 6,090 | 3.4% | HP and mechanics |
-| Normal Lucid | 8,250 | 3.4% | HP and mechanics |
+| Normal Guardian Angel Slime | 5,570 | 2.9% | HP and mechanics |
+| Chaos Guardian Angel Slime | 20,090 | 2.2% | older solo clears and HP |
+| Normal Damien | 2,870 | 4.5% | HP and mechanics |
+| Hard Damien | 12,440 | 4.3% | older solo clears and HP |
+| Easy Lucid | 6,080 | 3.4% | HP and mechanics |
+| Normal Lucid | 8,240 | 3.4% | HP and mechanics |
 | Hard Lucid | 21,200 | 2.8% | 7 solo clears |
 | Easy Will | 7,090 | 3.1% | HP and mechanics |
 | Normal Will | 8,460 | 3.1% | HP and mechanics |
-| Hard Will | 16,790 | 2.6% | older solo clears and HP |
+| Hard Will | 16,780 | 2.6% | older solo clears and HP |
 | Normal Gloom | 8,570 | 3.0% | HP and mechanics |
 | Chaos Gloom | 16,890 | 2.5% | older solo clears and HP |
-| Normal Darknell | 8,220 | 3.0% | HP and mechanics |
-| Hard Darknell | 17,610 | 2.4% | 1 solo clear and HP |
-| Normal Verus Hilla | 14,140 | 2.0% | older solo clears and HP |
-| Hard Verus Hilla | 18,930 | 1.5% | 4 solo clears and HP |
+| Normal Darknell | 8,230 | 3.1% | HP and mechanics |
+| Hard Darknell | 17,610 | 2.5% | 1 solo clear and HP |
+| Normal Verus Hilla | 14,170 | 2.1% | older solo clears and HP |
+| Hard Verus Hilla | 18,980 | 1.4% | 4 solo clears and HP |
 | Hard Black Mage | 26,840 | 1.2% | 14 solo clears |
 | Extreme Black Mage | 94,700 | 0.5% | 14 solo clears |
-| Normal Seren | 25,880 | 1.4% | 5 solo clears |
+| Normal Seren | 25,890 | 1.4% | 5 solo clears |
 | Hard Seren | 37,180 | 0.7% | 13 solo clears |
-| Extreme Seren | 105,630 | 0.2% | 43 solo clears |
-| Easy Kalos | 29,660 | 0.8% | 7 solo clears |
+| Extreme Seren | 105,640 | 0.2% | 43 solo clears |
+| Easy Kalos | 29,660 | 0.9% | 7 solo clears |
 | Normal Kalos | 47,560 | 0.6% | 17 solo clears |
 | Chaos Kalos | 91,660 | 0.2% | 104 solo clears |
-| Extreme Kalos | 133,870 | 0.9% | HP and mechanics |
+| Extreme Kalos | 133,880 | 0.9% | HP and mechanics |
 | Easy First Adversary | 34,100 | 0.9% | 9 solo clears |
 | Normal First Adversary | 52,290 | 0.6% | 15 solo clears |
 | Hard First Adversary | 108,570 | 0.2% | 80 solo clears |
 | Extreme First Adversary | 141,170 | 0.8% | HP and mechanics |
 | Easy Kaling | 39,660 | 0.8% | 14 solo clears |
-| Normal Kaling | 70,460 | 0.9% | 5 solo clears |
+| Normal Kaling | 70,470 | 0.9% | 5 solo clears |
 | Hard Kaling | 106,740 | 0.1% | 157 solo clears |
-| Extreme Kaling (party) | 98,870 | 0.8% | HP and mechanics |
+| Extreme Kaling (party) | 98,880 | 0.8% | HP and mechanics |
 | Easy Bellona | 43,460 | 1.0% | 11 solo clears |
-| Normal Bellona | 86,160 | 0.4% | 58 solo clears |
+| Normal Bellona | 86,170 | 0.4% | 58 solo clears |
 | Hard Bellona | 124,310 | 0.3% | 34 solo clears |
 | Normal Malefic Star | 68,490 | 0.6% | 12 solo clears |
 | Hard Malefic Star | 117,220 | 0.3% | 19 solo clears |
@@ -230,6 +230,7 @@ Please keep in mind:
 - **The Ascent skill counts for a fight of 20 minutes.** It can be used [three times in a boss battle](https://maplestorywiki.net/w/HEXA_Matrix), so there it is a little less than 2% of the damage. In a fight of 10 minutes it is worth about twice as much.
 - Scores above about 145,000 are beyond every clear we have.
 - **Low scores rest on few clears.** Of the 304 clears behind the curve 19 are below 60,000 and 2 below 45,000. Down there it follows dummy tests. A line near 10,000 that rests on HP moves by about 5% when we draw the players again, on top of the error of HP itself.
+- **Below about 22,000 our score may read higher than Maplescouter's.** Four Korean players posted scores of 13,000 to 16,400 with 14 to 16.8 million Combat Power. With the cores that are usual there we would say 19,300 to 21,100. Two of them were new characters in a Challengers World and one had a class that was only just out, so fewer cores and less ignored defence may explain a part. From 25,000 up the same check on 26 players is within 5% for half of them and within 16% for all. The boss % suffers less, because the line of an easy boss comes mostly from its HP, through the same curve as your score.
 
 ## Use it
 

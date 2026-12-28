@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.26.0 (28 December 2026)
+
+- **Nine more older clears**, of Hard Damien, Hard Seren, both Verus Hillas, Hard Darknell and Extreme Lotus. Version 2.25.0 had not seen them. Seven had 5 to 19% more score than its lines ask for, two were 1% and 3% below.
+- They move Hard Damien 12,340 → 12,440, Normal Damien 2,850 → 2,870, Hard Verus Hilla 18,930 → 18,980 and Normal Verus Hilla 14,140 → 14,170. All other lines move by 0.2% at most. Scores do not change.
+- **New in "How exact is it":** below about 22,000 our score may read higher than Maplescouter's.
+
 ## 2.25.0 (28 December 2026)
 
 - **36 more older clears.** They include the first ones of Hard Lotus and two more of Hard Damien, and players who set out to beat Hard Verus Hilla and Hard Seren with as low a score as they could.

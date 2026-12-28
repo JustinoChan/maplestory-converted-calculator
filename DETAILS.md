@@ -254,9 +254,9 @@ The model is solved by drawing thousands of possible answers (Gibbs sampling), s
 | Boss | Clears | Lowest score | Line |
 | --- | ---: | ---: | ---: |
 | Hard Darknell | 1 | [14,600](https://www.inven.co.kr/board/maple/2294/480515), Hero | 17,610 |
-| Hard Verus Hilla | 4 | [18,121](https://www.inven.co.kr/board/maple/2295/296753), Lethe | 18,930 |
+| Hard Verus Hilla | 4 | [18,121](https://www.inven.co.kr/board/maple/2295/296753), Lethe | 18,980 |
 | Hard Lucid | 7 | [18,800](https://www.inven.co.kr/board/maple/2296/182443), Bow Master | 21,200 |
-| Normal Seren | 5 | [23,800](https://www.inven.co.kr/board/maple/2294/480658), Hero | 25,880 |
+| Normal Seren | 5 | [23,800](https://www.inven.co.kr/board/maple/2294/480658), Hero | 25,890 |
 | Easy Kalos | 7 | [29,206](https://www.inven.co.kr/board/maple/2298/223861), Corsair | 29,660 |
 | Easy First Adversary | 9 | [33,529](https://www.inven.co.kr/board/maple/2298/223862), Corsair | 34,100 |
 | Hard Seren | 13 | [37,105](https://www.inven.co.kr/board/maple/2295/313022), Kinesis | 37,180 |
@@ -289,19 +289,19 @@ The worst one is mostly Extreme Lotus, where one clear says least.
 
 **Level and force.** The lines count both as full. For a clear we take what the 30 players nearest to that score in our data have of it. That is all of it everywhere except at Normal Jupiter: he is level 295, so only level 300 gets the full bonus. For the Black Mage full means 1,452 Arcane Force. 212 of 350 players have a second set of Hyper Stats saved that takes them there.
 
-**Older clears.** Before 18 June 2026 the bosses had about half more HP and 30 minutes, so they asked for nearly the same damage per second as today. The scores of that time read higher: by the 4.1% and 1.3% a month from above, and the older the clear, the more. We have 209 such clears for 23 of the lines, back to the end of May 2024, each with its time or called the minimum. The bosses with five or more newer clears tell how much higher they read before July 2026:
+**Older clears.** Before 18 June 2026 the bosses had about half more HP and 30 minutes, so they asked for nearly the same damage per second as today. The scores of that time read higher: by the 4.1% and 1.3% a month from above, and the older the clear, the more. We have 218 such clears for 23 of the lines, back to May 2024, each with its time or called the minimum. The bosses with five or more newer clears tell how much higher they read before July 2026:
 
 | Months before July 2026 | 6 | 12 | 18 | 24 |
 | --- | ---: | ---: | ---: | ---: |
 | Easy Kaling (39,660) | 9% | 18% | 28% | 41% |
-| Extreme Lotus (64,210) | 6% | 12% | 19% | 28% |
+| Extreme Lotus (64,210) | 6% | 12% | 19% | 27% |
 | Chaos Kalos | 5% | 9% | 14% | 21% |
 
 So it is more on easier bosses, and it went faster before November 2024. Below 40,000 we do not let it grow further, because nothing shows that it does. Up to 2.22.1 we had 54 clears and one share for all, 0.9% a month.
 
-Six lines rest on older clears, the list below and HP: the Chaos Slime (8 classes), Chaos Gloom (7), Hard Will (6), Normal Verus Hilla (4), Hard Damien and Hard Lotus (3 each). One of Hard Will's is from two days after the change, with a rounded score. For the other bosses with fewer than five newer clears they are a first guess. Each class counts once, and the middle one decides. On 12 bosses with more newer clears, each time without any line of that boss, older clears were 2.7% off, HP 4.2% and both together 1.9%. One class alone is 5.0% off. Hard Lucid is not among them: her last phase is one burst, and the Ascent core, which goes into it, got much stronger in June and September 2026. Her older clears would say 20,700 to 22,700, her seven newer ones say 21,200.
+Six lines rest on older clears, the list below and HP: the Chaos Slime (8 classes), Chaos Gloom (7), Hard Will (6), Normal Verus Hilla (6), Hard Damien and Hard Lotus (3 each). One of Hard Will's is from two days after the change, with a rounded score. For the other bosses with fewer than five newer clears they are a first guess. Each class counts once, and the middle one decides. On 12 bosses with more newer clears, each time without any line of that boss, older clears were 2.7% off, HP 4.2% and both together 1.9%. One class alone is 5.0% off. Hard Lucid is not among them: her last phase is one burst, and the Ascent core, which goes into it, got much stronger in June and September 2026. Her older clears would say 20,700 to 22,700, her seven newer ones say 21,200.
 
-**Classes that disagree count less.** We drew three to five classes at random from the bosses whose line is known. Where the classes disagreed most, their middle one missed by 8 to 10% of damage, where they agreed best by 5 to 7%. So since 2.25.0 a boss counts by the spread of its own older clears, with the usual spread as two more classes. That matters for Hard Damien (11,700, 13,890 and 17,620) and Hard Lotus (5,720, 10,490 and 11,480): both lines stay close to what HP says, 12,050 for each.
+**Classes that disagree count less.** We drew three to five classes at random from the bosses whose line is known. Where the classes disagreed most, their middle one missed by 8 to 10% of damage, where they agreed best by 5 to 7%. So since 2.25.0 a boss counts by the spread of its own older clears, with the usual spread as two more classes. That matters for Hard Damien (12,980, 13,850 and 17,570) and Hard Lotus (5,700, 10,450 and 11,440): both lines stay close to what HP says, 12,050 for each.
 
 **Hard Lucid's first two phases.** They hold most of her HP and are an ordinary fight, like the easier versions, which nobody posts scores for. Seven older clears by seven classes say when the last phase began, or how long the whole fight took ([one](https://www.inven.co.kr/board/maple/2294/405885), [two](https://www.inven.co.kr/board/maple/2297/307977), [three](https://www.inven.co.kr/board/maple/2295/266069), [four](https://www.inven.co.kr/board/maple/2294/420288), [five](https://www.inven.co.kr/board/maple/2294/416280), [six](https://www.inven.co.kr/board/maple/2294/402537), [seven](https://www.inven.co.kr/board/maple/2296/162671)). In 20 minutes these phases alone would ask for 15,200 by the middle one of them, 15,920 by HP and 15,400 by both. They have no line of their own, but Easy and Normal Lucid go by them: 2% lower than before, and their ± fell from about 5% to 3.4%.
 

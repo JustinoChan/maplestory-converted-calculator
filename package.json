@@ -1,6 +1,6 @@
 {
   "name": "maplestory-converted-calculator",
-  "version": "2.25.0",
+  "version": "2.26.0",
   "description": "A damage score and boss clear % for every MapleStory class in GMS, also the ones Korea does not have",
   "type": "module",
   "license": "MIT",
