@@ -340,6 +340,8 @@ stat   = 4 × main + secondary                 most classes
 
 Apart from the authors credited here no player is named in this repo, and no single character's stats are in it.
 
+**Want to help?** Boss clears, corrections and pull requests are welcome: [how to contribute](CONTRIBUTING.md).
+
 Is your work in here and you want it named, changed or taken out? [Open an issue](../../issues/new/choose) and it will be done.
 
 Not associated with NEXON or with Maplescouter. MapleStory is a trademark of NEXON Co., Ltd.
