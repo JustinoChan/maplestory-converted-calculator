@@ -155,6 +155,7 @@ test('odd inputs do not give odd numbers', () => {
   assert.throws(() => normal({ bossDamagePct: undefined }), /"bossDamagePct" is missing/);
   assert.throws(() => calculate('hero', { combatPower: 250_000_000 }), /"level" is missing/);
   assert.throws(() => normal({}, { missingLinks: ['mo-xuan'] }), /Unknown link/);
+  assert.throws(() => normal({}, { buffs: { honorable: 1, blessing300: 1 } }), /Only one of/);
 });
 
 test('the +20% of a maxed Sacred symbol can be on for single bosses', () => {

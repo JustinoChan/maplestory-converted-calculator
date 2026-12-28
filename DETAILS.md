@@ -60,7 +60,7 @@ An empty form is the usual setup. Everything here counts as the difference to it
 
 | Option | Usual | What it does |
 | --- | --- | --- |
-| `buffs` | see `usual` in `data/form.json` | what each buff gives |
+| `buffs` | see `usual` in `data/form.json` | what each buff gives. Of the buffs with the same `oneOf` (the blessings and Honorable Elixir, for example) only one works at a time: naming one turns the usual one off, naming two is an error |
 | `guild`: `boss`, `damage`, `crit`, `ignoreDefence` | 15 each | 2% a level |
 | `missingLinks` | none | takes that link away: `ark`, `illium`, `cadena`, `kain`, `angelic-buster`, `explorer-mage`, `explorer-thief` |
 | `restraintRing`, `continuousRing` | 5, up to 6, 0 = none | `rings` in `data/form.json`: ATT % by level for Restraint (spread over the fight), [ATT %, damage %] for Continuous. Two rings below level 4 cannot be worn together, so the better one for your stats counts |

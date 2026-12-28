@@ -40,6 +40,10 @@ export function formChange(classId, form = {}, s) {
       if (key === 'ignoreDefencePct') sum.defenceLeft *= (1 - value / 100) ** times; else sum[key] += value * times;
     }
   };
+  for (const group of new Set(BUFFS.flatMap((buff) => buff.oneOf ?? []))) {
+    const named = BUFFS.filter((buff) => buff.oneOf === group && form.buffs?.[buff.id] > 0);
+    if (named.length > 1) throw new Error(`Only one of these works at a time: ${named.map((buff) => buff.id).join(', ')}`);
+  }
   for (const buff of BUFFS) {
     // The own link of a class is always on for it and in its number already, so only a lower level changes something.
     const own = buff.ownLinkOf === classId, usual = own ? buff.max : buff.usual;

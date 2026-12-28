@@ -121,7 +121,7 @@ Our curve, the usual stats and the boss lines come from Korean characters. Some 
 
 So two characters with the same Combat Power can have quite different stats in GMS and in Korea. What that means for you:
 
-- **Type your full stats if you can.** From Combat Power alone the formula has to assume the stats that a Korean character has with it.
+- **Type your full stats if you can.** From Combat Power alone the formula has to assume the stats that a Korean character has with it. Read them with your boss familiars summoned and your buffs off: [a familiar's lines only work while it is out](https://maplestorywiki.net/w/Familiars).
 - **Set `heroic: true` for a Heroic character** (on the website it is the Reboot / Heroic button). The stat window leaves that final damage out, so without it a level 250+ character with typed stats misses 45% final damage.
 - **With Combat Power alone it is not added again,** because the game already counts it there. Seven Heroic characters whose players posted a score and a Combat Power [show this](DETAILS.md#from-combat-power-alone).
 

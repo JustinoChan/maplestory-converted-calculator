@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.28.1 (28 December 2026)
+
+- **Two buffs that exclude each other are an error now.** Honorable Elixir and the Blessings of the 250, 275 and 300, for example, do not work together in the game. Naming two of them used to add both up: a Hero with 200M Combat Power got 74,880 in place of 74,320. Without such a pair no result changes.
+- The README says to read your stats with your boss familiars summoned.
+
 ## 2.28.0 (28 December 2026)
 
 **Boss lines**
