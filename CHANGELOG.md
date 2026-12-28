@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.17.0 (27 December 2026)
+
+- **The later mastery cores have numbers of their own** ([how](DETAILS.md#3-hexa-levels)): the third one for 39 classes, the fourth one for 32. What such a core is worth hangs on how strong the older skill is that it replaces. Until now we took 52% for every class, the middle of the second core. Now it comes from NEXON's skill texts, with the passives that make the older skill stronger. The same fills 11 gaps in the first two cores. Kanna's level 1 comes from the texts on MapleStory Wiki.
+- What changes: mostly what to level next. Without its core Kain's fourth mastery skill costs 9.9% of the damage (it was 7.2%), Night Lord's fourth 5.4% (3.8%), Lara's second 9.0% (12.0%), Ren's second 4.7% (6.8%), Fire/Poison's third 2.7% (4.7%).
+- Scores, for level 285 with 100 to 600 million Combat Power: with all cores at the same level from 1 to 29 up to 2.5% lower (Kain) or 1.7% higher (Marksman), and half of the classes move by about 0.5% or less. Without any core Lara is 5% higher and Thunder Breaker 2% lower. With every core at 30 it is 0.3% at most. Boss lines move by 1.6% at most (Normal Lotus).
+- **This does not show in the test on real clears.** Of 304 characters who were left out, 163 come closer and the others do not, and half are within 1.1%, nine in ten within 3.3%, as before. Too few of them have low cores to tell. We take the new numbers because the texts say so.
+
 ## 2.16.1 (27 December 2026)
 
 - **Skills that two cores raise are not taken off twice any more** ([how](DETAILS.md#3-hexa-levels)). Many mastery cores also add points to a skill of another core, for example Dual Blade's second and fourth to Phantom Blow. The skill texts say that these points come on top, the same at every level of the skill's own core from 1 on. We had counted them as a part of what that core gives as well, in 30 classes.
