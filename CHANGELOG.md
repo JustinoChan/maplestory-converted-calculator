@@ -1,5 +1,38 @@
 # Changelog
 
+## 2.28.0 (28 December 2026)
+
+**Boss lines**
+
+- **171 more solo clears** since 18 June 2026, about 1,020 now, and four more failed runs with 5% or less left (15).
+- **174 more older clears**, 392 now, from 24 of the boss lines.
+- **Two kinds of clear.** Most players who post a clear were at the edge, some had plenty of damage left. The model now tells the two apart. Before, the easy wins made it look as if everybody had 6% to spare, which put the lines a little too low.
+- **Twice the damage takes half the time.** For older clears with a time we had counted some minutes that no damage can shorten. 62 times that players wrote down say there are none.
+- So most lines rise a little: Chaos Gloom 16,900 → 17,560, Normal Gloom 8,580 → 8,860, Hard Darknell 17,610 → 18,110, Hard Will 16,780 → 17,170, Normal Darknell 8,220 → 8,410, Hard Damien 12,440 → 12,720, Normal Lucid 8,230 → 8,410, Easy Lucid 6,080 → 6,200. All others move by less than 2%, the ones above 100,000 by 0.7% at most. A boss % falls by 1 to 3% of itself in most cases (105% becomes 103%).
+
+**Classes**
+
+- **Checked on 43 GMS solo clears** instead of 12 ([all of them](DETAILS.md#5-class-and-attack-speed)). 37 had enough damage by our count, five had 91 to 99%, and one Zero 79%. The middle is 117%. So plan on 110 to 130% for a solo clear, not on 120 to 150% as we said before.
+- **The six classes that Korea does not have:** nine GMS clears of theirs needed 98% (± 6) of the class number we give them. That is the first check of them on real clears, and it moved nothing.
+- Class numbers move by 1.3% at most, except Evan (+1.8%) and Xenon (−2.0%).
+- **Usual attack speed.** Without `attackSpeed` a class now gets the speed that it reaches with its usual setup: 10 for most, 9 for Blaze Wizard, Bow Master, Corsair, Kaiser, Kanna, Lethe, Lynn, Pathfinder, Phantom and Wild Hunter, 8 for Evan. It was 10 for all. New: `usualAttackSpeed` in `data/gms.json`.
+
+**HEXA cores**
+
+- **36 more training room tests**, 157 now, of 101 characters. Adele has cores of their own now, so 48 classes do. Four classes (six before) have no test from before Korea's patch.
+- With one player left out at a time, half of the cores' values come within 3.6% (4.0% before) and nine in ten within 17% (23% before).
+- Scores move by 0.2% in the middle and by less than 0.8% in nine of ten cases. The largest change is 1.8%, for Evan and Adele with most cores at level 1.
+
+**Your setup**
+
+- **The own link of a class cannot be missing**, for it is always on. `missingLinks` with it changes nothing now, and Mo Xuan's own buff is not added a second time.
+- New buffs: Legion's Might at level 1 and 2, Onyx Apple, Tengu's Judgement, Candied Apple.
+
+**How exact is it**
+
+- 78 new clears, worked out before the numbers had seen them: half within 3.2% of damage, nine in ten within 10%.
+- The table of how far a line is off with few clears left now comes from ten draws a boss instead of four, and shows the rare bad ones too.
+
 ## 2.27.0 (28 December 2026)
 
 - **Hard Lucid counts the burst of your class.** Her last phase is one burst of 45 seconds, so a class number from whole fights says little there. Her % is now multiplied by what your class deals in one burst next to the median Korean class: Hayato +52%, Kain +24%, Kanna +19%, Cadena +16%, Bow Master +14%, down to Zero and Shadower −13%, Kaiser and Evan −14% ([all of them, and what clears say to it](DETAILS.md#5-class-and-attack-speed)). The bursts are measured in Drogon's sheet. Blaster, Corsair and Lethe have no test and stay as they were.

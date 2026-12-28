@@ -113,7 +113,7 @@ test('an empty form changes nothing, and everything taken away costs damage', ()
 });
 
 test('known answers: a change of the formula that moves these has to be meant', () => {
-  const known = [['hero', 83799, 67824, 43.84, 47.27], ['bishop', 80208, 65530, 40.36, 40.82], ['xenon', 78517, 64220, 38.45, 45.08], ['kanna', 82071, 66363, 41.61, 52.43], ['lynn', 81265, 65393, 40.16, 44.58]];
+  const known = [['hero', 83790, 68006, 43.05, 46.58], ['bishop', 80180, 65657, 39.57, 39.74], ['xenon', 78485, 64238, 37.56, 43.15], ['kanna', 82057, 66528, 40.84, 51.27], ['lynn', 81251, 65559, 39.43, 43.44]];
   for (const [id, normal, hexa, asAverageClass, percent] of known) {
     const r = calculate(id, { ...character, hexa: { origin: 30, ascent: 20, mastery1: 30, boost1: 15 } });
     const kalos = boss(r, 'kalos', 'chaos');
@@ -140,6 +140,11 @@ test('odd inputs do not give odd numbers', () => {
   assert.equal(normal({ iedPct: 101 }), normal({ iedPct: 100 }));
   assert.equal(normal({}, { missingLinks: ['explorer-mage', 'explorer-mage'] }), normal({}, { missingLinks: ['explorer-mage'] }));
   assert.equal(normal({}, { buffs: { blueStar: 1 } }), normal({}, { buffs: { blueStar: 1, tempering: 0 } })); // one of a group at a time
+  const score = (id, form) => calculate(id, { ...character, form, stats }).normalScore; // the own link of a class is always on for it
+  assert.equal(score('bishop', { missingLinks: ['explorer-mage'] }), score('bishop'));
+  assert.ok(score('hero', { missingLinks: ['explorer-mage'] }) < score('hero'));
+  assert.equal(score('mo-xuan', { buffs: { moXuan: 3 } }), score('mo-xuan'));
+  assert.ok(score('mo-xuan', { buffs: { moXuan: 1 } }) < score('mo-xuan') && score('hero', { buffs: { moXuan: 1 } }) > score('hero'));
   const bowMaster = (critRatePct) => calculate('bow-master', { ...character, stats: { ...stats, critRatePct } }).normalScore;
   assert.equal(bowMaster(undefined), bowMaster(100));
   const weak = calculate('hero', { ...character, stats: { ...stats, iedPct: 35 } });

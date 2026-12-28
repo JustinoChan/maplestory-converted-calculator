@@ -29,7 +29,7 @@ const classOf = (id) => {
 /**
  * What your form changes next to the usual one. The class numbers already hold a full set, so an empty form changes nothing.
  * @param {object} form `buffs` (levels by id, 0 = off, see BUFFS), `guild` (`boss`, `damage`, `crit`, `ignoreDefence`: levels 0 to 15),
- *   `missingLinks` (of FIGHT_LINKS), `restraintRing` and `continuousRing` (levels 0 to 6, default 5), `oneHanded`, `destinyStage2`,
+ *   `missingLinks` (of FIGHT_LINKS; the own link of a class is never missing), `restraintRing` and `continuousRing` (levels 0 to 6, default 5), `oneHanded`, `destinyStage2`,
  *   `elementIgnorePct` (default 5), `statusDamagePct` (default 14), `cooldownPct` (default 6)
  * @param {object} s the character's stats, which decide the better one of two low rings
  */
@@ -41,9 +41,12 @@ export function formChange(classId, form = {}, s) {
     }
   };
   for (const buff of BUFFS) {
+    // The own link of a class is always on for it and in its number already, so only a lower level changes something.
+    const own = buff.ownLinkOf === classId, usual = own ? buff.max : buff.usual;
     // Only one buff of a group works at a time, so naming one turns the usual one off.
     const replaced = buff.oneOf && BUFFS.some((other) => other.oneOf === buff.oneOf && form.buffs?.[other.id] > 0);
-    const more = clamp(Math.round(form.buffs?.[buff.id] ?? (replaced ? 0 : buff.usual)), 0, buff.max) - buff.usual;
+    const level = own ? form.buffs?.[buff.id] || buff.max : form.buffs?.[buff.id] ?? (replaced ? 0 : buff.usual);
+    const more = clamp(Math.round(level), own ? 1 : 0, buff.max) - usual;
     if (more) add(buff.byClass?.[classId] ?? buff.gain, more);
   }
   for (const link of new Set(form.missingLinks)) {
@@ -218,8 +221,9 @@ function against380(score, { damage, left }, maxedSymbols) {
  * Damage of a class in GMS next to the average Korean class (attack speed 8) with the same score. 1.33 is 33% more.
  * `awakenBug`: a Lynn who uses [Focus] Awaken on herself, a bug that needs somebody else in the party. Does nothing for other classes.
  * `cooldownSkipPct`: your chance to skip a cooldown. Without it the usual one of the class counts. Our estimate, see DETAILS.md.
+ * `attackSpeed`: without it the one that the class reaches with its usual setup, 10 for most.
  */
-export function classFactor(classId, attackSpeed = 10, { awakenBug = false, cooldownSkipPct } = {}) {
+export function classFactor(classId, attackSpeed = GMS.usualAttackSpeed[classId] ?? 10, { awakenBug = false, cooldownSkipPct } = {}) {
   classOf(classId);
   const { bossDamage, attackSpeedPct, averageAttackSpeedPct, lynnWithAwakenBug, cooldownSkip } = GMS;
   const own = 1 + (attackSpeedPct[classId] ?? averageAttackSpeedPct) / 100; // what 10 gives next to 8
@@ -262,7 +266,7 @@ export function forceDamage({ type, req }, arcane, sacred) {
 /**
  * Everything at once.
  * @param {string} classId one of CLASS_IDS
- * @param {object} character `level`, `arcaneForce`, `sacredForce`, `hexa` (levels by CORES, default none), `attackSpeed` (8 to 10, default 10),
+ * @param {object} character `level`, `arcaneForce`, `sacredForce`, `hexa` (levels by CORES, default none), `attackSpeed` (8 to 10, default: what the class reaches with the usual setup),
  *   `classDamagePct` (your own figure instead of the tested one, 0 = like the average Korean class), `heroic`,
  *   `awakenBug` (Lynn: she uses [Focus] Awaken on herself in a party, default false),
  *   `cooldownSkipPct` (chance to skip a cooldown, 27.5 at most; without it the usual one of your class counts),
@@ -272,7 +276,7 @@ export function forceDamage({ type, req }, arcane, sacred) {
  *   `form` (your buffs, guild skills, links and rings, see formChange), and either `stats` (see the README) or `combatPower`
  */
 export function calculate(classId, character) {
-  const { level, arcaneForce = 0, sacredForce = 0, hexa = {}, attackSpeed = 10, classDamagePct, awakenBug, cooldownSkipPct, liberated = level >= 265, heroic, form, stats, combatPower } = character;
+  const { level, arcaneForce = 0, sacredForce = 0, hexa = {}, attackSpeed, classDamagePct, awakenBug, cooldownSkipPct, liberated = level >= 265, heroic, form, stats, combatPower } = character;
   const { maxedSymbols = sacredForce >= SCORE.defence380.symbolsFrom } = character;
   classOf(classId);
   const needed = stats ? { level, ...Object.fromEntries(['attack', 'attackPct', 'damagePct', 'bossDamagePct', 'critDamagePct', 'iedPct'].map((key) => [key, stats[key]])) } : { level, combatPower };

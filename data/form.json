@@ -94,10 +94,33 @@
   },
   {
    "id": "legionsMight",
-   "name": "Legion's Might, stage 3",
+   "name": "Legion's Might Lv 3",
    "usual": 1,
    "max": 1,
    "minutes": 30,
+   "oneOf": "legion",
+   "gain": {
+    "attack": 30
+   }
+  },
+  {
+   "id": "legionsMight2",
+   "name": "Legion's Might Lv 2",
+   "usual": 0,
+   "max": 1,
+   "minutes": 20,
+   "oneOf": "legion",
+   "gain": {
+    "attack": 30
+   }
+  },
+  {
+   "id": "legionsMight1",
+   "name": "Legion's Might Lv 1",
+   "usual": 0,
+   "max": 1,
+   "minutes": 10,
+   "oneOf": "legion",
    "gain": {
     "attack": 30
    }
@@ -214,6 +237,38 @@
    }
   },
   {
+   "id": "onyxApple",
+   "name": "Onyx Apple",
+   "usual": 0,
+   "max": 1,
+   "minutes": 10,
+   "oneOf": "food",
+   "gain": {
+    "attack": 100
+   }
+  },
+  {
+   "id": "tengu",
+   "name": "Tengu's Judgement",
+   "usual": 0,
+   "max": 1,
+   "minutes": 60,
+   "oneOf": "food",
+   "gain": {
+    "attack": 20
+   }
+  },
+  {
+   "id": "candiedApple",
+   "name": "Candied Apple",
+   "usual": 0,
+   "max": 1,
+   "minutes": 30,
+   "gain": {
+    "stat": 7
+   }
+  },
+  {
    "id": "blessing250",
    "name": "Blessing of the 250",
    "usual": 0,
@@ -288,7 +343,8 @@
    "id": "moXuan",
    "name": "Mo Xuan link",
    "usual": 0,
-   "max": 2,
+   "max": 3,
+   "ownLinkOf": "mo-xuan",
    "gain": {
     "damagePct": 6
    }
@@ -298,37 +354,84 @@
   "ark": {
    "gain": {
     "damagePct": 13.5
+   },
+   "byClass": {
+    "ark": {
+     "damagePct": 0
+    }
    }
   },
   "illium": {
    "gain": {
     "damagePct": 14.4
+   },
+   "byClass": {
+    "illium": {
+     "damagePct": 0
+    }
    }
   },
   "cadena": {
    "gain": {
     "damagePct": 13.5
+   },
+   "byClass": {
+    "cadena": {
+     "damagePct": 0
+    }
    }
   },
   "kain": {
    "gain": {
     "damagePct": 12.5
+   },
+   "byClass": {
+    "kain": {
+     "damagePct": 0
+    }
    }
   },
   "angelic-buster": {
    "gain": {
     "damagePct": 18
+   },
+   "byClass": {
+    "angelic-buster": {
+     "damagePct": 0
+    }
    }
   },
   "explorer-mage": {
    "gain": {
     "damagePct": 10.8,
     "ignoreDefencePct": 10.8
+   },
+   "byClass": {
+    "fire-poison-mage": {
+     "damagePct": 0
+    },
+    "ice-lightning-mage": {
+     "damagePct": 0
+    },
+    "bishop": {
+     "damagePct": 0
+    }
    }
   },
   "explorer-thief": {
    "gain": {
     "damagePct": 13.5
+   },
+   "byClass": {
+    "night-lord": {
+     "damagePct": 0
+    },
+    "shadower": {
+     "damagePct": 0
+    },
+    "dual-blade": {
+     "damagePct": 0
+    }
    }
   }
  },
@@ -459,5 +562,5 @@
   "paladin": 0.92537,
   "dawn-warrior": 0.92537
  },
- "notCounted": ["Buff Duration", "seconds of cooldown on the hat", "the chance to skip a cooldown", "the passive skill level and extra target lines of Inner Ability", "the Final Attack and Summon Duration lines of the Legion Artifact", "Weapon Jump, Totalling and Risk Taker as your main ring: since the ring changes nearly everybody wears Restraint and Continuous", "Ephenia's soul for Demon Avenger", "event buffs of Korea and Taiwan"]
+ "notCounted": ["Buff Duration", "seconds of cooldown on the hat", "the chance to skip a cooldown", "the extra target line of Inner Ability", "the Final Attack and Summon Duration lines of the Legion Artifact", "Weapon Jump, Totalling and Risk Taker as your main ring: since the ring changes nearly everybody wears Restraint and Continuous", "Ephenia's soul for Demon Avenger", "event buffs of Korea and Taiwan"]
 }
