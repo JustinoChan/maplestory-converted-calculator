@@ -340,14 +340,14 @@ A strong class beats the line, and so does a Challenger world. That is why a lin
 
 | Clears left | Half within | Nine in ten within | Root mean square | Worst |
 | ---: | ---: | ---: | ---: | ---: |
-| 0 | 0.8% | 3.3% | 1.6% | 3.3% |
-| 1 | 0.7% | 2.3% | 1.6% | 8.1% |
-| 2 | 0.7% | 1.9% | 1.1% | 3.1% |
-| 4 | 0.5% | 2.3% | 1.2% | 4.8% |
-| 8 | 0.4% | 1.1% | 0.6% | 1.3% |
+| 0 | 0.6% | 3.1% | 1.6% | 3.1% |
+| 1 | 0.7% | 2.0% | 1.5% | 7.3% |
+| 2 | 0.7% | 1.7% | 1.0% | 3.0% |
+| 4 | 0.4% | 2.0% | 1.2% | 4.6% |
+| 8 | 0.4% | 1.1% | 0.6% | 1.4% |
 | 16 | 0.2% | 0.7% | 0.4% | 2.0% |
 
-The worst one is nearly always Extreme Lotus, where one clear says least. Without her the root mean square is 1.5, 1.2, 0.9, 0.8, 0.5 and 0.4%. Up to 2.27.0 this table was made with four draws a boss, which missed the rare bad ones.
+The worst one is nearly always Extreme Lotus, where one clear says least. Without her the root mean square is 1.4, 1.1, 0.9, 0.7, 0.5 and 0.3%. Up to 2.27.0 this table was made with four draws a boss, which missed the rare bad ones.
 
 **A blind test.** For 2.28.0 we worked out the 78 newest clears with the model as it was before it had seen them. Half came within 3.2% of the damage that it said, nine in ten within 10%. In score that is 0.9% and 3.7%, and 41 of the 78 are within 1%. On average they are 0.5% higher than the model says. That is as good as when we hide a tenth of the clears ourselves, ten times over, until all 916 with a known fight were hidden once: 3.6% and 10% of damage, 1.2% and 3.8% of score, in the middle right within 0.1% (2.31.0). Now the 78 are in the model too.
 

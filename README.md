@@ -150,14 +150,14 @@ Part of the difference is not the formula: gear changes between the clear and th
 
 | Clears left | Half within | Nine in ten within |
 | ---: | ---: | ---: |
-| 0, only HP and the boss's other difficulties | 0.8% | 3.3% |
-| 1 | 0.7% | 2.3% |
-| 2 | 0.7% | 1.9% |
-| 4 | 0.5% | 2.3% |
+| 0, only HP and the boss's other difficulties | 0.6% | 3.1% |
+| 1 | 0.7% | 2.0% |
+| 2 | 0.7% | 1.7% |
+| 4 | 0.4% | 2.0% |
 | 8 | 0.4% | 1.1% |
 | 16 | 0.2% | 0.7% |
 
-One clear alone can still mislead: the worst of the 80 draws moved the line of Extreme Lotus by 8%.
+One clear alone can still mislead: the worst of the 80 draws moved the line of Extreme Lotus by 7%.
 
 On all 23 lines with clears and a known fight, HP is 4.3% off (3.2% in 2.30.0: Gloom and Will need less than their HP says, by the few new clears they have, and that moves what HP says for the others). If other difficulties of the boss have clears the line is 1.4% off, and 1.1% with one clear of its own. The least certain line is Damien, about 4%: the five classes with older clears of him disagree. Gloom is next with 3.4 to 3.8%.
 
