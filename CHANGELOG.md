@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.23.0 (27 December 2026)
+
+- **119 more older clears, for the bosses that nobody posts any more** ([how](DETAILS.md#7-boss-lines)). Hard Will, Chaos Gloom, the Chaos Slime and Hard Darknell now have older solo clears of 6 to 11 classes each, before none to three. Normal Verus Hilla and Hard Damien have their first ones.
+- **Scores of 2024 and 2025 are counted down better.** One share for each month was too simple: old scores read higher on easy bosses than on hard ones, and scores moved faster before November 2024. With a boss's own line hidden, older clears are now 2.3% off (2.7% before).
+- **Lines:** Chaos Gloom 16,670 → 16,990, Normal Gloom 8,480 → 8,620, Hard Will 16,990 → 16,730, Hard Darknell 17,860 → 17,630, their easier versions with them. All others move by 0.5% at most. Scores and class numbers do not change.
+- **Three more GMS clears are checked, and one does not fit:** a Zero beat Extreme Lotus in December 2024 with what we call 87%. Korean Zeros also need less there than other classes. The other eleven have 106 to 205%.
+- On lines whose own clears we hid, nothing changes: half within 1.1%, 22 of 23 within 3%.
+
 ## 2.22.1 (27 December 2026)
 
 - **Hard Lucid 20,910 → 21,210.** Her last phase kept its HP in June 2026: NEXON gives 28.5% less for the whole boss and 31 to 33% for the others, which fits 32% off the first two phases and nothing off the last. We had counted that phase as easier. Now only her seven newer clears count.
