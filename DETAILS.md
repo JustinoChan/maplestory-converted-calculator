@@ -201,7 +201,7 @@ The Korean ones of April 2025 are from [a list of 41 classes](https://www.inven.
 | Lynn | Extreme Lotus | [84,000](https://www.youtube.com/watch?v=YpErqg_CY1w) | February 2026 | 160% | |
 | Shadower | Hard Seren | [58,700](https://www.youtube.com/watch?v=bbIezpanB6U) | September 2025 | 205% | 1 second left |
 
-The Zero had less than our 100% and won. Zeros are better at this boss than their class number says: two Korean ones did it with 69,953 and 70,976 in April and May 2025, which is 9 to 11% below the line for that time. One class number for all bosses cannot show that.
+The Zero had less than our 100% and won. Two Korean Zeros did the same: 69,953 and 70,976 in April and May 2025, 9 to 11% below the line for that time. We cannot say whether Zeros were stronger then than today's class number, or whether these three played very well. It is not that a class has bosses that suit it: in 852 newer Korean clears, a class that does well at one boss does no better there than at other bosses. So one number for each class is enough.
 
 Three more solo clears took the whole time or were called the minimum, but show only a Combat Power. So their score is ours, with the HEXA levels that are usual at that Combat Power. The search did not say which world the Battle Mage is in, so there are two numbers:
 

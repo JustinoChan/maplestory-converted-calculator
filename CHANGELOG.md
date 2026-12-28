@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.23.1 (27 December 2026)
+
+Only texts, no number changes.
+
+- **Corrected:** we wrote that Zeros need less than other classes at Extreme Lotus. Three old clears are not enough to say that. We looked for classes that are better at one boss than at others in 852 newer clears and found none ([details](DETAILS.md#5-class-and-attack-speed)).
+
 ## 2.23.0 (27 December 2026)
 
 - **119 more older clears, for the bosses that nobody posts any more** ([how](DETAILS.md#7-boss-lines)). Hard Will, Chaos Gloom, the Chaos Slime and Hard Darknell now have older solo clears of 6 to 11 classes each, before none to three. Normal Verus Hilla and Hard Damien have their first ones.
