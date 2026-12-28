@@ -7,7 +7,7 @@ A damage score and boss clear % for **all 54 MapleStory classes in GMS**, also t
   <img src="images/comparison-light.svg" alt="Clear % on Chaos Kalos for the six classes Korea does not have. Each class has a higher % when its own damage in GMS is counted. The numbers are in the table further down." width="760">
 </picture>
 
-> **Our clear data is still small, so take every % as an estimate.** The score rests on 304 solo clears, the boss lines and class numbers on about 850, all from Korea. Of the 47 boss lines 8 rest on 34 or more solo clears each, 16 on five to 19, 4 on one to four together with HP, 5 on older clears together with HP, and 14 on HP and mechanics alone. From GMS we have twelve solo clears with a posted score, all from before the bosses changed on 11 November 2026, and one newer one with only a Combat Power. [Send us yours](../../issues/new/choose). A failed run with the HP that was left helps too: eleven Korean ones with 5% or less are in the boss lines.
+> **Our clear data is still small, so take every % as an estimate.** The score rests on 304 solo clears, the boss lines and class numbers on about 850, all from Korea. Of the 47 boss lines 8 rest on 34 or more solo clears each, 16 on five to 19, 4 on one to four together with HP, 6 on older clears together with HP, and 13 on HP and mechanics alone. From GMS we have twelve solo clears with a posted score, all from before the bosses changed on 11 November 2026, and one newer one with only a Combat Power. [Send us yours](../../issues/new/choose). A failed run with the HP that was left helps too: eleven Korean ones with 5% or less are in the boss lines.
 
 One readable file, [`formula.mjs`](formula.mjs), with its numbers next to it and no packages. It is the calculation behind the Lucid Ledger website, which is not open yet.
 
@@ -33,12 +33,12 @@ The same invented character as each of the six classes, with every HEXA core at 
 
 | Class | HEXA score | Class damage | Chaos Kalos | Extreme Seren | Hard First Adversary | Normal Limbo |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Lynn (Awaken bug)** | 93,337 | +26% | 104% → **131%** | 70% → **88%** | 61% → **77%** | 83% → **105%** |
+| **Lynn (Awaken bug)** | 93,337 | +26% | 104% → **131%** | 70% → **88%** | 61% → **77%** | 83% → **104%** |
 | **Kanna** | 94,100 | +26% | 106% → **134%** | 71% → **90%** | 63% → **79%** | 85% → **107%** |
 | **Erel Light** | 93,172 | +23% | 103% → **126%** | 69% → **85%** | 61% → **75%** | 82% → **101%** |
 | **Hayato** | 95,307 | +20% | 110% → **132%** | 74% → **89%** | 65% → **78%** | 88% → **106%** |
 | **Sia Astelle** | 93,102 | +19% | 103% → **122%** | 69% → **82%** | 61% → **72%** | 82% → **98%** |
-| **Mo Xuan** | 93,241 | +18% | 103% → **121%** | 69% → **82%** | 61% → **72%** | 83% → **97%** |
+| **Mo Xuan** | 93,241 | +18% | 103% → **121%** | 69% → **82%** | 61% → **72%** | 82% → **97%** |
 | **Lynn** | 93,337 | +11% | 104% → **115%** | 70% → **77%** | 61% → **68%** | 83% → **92%** |
 
 <!-- /bosses -->
@@ -69,8 +69,8 @@ On the website it looks like this (a made-up Kanna, weaker than the one above):
 | Aran | 91,395 | +9% | 106% |
 | Blaster | 95,788 | +9% | 121% |
 | Shadower | 91,776 | +8% | 107% |
+| Hero | 95,826 | +8% | 120% |
 | Shade | 90,056 | +8% | 101% |
-| Hero | 95,826 | +8% | 121% |
 | Demon Avenger | 28,519 | +8% | 6% |
 | Corsair | 94,821 | +7% | 116% |
 | Buccaneer | 93,712 | +7% | 112% |
@@ -79,21 +79,21 @@ On the website it looks like this (a made-up Kanna, weaker than the one above):
 | Lethe | 96,336 | +5% | 119% |
 | Angelic Buster | 96,741 | +5% | 121% |
 | Adele | 93,029 | +5% | 107% |
-| Demon Slayer | 98,110 | +4% | 125% |
+| Demon Slayer | 98,110 | +5% | 125% |
 | Night Lord | 95,999 | +4% | 116% |
 | Wind Archer | 86,761 | +3% | 88% |
-| Luminous | 95,438 | +3% | 114% |
 | Arch Mage (Fire, Poison) | 93,070 | +3% | 106% |
+| Luminous | 95,438 | +3% | 114% |
 | Lara | 93,967 | +3% | 108% |
 | Battle Mage | 87,289 | +2% | 88% |
-| Arch Mage (Ice, Lightning) | 92,026 | +2% | 102% |
 | Marksman | 91,144 | +2% | 99% |
-| Kaiser | 91,777 | +2% | 100% |
+| Arch Mage (Ice, Lightning) | 92,026 | +2% | 102% |
 | Dark Knight | 95,764 | +2% | 113% |
+| Kaiser | 91,777 | +1% | 100% |
 | Hoyoung | 91,754 | +1% | 100% |
 | Blaze Wizard | 93,655 | +1% | 106% |
 | Wild Hunter | 86,149 | +1% | 84% |
-| Bishop | 92,321 | +1% | 101% |
+| Bishop | 92,321 | +1% | 102% |
 | Dawn Warrior | 92,089 | +1% | 101% |
 | Bow Master | 92,530 | +1% | 102% |
 | Cannoneer | 91,505 | +1% | 99% |
@@ -153,62 +153,62 @@ Part of the difference is not the formula: gear changes between the clear and th
 | 8 | 0.4% |
 | 16 | 0.3% |
 
-On all 23 lines with clears and a known fight, HP is 3.6% off. If other difficulties of the boss have clears it is 1.5% off, and 1.0% with one clear of its own. The least certain lines are the easier Lucids, about 5%, and Damien, 4%: nearly nothing but HP says anything about them.
+On all 23 lines with clears and a known fight, HP is 3.5% off. If other difficulties of the boss have clears it is 1.5% off, and 1.1% with one clear of its own. The least certain line is Damien, about 4.5%: his three older clears disagree. The easier Lucids are next with 3.4%.
 
 <details><summary>All lines: the score that just clears the boss alone in its time limit</summary>
 
-± is how far off the line itself can be, in % of score, by the count of the model. We checked that on 23 lines by hiding their own clears: 17 came back within their ±, all within twice that. Those lines are all above 25,000. Below, the score itself is less tested, and that is not in the ±. It also says nothing about how well you play.
+± is how far off the line itself can be, in % of score, by the count of the model. We checked that on 23 lines by hiding their own clears: 18 came back within their ±, all within twice that. Those lines are all above 25,000. Below, the score itself is less tested, and that is not in the ±. It also says nothing about how well you play.
 
 <!-- lines -->
 
 | Boss | Line | ± | From |
 | --- | ---: | ---: | --- |
 | Normal Lotus | 3,210 | 2.1% | HP and mechanics |
-| Hard Lotus | 12,020 | 2.2% | HP and mechanics |
-| Extreme Lotus | 64,160 | 0.7% | 36 solo clears |
-| Normal Guardian Angel Slime | 5,610 | 2.8% | HP and mechanics |
-| Chaos Guardian Angel Slime | 20,250 | 2.0% | older solo clears and HP |
-| Normal Damien | 2,760 | 4.0% | HP and mechanics |
-| Hard Damien | 11,890 | 3.8% | older solo clears and HP |
-| Easy Lucid | 6,210 | 5.2% | HP and mechanics |
-| Normal Lucid | 8,420 | 5.1% | HP and mechanics |
-| Hard Lucid | 21,210 | 2.8% | 7 solo clears |
-| Easy Will | 7,060 | 2.9% | HP and mechanics |
-| Normal Will | 8,430 | 2.9% | HP and mechanics |
-| Hard Will | 16,730 | 2.2% | older solo clears and HP |
-| Normal Gloom | 8,620 | 2.8% | HP and mechanics |
-| Chaos Gloom | 16,990 | 2.1% | older solo clears and HP |
-| Normal Darknell | 8,240 | 2.8% | HP and mechanics |
-| Hard Darknell | 17,630 | 2.1% | 1 solo clear and HP |
-| Normal Verus Hilla | 14,250 | 2.1% | older solo clears and HP |
-| Hard Verus Hilla | 19,010 | 1.5% | 4 solo clears and HP |
-| Hard Black Mage | 26,850 | 1.2% | 14 solo clears |
-| Extreme Black Mage | 94,710 | 0.5% | 14 solo clears |
+| Hard Lotus | 12,010 | 2.1% | older solo clears and HP |
+| Extreme Lotus | 64,210 | 0.7% | 36 solo clears |
+| Normal Guardian Angel Slime | 5,580 | 2.9% | HP and mechanics |
+| Chaos Guardian Angel Slime | 20,120 | 2.2% | older solo clears and HP |
+| Normal Damien | 2,850 | 4.6% | HP and mechanics |
+| Hard Damien | 12,340 | 4.5% | older solo clears and HP |
+| Easy Lucid | 6,090 | 3.4% | HP and mechanics |
+| Normal Lucid | 8,250 | 3.4% | HP and mechanics |
+| Hard Lucid | 21,200 | 2.8% | 7 solo clears |
+| Easy Will | 7,090 | 3.1% | HP and mechanics |
+| Normal Will | 8,460 | 3.1% | HP and mechanics |
+| Hard Will | 16,790 | 2.6% | older solo clears and HP |
+| Normal Gloom | 8,570 | 3.0% | HP and mechanics |
+| Chaos Gloom | 16,890 | 2.5% | older solo clears and HP |
+| Normal Darknell | 8,220 | 3.0% | HP and mechanics |
+| Hard Darknell | 17,610 | 2.4% | 1 solo clear and HP |
+| Normal Verus Hilla | 14,140 | 2.0% | older solo clears and HP |
+| Hard Verus Hilla | 18,930 | 1.5% | 4 solo clears and HP |
+| Hard Black Mage | 26,840 | 1.2% | 14 solo clears |
+| Extreme Black Mage | 94,700 | 0.5% | 14 solo clears |
 | Normal Seren | 25,880 | 1.4% | 5 solo clears |
 | Hard Seren | 37,180 | 0.7% | 13 solo clears |
 | Extreme Seren | 105,630 | 0.2% | 43 solo clears |
-| Easy Kalos | 29,650 | 0.9% | 7 solo clears |
+| Easy Kalos | 29,660 | 0.8% | 7 solo clears |
 | Normal Kalos | 47,560 | 0.6% | 17 solo clears |
 | Chaos Kalos | 91,660 | 0.2% | 104 solo clears |
-| Extreme Kalos | 133,920 | 0.9% | HP and mechanics |
-| Easy First Adversary | 34,080 | 0.9% | 9 solo clears |
-| Normal First Adversary | 52,300 | 0.6% | 15 solo clears |
-| Hard First Adversary | 108,540 | 0.2% | 80 solo clears |
-| Extreme First Adversary | 141,160 | 0.8% | HP and mechanics |
-| Easy Kaling | 39,670 | 0.8% | 14 solo clears |
-| Normal Kaling | 70,440 | 0.8% | 5 solo clears |
-| Hard Kaling | 106,730 | 0.1% | 157 solo clears |
-| Extreme Kaling (party) | 98,850 | 0.8% | HP and mechanics |
-| Easy Bellona | 43,410 | 0.9% | 11 solo clears |
-| Normal Bellona | 86,140 | 0.4% | 58 solo clears |
-| Hard Bellona | 124,300 | 0.3% | 34 solo clears |
-| Normal Malefic Star | 68,500 | 0.6% | 12 solo clears |
-| Hard Malefic Star | 117,250 | 0.3% | 19 solo clears |
-| Normal Limbo | 98,950 | 1.0% | 2 solo clears and HP |
-| Hard Limbo | 119,160 | 0.2% | 36 solo clears |
-| Normal Baldrix | 105,510 | 1.2% | 1 solo clear and HP |
-| Hard Baldrix | 129,160 | 0.4% | 8 solo clears |
-| Normal Jupiter | 109,740 | 0.5% | 11 solo clears |
+| Extreme Kalos | 133,870 | 0.9% | HP and mechanics |
+| Easy First Adversary | 34,100 | 0.9% | 9 solo clears |
+| Normal First Adversary | 52,290 | 0.6% | 15 solo clears |
+| Hard First Adversary | 108,570 | 0.2% | 80 solo clears |
+| Extreme First Adversary | 141,170 | 0.8% | HP and mechanics |
+| Easy Kaling | 39,660 | 0.8% | 14 solo clears |
+| Normal Kaling | 70,460 | 0.9% | 5 solo clears |
+| Hard Kaling | 106,740 | 0.1% | 157 solo clears |
+| Extreme Kaling (party) | 98,870 | 0.8% | HP and mechanics |
+| Easy Bellona | 43,460 | 1.0% | 11 solo clears |
+| Normal Bellona | 86,160 | 0.4% | 58 solo clears |
+| Hard Bellona | 124,310 | 0.3% | 34 solo clears |
+| Normal Malefic Star | 68,490 | 0.6% | 12 solo clears |
+| Hard Malefic Star | 117,220 | 0.3% | 19 solo clears |
+| Normal Limbo | 98,980 | 1.0% | 2 solo clears and HP |
+| Hard Limbo | 119,170 | 0.2% | 36 solo clears |
+| Normal Baldrix | 105,530 | 1.2% | 1 solo clear and HP |
+| Hard Baldrix | 129,180 | 0.4% | 8 solo clears |
+| Normal Jupiter | 109,750 | 0.5% | 11 solo clears |
 | Hard Jupiter (party) | 123,680 | 1.0% | HP and mechanics |
 
 <!-- /lines -->
@@ -225,7 +225,7 @@ Please keep in mind:
 - **Hard Lucid depends on your burst.** Her last phase is one burst of 45 seconds, which suits some classes far better. [A Bow Master did it with 18,800](https://www.inven.co.kr/board/maple/2296/182443), Lethes needed 21,260 to 23,030.
 - **Kaling and Mayrin have a lot of luck in them.** What they do in a run decides more than a few % of damage. Take their % with care. Mayrin, the boss of the Challenger worlds, is only on the website.
 - **Kanna has luck in her too.** Her Shikigami give each other free skills by chance. Her class number is the average of whole test runs, and over a long fight the luck [evens out](DETAILS.md#5-class-and-attack-speed). One burst can be far stronger or weaker, so take her % at Hard Lucid with care.
-- **Hard Darknell** is the least certain line with a clear behind it: one Hero with 14,600, where HP, older clears of eleven classes and a list of 2024 say 17,600 to 19,100. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move what HP says by about 5% either way. Older clears of the hard versions and a list of minimum scores from 2024 hold their lines, to about 2% there and 3% for the normal ones.
+- **Hard Darknell** is the least certain line with a clear behind it: one Hero with 14,600, where HP, older clears of eleven classes and a list of 2024 say 17,500 to 19,100. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move what HP says by about 5% either way. Older clears of the hard versions and a list of minimum scores from 2024 hold their lines, to about 2.5% there and 3% for the normal ones.
 - **What each HEXA core is worth is measured for 47 classes,** by one to three players each, in NEXON's own training room or on a dummy. Adele gets the average of those, because no test of theirs turned up yet. So do Kanna, Hayato, Lynn and Mo Xuan, with their own Origin and Ascent. Sia Astelle and Erel Light have one test each. GMS has the skills from before Korea's update of September 2026, and [only tests from before it](DETAILS.md#3-hexa-levels) show those. For six of the 47 classes we have none yet, so theirs are less certain: Cannoneer, Corsair, Dark Knight, Evan, Shadower and Wind Archer.
 - **The Ascent skill counts for a fight of 20 minutes.** It can be used [three times in a boss battle](https://maplestorywiki.net/w/HEXA_Matrix), so there it is a little less than 2% of the damage. In a fight of 10 minutes it is worth about twice as much.
 - Scores above about 145,000 are beyond every clear we have.

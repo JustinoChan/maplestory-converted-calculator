@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.25.0 (28 December 2026)
+
+- **36 more older clears.** They include the first ones of Hard Lotus and two more of Hard Damien, and players who set out to beat Hard Verus Hilla and Hard Seren with as low a score as they could.
+- **How long Hard Lucid's first two phases took** now helps the easier Lucids, which nobody posts scores for. Easy 6,210 → 6,090, Normal 8,420 → 8,250, and their ± falls from about 5% to 3.4%.
+- **Older clears that disagree count less** ([why](DETAILS.md#7-boss-lines)). Hard Damien 11,890 → 12,340, Normal Damien 2,760 → 2,850. Their ± grows from about 4% to 4.5%, because Damien's three clears are far apart.
+- All other lines move by 0.8% at most. Scores do not change, class numbers by 0.2% at most.
+- With a line's own clears hidden, all 23 lines we can check now come back within 3% (22 before), half of them within 1.0%.
+
 ## 2.24.0 (27 December 2026)
 
 - **New: every boss line has a ±** (`offPct` in `data/bosses.json`, and in the README's table). It is 1% of score or less for 26 of the 47 lines, 2% or less for 31, and 5% for the easier Lucids. We checked it by hiding the clears of 23 lines: 17 came back within their ±, all within twice that.
