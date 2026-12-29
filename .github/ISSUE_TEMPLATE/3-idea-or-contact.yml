@@ -1,5 +1,5 @@
 name: Idea, question or credit
-description: A wish for the site, a question, or a source that should be named or removed.
+description: A wish, a question, or a source that should be named or removed.
 title: "Idea: "
 body:
   - type: markdown

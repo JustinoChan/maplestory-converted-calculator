@@ -2,6 +2,8 @@
 
 Anyone can help. You do not need to know how to code: a boss clear is worth the most.
 
+Questions or input? Reach out to **`@h4`** on Discord, no GitHub account needed.
+
 ## Send a boss clear
 
 [Open an issue](../../issues/new/choose) and pick "A real boss clear". We need the class, the boss, your HEXA score, the date and roughly how much time you used. Runs that just failed help as well. Most wanted:

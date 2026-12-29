@@ -9,7 +9,7 @@ A damage score and boss clear % for **all 54 MapleStory classes in GMS**, also t
 
 > **Our clear data is still small, so take every % as an estimate.** The score rests on 304 solo clears, the boss lines and class numbers on about 1,050, all from Korea. Of the 47 boss lines 10 rest on 25 or more solo clears each, 14 on five to 19, 6 on one to four together with older clears or HP, 4 on older clears together with HP, and 13 on HP and mechanics alone. From GMS we have 44 solo clears with a posted score, all from before the bosses changed on 11 November 2026, and one newer one with only a Combat Power. They check our numbers, but no number rests on them. [Send us yours](../../issues/new/choose). A failed run with the HP that was left helps too: 16 Korean ones with 5% or less are in the boss lines.
 
-One readable file, [`formula.mjs`](formula.mjs), with its numbers next to it and no packages. It is the calculation behind the Lucid Ledger website.
+One readable file, [`formula.mjs`](formula.mjs), with its numbers next to it and no packages.
 
 - [What it adds for GMS](#what-it-adds-for-gms)
 - [What Korean data does not show](#what-korean-data-does-not-show)
@@ -46,10 +46,6 @@ The same invented character as each of the six classes, with every HEXA core at 
 - The class damage of these six is from GMS boss tests, next to the average Korean class, with the gain from its usual attack speed on top. Those are real tests, but often with one tester per class. The other 48 classes also have [the clears that Korean players posted](DETAILS.md#5-class-and-attack-speed).
 - Lynn is there twice. With somebody else in the party a bug lets her use [[Focus] Awaken](https://maplestorywiki.net/w/(Focus)_Awaken) on herself at full strength. The formula counts her without it. Say `awakenBug: true` if you use it. One person tested it on bosses, and NEXON can fix it at any time.
 - Kaling is left out on purpose. Her mechanics decide more than damage.
-
-On the website it looks like this (a made-up Kanna, weaker than the one above):
-
-![Boss page of a made-up Kanna on Lucid Ledger](images/kanna-bosses.png)
 
 <details><summary>The 48 classes that Korea has</summary>
 
@@ -122,7 +118,7 @@ Our curve, the usual stats and the boss lines come from Korean characters. Some 
 So two characters with the same Combat Power can have quite different stats in GMS and in Korea. What that means for you:
 
 - **Type your full stats if you can.** From Combat Power alone the formula has to assume the stats that a Korean character has with it. Read them with your boss familiars summoned and your buffs off: [a familiar's lines only work while it is out](https://maplestorywiki.net/w/Familiars).
-- **Set `heroic: true` for a Heroic character** (on the website it is the Reboot / Heroic button). The stat window leaves that final damage out, so without it a level 250+ character with typed stats misses 45% final damage.
+- **Set `heroic: true` for a Heroic character**. The stat window leaves that final damage out, so without it a level 250+ character with typed stats misses 45% final damage.
 - **With Combat Power alone it is not added again,** because the game already counts it there. Seven Heroic characters whose players posted a score and a Combat Power [show this](DETAILS.md#from-combat-power-alone).
 
 ## How exact is it?
@@ -229,7 +225,7 @@ Please keep in mind:
 - **In GMS, plan on 110 to 130%.** 100% is just enough damage if no mistake costs you any. We checked 44 GMS solo clears of 24 classes whose players posted their score. Whoever won had enough damage, so all should have 100% or more by our count. 38 do. Five had 90 to 99%, and a Zero beat Extreme Lotus with what we call 78%. The middle is 117%, and half of all had between 107 and 132% ([the list](DETAILS.md#5-class-and-attack-speed)). All are from before the bosses changed on 11 November 2026. The closest one since then is [a Kanna at Hard Bellona](https://www.youtube.com/watch?v=F_XDoGdvGu4) with one second left and 1.0 billion Combat Power in a Heroic world: about 121%, and 96% if Kanna counted like the average class. Two older minimum clears of a Battle Mage, also with only a Combat Power, come out at [146 to 178%](DETAILS.md#5-class-and-attack-speed). Newer clears help a lot: [send a clear](../../issues/new/choose). A class, a boss, your Combat Power and a time are enough.
 - **The same stats count 2% less here than in Korea.** It was 11% up to version 2.4.0, and that was too much. Two things say so now. Korea's patch of September 2026, which GMS does not have yet, gave [the average class only about 1%](https://www.inven.co.kr/board/maple/5974/7162098) on a dummy. And six classes have solo clears of the same boss from the same months in GMS and in Korea: the same score did 2% less in GMS in the middle, with its attack speed taken out ([the pairs](DETAILS.md#5-class-and-attack-speed)). Five of the six are between 4% less and 2% more. The Paladin is 40% less, which may be the player. The old number came from counting clears of 2024 forward by a rate that we had only measured on newer ones.
 - **Hard Lucid depends on your burst.** Her last phase is one burst of 45 seconds. So there, and only there, the % also counts how much of its damage your class deals in one burst: a Kanna 19% more than the median class, a Bow Master 14% more, a Kaiser 14% less ([all of them](DETAILS.md#5-class-and-attack-speed)). [A Bow Master did it with 18,800](https://www.inven.co.kr/board/maple/2296/182443), Lethes needed 21,260 to 23,030. The burst tests are from strong characters. With low HEXA levels yours may be weaker.
-- **Kaling and Mayrin have a lot of luck in them.** What they do in a run decides more than a few % of damage. Take their % with care. Mayrin, the boss of the Challenger worlds, is only on the website.
+- **Kaling and Mayrin have a lot of luck in them.** What they do in a run decides more than a few % of damage. Take their % with care. Mayrin, the boss of the Challenger worlds, is not in this repo.
 - **Kanna has luck in her too.** Her Shikigami give each other free skills by chance. Her class number is the average of whole test runs, and over a long fight the luck [evens out](DETAILS.md#5-class-and-attack-speed). One burst can be far stronger or weaker, so take her % at Hard Lucid with care, which rests on the average burst.
 - **Hard Darknell, Chaos Gloom and Hard Will** have one newer clear each, far below what else we know. Hard Darknell: a Hero with 14,600, where older clears, a list of 2024 and HP say 18,520 to 19,460, and we say 18,300. Chaos Gloom: a Hero with 15,300, where older clears and HP say 18,790 and 19,270, and we say 17,870. Hard Will: a Bow Master with 14,000, where the others say 17,270 to 17,710, and we say 17,040. For Gloom and the Guardian Angel Slime we had to guess how much of the damage falls into the moments when they take more. That can move what HP says by about 5% either way. Older clears of the hard versions hold their lines, to 3.0 to 3.4% there and 3.4 to 3.8% for the normal ones.
 - **What each HEXA core is worth is measured for 48 classes,** by one to five players each, in NEXON's own training room or on a dummy. Kanna, Hayato, Lynn and Mo Xuan get the average of those, with their own Origin and Ascent. Sia Astelle and Erel Light have one test each. GMS has the skills from before Korea's update of September 2026, and [only tests from before it](DETAILS.md#3-hexa-levels) show those. Only for Shadower we have none yet, so that one is less certain. What a core does through a buff comes from the skill text.
@@ -344,11 +340,9 @@ Apart from the authors credited here no player is named in this repo, and no sin
 
 Is your work in here and you want it named, changed or taken out? [Open an issue](../../issues/new/choose) and it will be done.
 
-## Used by Lucid Ledger
+## Questions or input?
 
-This is the formula behind [lucidledger.app](https://lucidledger.app). There you can use it with your own character, without any code.
-
-**No GitHub account?** You can help from the site as well: [send a boss clear or report a mistake](https://lucidledger.app/#contact) with the forms at the bottom of the page. You do not need an account for that.
+Reach out to **`@h4`** on Discord. Boss clears, corrections and ideas are welcome there too, no GitHub account needed.
 
 Not associated with NEXON or with Maplescouter. MapleStory is a trademark of NEXON Co., Ltd.
 

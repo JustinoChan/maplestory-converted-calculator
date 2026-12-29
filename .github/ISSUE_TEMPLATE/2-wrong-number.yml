@@ -1,5 +1,5 @@
 name: Something is wrong
-description: A number, a text or a page that does not work.
+description: A number or a text that is wrong.
 title: "Wrong: "
 labels: [bug]
 body:
@@ -12,7 +12,7 @@ body:
     validations: { required: true }
   - type: input
     id: where
-    attributes: { label: "Which page, class or boss?" }
+    attributes: { label: "Which class or boss?" }
   - type: input
     id: source
     attributes: { label: "Where is the right number from?", placeholder: "In game, patch notes, a wiki page" }
