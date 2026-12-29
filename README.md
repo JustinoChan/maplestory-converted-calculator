@@ -344,6 +344,12 @@ Apart from the authors credited here no player is named in this repo, and no sin
 
 Is your work in here and you want it named, changed or taken out? [Open an issue](../../issues/new/choose) and it will be done.
 
+## Used by Lucid Ledger
+
+This is the formula behind [lucidledger.app](https://lucidledger.app). There you can use it with your own character, without any code.
+
+**No GitHub account?** You can help from the site as well: [send a boss clear or report a mistake](https://lucidledger.app/#contact) with the forms at the bottom of the page. You do not need an account for that.
+
 Not associated with NEXON or with Maplescouter. MapleStory is a trademark of NEXON Co., Ltd.
 
 Made with love for the MapleStory community.
