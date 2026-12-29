@@ -9,6 +9,8 @@ A damage score and boss clear % for **all 54 MapleStory classes in GMS**, also t
 
 > **Our clear data is still small, so take every % as an estimate.** The score rests on 304 solo clears, the boss lines and class numbers on about 1,050, all from Korea. Of the 47 boss lines 10 rest on 25 or more solo clears each, 14 on five to 19, 6 on one to four together with older clears or HP, 4 on older clears together with HP, and 13 on HP and mechanics alone. From GMS we have 44 solo clears with a posted score, all from before the bosses changed on 11 November 2026, and one newer one with only a Combat Power. They check our numbers, but no number rests on them. [Send us yours](../../issues/new/choose). A failed run with the HP that was left helps too: 16 Korean ones with 5% or less are in the boss lines.
 
+**We made this formula ourselves.** The only thing we borrowed is the scale: the score uses the HEXA converted scale of [Maplescouter](https://maplescouter.com), so 60,000 means about the same here as there. The code is our own, and we worked out the numbers from real clears, players' tests and game texts, [all credited below](#where-the-numbers-come-from).
+
 One readable file, [`formula.mjs`](formula.mjs), with its numbers next to it and no packages.
 
 - [What it adds for GMS](#what-it-adds-for-gms)
@@ -20,7 +22,7 @@ One readable file, [`formula.mjs`](formula.mjs), with its numbers next to it and
 
 ## What it adds for GMS
 
-The idea of one score for your whole character comes from [Maplescouter](https://maplescouter.com), the calculator most players use. The score here is on a scale like theirs, so 60,000 means about the same. The formula and the numbers are our own, see [where they come from](#where-the-numbers-come-from).
+The idea of one score for your whole character comes from [Maplescouter](https://maplescouter.com), the calculator most players use.
 
 A score like that counts every class the same, and boss lines come from Korea. For GMS that leaves out two things:
 
@@ -332,7 +334,7 @@ stat   = 4 × main + secondary                 most classes
 | What buffs give and how long they last | the items' own texts in GMS v.270, read through [maplestory.io](https://maplestory.io), and GMS patch notes |
 | The idea of a converted score, and its scale | [Maplescouter](https://maplescouter.com) |
 
-**What we have from Maplescouter, and what not.** The scale is theirs: we fitted our curve on 304 scores that players posted with their clears, and those players read their score there. Nothing in here is taken from their tables, their page code or their results. The first version of this repo did use those, so we took it down.
+**The scale is the only thing we borrowed from Maplescouter,** and with it the idea of a converted score. To land on that scale we fitted our curve on 304 scores that players posted with their clears, and those players read their score there. Nothing in here is taken from their tables, their page code or their results. The first version of this repo did use those, so we took it down.
 
 Apart from the authors credited here no player is named in this repo, and no single character's stats are in it.
 
